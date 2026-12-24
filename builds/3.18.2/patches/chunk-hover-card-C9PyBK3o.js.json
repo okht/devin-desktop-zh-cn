@@ -1,0 +1,8 @@
+[
+[670,29,["(__devinDesktopZhLocale()?\"增加上传器的重试次数\":",[670,29],")"]],
+[905,24,["(__devinDesktopZhLocale()?\"修复不稳定的上传测试\":",[905,24],")"]],
+[1629,145,["(__devinDesktopZhLocale()?\"会话、拉取请求、收件箱、工单产物和提及标签共用的 280 像素宽悬浮卡片。包括容器、标题、各行内容，以及菜单展开时保持卡片打开的规则。\":",[1629,145],")"]],
+[1888,17,["(__devinDesktopZhLocale()?\"标题和行\":",[1888,17],")"]],
+[2363,40,["(__devinDesktopZhLocale()?\"一张卡片对应多行，无限列表\":",[2363,40],")"]],
+[5064,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

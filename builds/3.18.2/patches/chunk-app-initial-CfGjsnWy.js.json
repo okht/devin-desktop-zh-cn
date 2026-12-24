@@ -1,0 +1,4 @@
+[
+[131215,41,"function JS(e,t){ol(e),e!==\"zh-CN\"&&e!==bs.code&&t(e)}"],
+[148875,78,"return t===`zh`?!n.includes(`hans`)&&n.some(e=>KT.has(e))?\"zh-TW\":\"zh-CN\":t||null"]
+]

@@ -1,0 +1,13 @@
+[
+[2272,15,["(__devinDesktopZhLocale()?\"新促销\":",[2272,15],")"]],
+[2333,68,["(__devinDesktopZhLocale()?\"用量匹配运行免费，直到预算或截止日期到期为止。\":",[2333,68],")"]],
+[2406,90,["(__devinDesktopZhLocale()?\". 由已覆盖的会话启动的会话，无论其自身类型如何，都会加入相同的推广活动。\":",[2406,90],")"]],
+[4045,12,["(__devinDesktopZhLocale()?\"适用于\":",[4045,12],")"]],
+[4695,17,["(__devinDesktopZhLocale()?\"开始和结束\":",[4695,17],")"]],
+[4804,19,["(__devinDesktopZhLocale()?\"需要指定结束日期。\":",[4804,19],")"]],
+[5091,9,["(__devinDesktopZhLocale()?\"组织 ID\":",[5091,9],")"]],
+[5278,78,["(__devinDesktopZhLocale()?\"逗号或换行分隔。留空以覆盖企业中的每个组织\":",[5278,78],")"]],
+[5789,8,["(__devinDesktopZhLocale()?\"取消\":",[5789,8],")"]],
+[5857,18,["(__devinDesktopZhLocale()?\"创建推广活动\":",[5857,18],")"]],
+[6040,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

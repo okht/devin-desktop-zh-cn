@@ -1,0 +1,4 @@
+[
+[102664,5,["(__devinDesktopZhLocale()?\"标签页\":",[102664,5],")"]],
+[193537,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

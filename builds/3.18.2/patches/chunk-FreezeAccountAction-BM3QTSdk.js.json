@@ -1,0 +1,12 @@
+[
+[535,8,["(__devinDesktopZhLocale()?\"已冻结\":",[535,8],")"]],
+[731,43,["(__devinDesktopZhLocale()?\"解除该账户的支出冻结\":",[731,43],")"]],
+[775,38,["(__devinDesktopZhLocale()?\"冻结该账户的 ACU 支出\":",[775,38],")"]],
+[957,10,["(__devinDesktopZhLocale()?\"解冻\":",[957,10],")"]],
+[968,8,["(__devinDesktopZhLocale()?\"冻结\":",[968,8],")"]],
+[1049,16,["(__devinDesktopZhLocale()?\"解冻用户？\":",[1049,16],")"]],
+[1066,14,["(__devinDesktopZhLocale()?\"冻结用户？\":",[1066,14],")"]],
+[1095,94,["(__devinDesktopZhLocale()?`解除此用户在 ${n} 中的支出冻结后，该用户可继续使用 ACU。`:",[1095,94],")"]],
+[1190,210,["(__devinDesktopZhLocale()?`这封冻了该用户在${n} 的 ACU 支出。只有当\\`enterprise-user-freeze\\`功能标志对此企业启用时，封冻才生效；否则，封冻会被记录但不会被执行。`:",[1190,210],")"]],
+[1640,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

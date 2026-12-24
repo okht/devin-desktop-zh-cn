@@ -1,0 +1,20 @@
+[
+[344,90,["(__devinDesktopZhLocale()?\"一个用于分组相关内容的容器，可选择性地包含眉眉、脚注和元数据行。\":",[344,90],")"]],
+[575,7,["(__devinDesktopZhLocale()?\"基本\":",[575,7],")"]],
+[864,71,["(__devinDesktopZhLocale()?\"主要内容在此。你可以在卡片主体中放入任何内容。\":",[864,71],")"]],
+[984,14,["(__devinDesktopZhLocale()?\"带着眉毛\":",[984,14],")"]],
+[1224,10,["(__devinDesktopZhLocale()?\"类别\":",[1224,10],")"]],
+[1345,15,["(__devinDesktopZhLocale()?\"此处为内容。\":",[1345,15],")"]],
+[1410,11,["(__devinDesktopZhLocale()?\"通过元数据\":",[1410,11],")"]],
+[1695,10,["(__devinDesktopZhLocale()?\"类别\":",[1695,10],")"]],
+[1816,15,["(__devinDesktopZhLocale()?\"此处为内容。\":",[1816,15],")"]],
+[1860,26,["(__devinDesktopZhLocale()?\"2 小时前更新\":",[1860,26],")"]],
+[1932,15,["(__devinDesktopZhLocale()?\"附脚注\":",[1932,15],")"]],
+[2229,10,["(__devinDesktopZhLocale()?\"类别\":",[2229,10],")"]],
+[2350,15,["(__devinDesktopZhLocale()?\"此处为内容。\":",[2350,15],")"]],
+[2394,26,["(__devinDesktopZhLocale()?\"2 小时前更新\":",[2394,26],")"]],
+[2466,9,["(__devinDesktopZhLocale()?\"极简\":",[2466,9],")"]],
+[2749,17,["(__devinDesktopZhLocale()?\"简单内容。\":",[2749,17],")"]],
+[2799,6,["(__devinDesktopZhLocale()?\"卡片\":",[2799,6],")"]],
+[4626,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

@@ -1,0 +1,10 @@
+[
+[6539,33,["(__devinDesktopZhLocale()?\"企业已成功删除\":",[6539,33],")"]],
+[6657,29,["(__devinDesktopZhLocale()?\"删除企业失败\":",[6657,29],")"]],
+[7019,76,["(__devinDesktopZhLocale()?`使用${e} 组织恢复企业。成员需要重新登录。`:",[7019,76],")"]],
+[7182,30,["(__devinDesktopZhLocale()?\"无法恢复企业级功能\":",[7182,30],")"]],
+[14612,30,["(__devinDesktopZhLocale()?\"更新成员角色失败\":",[14612,30],")"]],
+[15426,25,["(__devinDesktopZhLocale()?\"移除成员失败\":",[15426,25],")"]],
+[15722,42,["(__devinDesktopZhLocale()?\"无法请求个人组织删除\":",[15722,42],")"]],
+[17116,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

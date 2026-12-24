@@ -1,0 +1,5 @@
+[
+[126795,5,["(__devinDesktopZhLocale()?\"机器人\":",[126795,5],")"]],
+[478321,42,["(__devinDesktopZhLocale()?\"FREQ=每周;BYDAY=周一;BYHOUR=9;BYMINUTE=0\":",[478321,42],")"]],
+[686782,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

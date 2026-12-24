@@ -1,0 +1,16 @@
+[
+[1653,39,["(__devinDesktopZhLocale()?\"更改发布说明的头像\":",[1653,39],")"]],
+[2537,15,["(__devinDesktopZhLocale()?\"发行说明\":",[2537,15],")"]],
+[2617,59,["(__devinDesktopZhLocale()?\"点击图片进行更换。每次选择都能立即保存。\":",[2617,59],")"]],
+[3571,15,["(__devinDesktopZhLocale()?\"发行说明\":",[3571,15],")"]],
+[3691,9,["(__devinDesktopZhLocale()?\"上午 9:41\":",[3691,9],")"]],
+[3766,51,["(__devinDesktopZhLocale()?\"本周已交付 14 个拉取请求，说明见 #releases。\":",[3766,51],")"]],
+[4008,15,["(__devinDesktopZhLocale()?\"保存图片\":",[4008,15],")"]],
+[4641,18,["(__devinDesktopZhLocale()?\"（已上传的图片）\":",[4641,18],")"]],
+[4912,9,["(__devinDesktopZhLocale()?\"后端\":",[4912,9],")"]],
+[4979,56,["(__devinDesktopZhLocale()?\"不变：相同的上传端点和 avatar_key 模式\":",[4979,56],")"]],
+[5151,14,["(__devinDesktopZhLocale()?\"下载PNG\":",[5151,14],")"]],
+[5245,205,["(__devinDesktopZhLocale()?\"机器人的头像选择器：LED 齿轮、过滤后的图标或颜色渐变六边形，支持随机排列。选择后的图片会被转换为PNG 格式并在浏览器中上传，同时需要提供一个avatar_key，因此后端无需进行任何修改。\":",[5245,205],")"]],
+[5546,12,["(__devinDesktopZhLocale()?\"演练场\":",[5546,12],")"]],
+[7066,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

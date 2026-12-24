@@ -1,0 +1,16 @@
+[
+[1967,23,["(__devinDesktopZhLocale()?\"组织已恢复\":",[1967,23],")"]],
+[2123,38,["(__devinDesktopZhLocale()?`恢复组织失败：${e}`:",[2123,38],")"]],
+[2493,19,["(__devinDesktopZhLocale()?\"组织名称\":",[2493,19],")"]],
+[3100,15,["(__devinDesktopZhLocale()?\"已消耗 ACU\":",[3100,15],")"]],
+[3436,10,["(__devinDesktopZhLocale()?\"无限制\":",[3436,10],")"]],
+[3741,9,["(__devinDesktopZhLocale()?\"恢复\":",[3741,9],")"]],
+[3891,17,["(__devinDesktopZhLocale()?\"组织 ID\":",[3891,17],")"]],
+[4106,15,["(__devinDesktopZhLocale()?\"组织\":",[4106,15],")"]],
+[4302,49,["(__devinDesktopZhLocale()?`${i(S.total)} 组织${S.total===1?``:`s`}`:",[4302,49],")"]],
+[4649,14,["(__devinDesktopZhLocale()?\"显示已删除\":",[4649,14],")"]],
+[4718,25,["(__devinDesktopZhLocale()?\"搜索组织…\":",[4718,25],")"]],
+[4781,22,["(__devinDesktopZhLocale()?\"搜索组织\":",[4781,22],")"]],
+[4954,24,["(__devinDesktopZhLocale()?\"未找到组织\":",[4954,24],")"]],
+[5792,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

@@ -1,0 +1,13 @@
+[
+[944,13,["(__devinDesktopZhLocale()?\"邀请\":",[944,13],")"]],
+[1029,34,["(__devinDesktopZhLocale()?\"为新用户创建邀请函\":",[1029,34],")"]],
+[1494,30,["(__devinDesktopZhLocale()?\"创建邀请失败\":",[1494,30],")"]],
+[1581,34,["(__devinDesktopZhLocale()?\"成功创建邀请函\":",[1581,34],")"]],
+[1764,8,["(__devinDesktopZhLocale()?\"电子邮件\":",[1764,8],")"]],
+[1902,16,["(__devinDesktopZhLocale()?\"需要的电子邮件\":",[1902,16],")"]],
+[1943,20,["(__devinDesktopZhLocale()?\"每行一个电子邮件\":",[1943,20],")"]],
+[2046,13,["(__devinDesktopZhLocale()?\"正在创建…\":",[2046,13],")"]],
+[2060,20,["(__devinDesktopZhLocale()?\"创建邀请\":",[2060,20],")"]],
+[2218,8,["(__devinDesktopZhLocale()?\"输出\":",[2218,8],")"]],
+[2554,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

@@ -1,0 +1,11 @@
+[
+[303,104,["(__devinDesktopZhLocale()?\"带语法高亮的代码视图，支持折叠片段、高亮行和可选的文件标题。\":",[303,104],")"]],
+[500,7,["(__devinDesktopZhLocale()?\"基本\":",[500,7],")"]],
+[844,35,["(__devinDesktopZhLocale()?\"带有片段的区域\":",[844,35],")"]],
+[1625,22,["(__devinDesktopZhLocale()?\"无需行号\":",[1625,22],")"]],
+[1895,45,["(__devinDesktopZhLocale()?\"使用复制和包裹切换功能（悬停显示）\":",[1895,45],")"]],
+[2394,28,["(__devinDesktopZhLocale()?\"始终可见的复制按钮\":",[2394,28],")"]],
+[2782,31,["(__devinDesktopZhLocale()?\"纯文本（自动换行）\":",[2782,31],")"]],
+[3257,17,["(__devinDesktopZhLocale()?\"CodeBlock 道具\":",[3257,17],")"]],
+[4508,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

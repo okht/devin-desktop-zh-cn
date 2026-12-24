@@ -1,0 +1,14 @@
+[
+[18033242,29,["(__devinDesktopZhLocale()?\"无法复制到剪贴板\":",[18033242,29],")"]],
+[18034422,7,["(__devinDesktopZhLocale()?\"图标\":",[18034422,7],")"]],
+[18034506,37,["(__devinDesktopZhLocale()?\"浏览所有图标和图标库\":",[18034506,37],")"]],
+[18034837,14,["(__devinDesktopZhLocale()?\"搜索图标\":",[18034837,14],")"]],
+[18034915,29,["(__devinDesktopZhLocale()?`搜索 ${L?.count??0} 图标`:",[18034915,29],")"]],
+[18035003,14,["(__devinDesktopZhLocale()?\"清除搜索\":",[18035003,14],")"]],
+[18035160,14,["(__devinDesktopZhLocale()?\"清除搜索\":",[18035160,14],")"]],
+[18035234,14,["(__devinDesktopZhLocale()?\"图标库\":",[18035234,14],")"]],
+[18035344,11,["(__devinDesktopZhLocale()?\"图标大小\":",[18035344,11],")"]],
+[18035618,18,["(__devinDesktopZhLocale()?\"没有图标匹配「\":",[18035618,18],")"]],
+[18036435,12,["(__devinDesktopZhLocale()?\"已弃用\":",[18036435,12],")"]],
+[18037883,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

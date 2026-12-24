@@ -1,0 +1,4 @@
+[
+[6597,17,["(__devinDesktopZhLocale()?\"!部署頂階\":",[6597,17],")"]],
+[8697,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

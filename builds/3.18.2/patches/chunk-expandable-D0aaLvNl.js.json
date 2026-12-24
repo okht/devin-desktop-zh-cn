@@ -1,0 +1,23 @@
+[
+[571,86,["(__devinDesktopZhLocale()?\"扩展状态保存在调用者中，因此可以持久化或同步到其他地方。\":",[571,86],")"]],
+[684,104,["(__devinDesktopZhLocale()?\"其他功能都正常：淡出和触发功能仅在内容超过maxHeight 时才会生效。\":",[684,104],")"]],
+[815,72,["(__devinDesktopZhLocale()?\"切换触发器时调用 onExpandedChange，内部状态保持不变。\":",[815,72],")"]],
+[914,53,["(__devinDesktopZhLocale()?\"此段落的用途是让内容溢出。\":",[914,53],")"]],
+[1071,67,["(__devinDesktopZhLocale()?\"具有淡出覆盖效果和展开/折叠触发功能的可折叠内容\":",[1071,67],")"]],
+[1298,13,["(__devinDesktopZhLocale()?\"基本用量\":",[1298,13],")"]],
+[1810,126,["(__devinDesktopZhLocale()?\"这是一块可扩展的内容区域。当内容超过最大高度时，它会自动检测并显示一个扩展按钮。\":",[1810,126],")"]],
+[1963,118,["(__devinDesktopZhLocale()?\"该组件使用了一个复合模式，包含ExpandableRoot、ExpandableContent、ExpandableFade 和ExpandableTrigger。\":",[1963,118],")"]],
+[2261,109,["(__devinDesktopZhLocale()?\"这对于长内容非常有用，比如描述、评论或任何可能超出容器容量的文本。\":",[2261,109],")"]],
+[2485,12,["(__devinDesktopZhLocale()?\"受控\":",[2485,12],")"]],
+[2840,12,["(__devinDesktopZhLocale()?\"短淡出\":",[2840,12],")"]],
+[3259,76,["(__devinDesktopZhLocale()?\"一个简短的预览可以保持大部分线条的可读性：只有最后 32 像素会淡出。\":",[3259,76],")"]],
+[3362,66,["(__devinDesktopZhLocale()?\"默认的 96 像素渐变几乎可以覆盖 110 像素的预览区域。\":",[3362,66],")"]],
+[3455,53,["(__devinDesktopZhLocale()?\"此段落的用途是让内容溢出。\":",[3455,53],")"]],
+[3615,28,["(__devinDesktopZhLocale()?\"短内容（无展开按钮）\":",[3615,28],")"]],
+[4026,95,["(__devinDesktopZhLocale()?\"内容较短，无需展开，因此不会显示展开按钮。\":",[4026,95],")"]],
+[4187,22,["(__devinDesktopZhLocale()?\"可扩展根属性\":",[4187,22],")"]],
+[4239,25,["(__devinDesktopZhLocale()?\"可扩展内容属性\":",[4239,25],")"]],
+[4294,22,["(__devinDesktopZhLocale()?\"可扩展渐变属性\":",[4294,22],")"]],
+[4346,25,["(__devinDesktopZhLocale()?\"可扩展触发器属性\":",[4346,25],")"]],
+[6103,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

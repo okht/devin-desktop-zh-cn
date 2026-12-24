@@ -1,0 +1,4 @@
+[
+[6276,32,["(__devinDesktopZhLocale()?\"客户请求的扫描\":",[6276,32],")"]],
+[16854,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

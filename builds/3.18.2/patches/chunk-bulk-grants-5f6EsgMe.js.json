@@ -1,0 +1,19 @@
+[
+[1081,22,["(__devinDesktopZhLocale()?\"组织加载中\":",[1081,22],")"]],
+[1161,24,["(__devinDesktopZhLocale()?\"未找到组织。\":",[1161,24],")"]],
+[1301,16,["(__devinDesktopZhLocale()?\"创建拨款\":",[1301,16],")"]],
+[1382,10,["(__devinDesktopZhLocale()?\"创建 \":",[1382,10],")"]],
+[1517,7,["(__devinDesktopZhLocale()?\"就绪\":",[1517,7],")"]],
+[2560,18,["(__devinDesktopZhLocale()?\"批量礼品赠款\":",[2560,18],")"]],
+[2642,157,["(__devinDesktopZhLocale()?\"请审查此链接中的赠款申请，然后创建它们。每一行都会发送一次，并带有自己的幂等性密钥，因此再次运行此链接不会造成重复申请。\":",[2642,157],")"]],
+[2933,11,["(__devinDesktopZhLocale()?\"创建中…\":",[2933,11],")"]],
+[2947,26,["(__devinDesktopZhLocale()?`创建全部（${x.length})`:",[2947,26],")"]],
+[3014,68,["(__devinDesktopZhLocale()?\"此链接没有资助项目。请在「资助项目」搜索参数中输入相关信息。\":",[3014,68],")"]],
+[3221,14,["(__devinDesktopZhLocale()?\"组织\":",[3221,14],")"]],
+[3271,8,["(__devinDesktopZhLocale()?\"金额\":",[3271,8],")"]],
+[3315,8,["(__devinDesktopZhLocale()?\"原因\":",[3315,8],")"]],
+[3359,8,["(__devinDesktopZhLocale()?\"状态\":",[3359,8],")"]],
+[4020,6,["(__devinDesktopZhLocale()?\"，共\":",[4020,6],")"]],
+[4036,18,["(__devinDesktopZhLocale()?\" 创建 grant 的数量。\":",[4036,18],")"]],
+[4349,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

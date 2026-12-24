@@ -1,0 +1,14 @@
+[
+[323,108,["(__devinDesktopZhLocale()?\"收件箱中的项目，即回复的消息，以芯片的形式显示在发送回复上方的 composer 工具栏中。\":",[323,108],")"]],
+[532,11,["(__devinDesktopZhLocale()?\"可点击\":",[532,11],")"]],
+[656,27,["(__devinDesktopZhLocale()?\"批准发行说明\":",[656,27],")"]],
+[727,7,["(__devinDesktopZhLocale()?\"惰性\":",[727,7],")"]],
+[827,27,["(__devinDesktopZhLocale()?\"批准发行说明\":",[827,27],")"]],
+[878,11,["(__devinDesktopZhLocale()?\"可移除\":",[878,11],")"]],
+[1059,27,["(__devinDesktopZhLocale()?\"批准发行说明\":",[1059,27],")"]],
+[1115,18,["(__devinDesktopZhLocale()?\"清除收件箱项\":",[1115,18],")"]],
+[1179,12,["(__devinDesktopZhLocale()?\"长标题\":",[1179,12],")"]],
+[1382,50,["(__devinDesktopZhLocale()?\"批准十月发布的发布说明\":",[1382,50],")"]],
+[1461,26,["(__devinDesktopZhLocale()?\"InboxReferenceChip 支持\":",[1461,26],")"]],
+[2193,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

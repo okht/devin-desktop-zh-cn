@@ -1,0 +1,8 @@
+[
+[435,62,["(__devinDesktopZhLocale()?\"聊天文本中位于一行中的一个正方形，其中心有一个符号\":",[435,62],")"]],
+[723,15,["(__devinDesktopZhLocale()?\"在一个句子中\":",[723,15],")"]],
+[998,56,["(__devinDesktopZhLocale()?\"连续点击这个句子：选择运行\":",[998,56],")"]],
+[1287,10,["(__devinDesktopZhLocale()?\"链接\":",[1287,10],")"]],
+[1305,19,["(__devinDesktopZhLocale()?\"最后这个词。\":",[1305,19],")"]],
+[1725,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

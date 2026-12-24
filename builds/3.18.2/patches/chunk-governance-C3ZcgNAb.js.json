@@ -1,0 +1,18 @@
+[
+[2127,18,["(__devinDesktopZhLocale()?\"访问扩展\":",[2127,18],")"]],
+[2239,25,["(__devinDesktopZhLocale()?\"客户可见\":",[2239,25],")"]],
+[2265,29,["(__devinDesktopZhLocale()?\"客户无法看到\":",[2265,29],")"]],
+[2364,278,["(__devinDesktopZhLocale()?\"在 Devin 中，通过某个组织访问仓库的成员，其访问权限超出了其 Git 提供商在每次连接最后一次同步时提供的权限。这是账户管理员在 scm-sync-violations 标志被激活后所看到内容的只读预览。\":",[2364,278],")"]],
+[2736,25,["(__devinDesktopZhLocale()?\"无法加载扩展信息\":",[2736,25],")"]],
+[2851,11,["(__devinDesktopZhLocale()?\"重试\":",[2851,11],")"]],
+[2976,24,["(__devinDesktopZhLocale()?\"目前还没有可比较的内容\":",[2976,24],")"]],
+[3025,94,["(__devinDesktopZhLocale()?\"该账户的任意组织在该连接上都没有完成同步的仓库访问权限。\":",[3025,94],")"]],
+[3233,88,["(__devinDesktopZhLocale()?`在${a.length} 区域没有进行扩展操作，已同步${a.length===1?`organization`:`organizations`}。`:",[3233,88],")"]],
+[3322,158,["(__devinDesktopZhLocale()?`${o} ${o===1?`widening`:`widenings`} 在 ${a.filter(e=>e.violation_count>0).length} 的 ${a.length} 中已同步 ${a.length===1?`organization`:`organizations`}。`:",[3322,158],")"]],
+[3586,14,["(__devinDesktopZhLocale()?\"组织\":",[3586,14],")"]],
+[3636,18,["(__devinDesktopZhLocale()?\"成员们进行了比较\":",[3636,18],")"]],
+[3690,29,["(__devinDesktopZhLocale()?\"权限扩大的成员\":",[3690,29],")"]],
+[4232,9,["(__devinDesktopZhLocale()?\"正在加载\":",[4232,9],")"]],
+[61384,12,["(__devinDesktopZhLocale()?\"治理\":",[61384,12],")"]],
+[62186,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

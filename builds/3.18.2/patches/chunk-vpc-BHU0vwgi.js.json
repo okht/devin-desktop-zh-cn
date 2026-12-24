@@ -1,0 +1,8 @@
+[
+[699,13,["(__devinDesktopZhLocale()?\"虚拟机监控程序\":",[699,13],")"]],
+[725,41,["(__devinDesktopZhLocale()?\"监控此企业的虚拟机管理程序\":",[725,41],")"]],
+[1089,15,["(__devinDesktopZhLocale()?\"代理路由\":",[1089,15],")"]],
+[1225,53,["(__devinDesktopZhLocale()?\"代理路由（proxyrouter 配置）已移至\":",[1225,53],")"]],
+[1402,16,["(__devinDesktopZhLocale()?\"网络标签页\":",[1402,16],")"]],
+[1673,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

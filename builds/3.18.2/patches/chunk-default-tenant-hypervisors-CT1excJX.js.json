@@ -1,0 +1,15 @@
+[
+[1119,28,["(__devinDesktopZhLocale()?\"默认租户超算器\":",[1119,28],")"]],
+[1206,71,["(__devinDesktopZhLocale()?\"共享默认租户中的虚拟机监控程序，不包括已终止的租户。\":",[1206,71],")"]],
+[1453,24,["(__devinDesktopZhLocale()?\"加载虚拟机管理程序…\":",[1453,24],")"]],
+[1590,46,["(__devinDesktopZhLocale()?\"获取超集时出现了错误\":",[1590,46],")"]],
+[1709,27,["(__devinDesktopZhLocale()?\"未找到默认租户。\":",[1709,27],")"]],
+[1801,16,["(__devinDesktopZhLocale()?\"默认租户\":",[1801,16],")"]],
+[2282,11,["(__devinDesktopZhLocale()?\" 活动/\":",[2282,11],")"]],
+[2319,8,["(__devinDesktopZhLocale()?\" 总计\":",[2319,8],")"]],
+[2491,21,["(__devinDesktopZhLocale()?\"插槽使用量（vCPU）：\":",[2491,21],")"]],
+[2618,21,["(__devinDesktopZhLocale()?\"刷新虚拟机管理程序\":",[2618,21],")"]],
+[3143,14,["(__devinDesktopZhLocale()?\"MIG 设置\":",[3143,14],")"]],
+[3158,14,["(__devinDesktopZhLocale()?\"ASG 设置\":",[3158,14],")"]],
+[3565,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

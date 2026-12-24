@@ -1,0 +1,9 @@
+[
+[1002,60,["(__devinDesktopZhLocale()?\"此链接需要一个账户或一次会话才能使用。\":",[1002,60],")"]],
+[1311,26,["(__devinDesktopZhLocale()?\"再次登录以继续\":",[1311,26],")"]],
+[1411,46,["(__devinDesktopZhLocale()?\"你即将使用 Okta 登录以访问 \":",[1411,46],")"]],
+[1674,18,["(__devinDesktopZhLocale()?\"继续使用 Okta\":",[1674,18],")"]],
+[1790,57,["(__devinDesktopZhLocale()?\"无法启动升级步骤。可能因为它没有开启。 \":",[1790,57],")"]],
+[1854,6,["(__devinDesktopZhLocale()?\"不过。\":",[1854,6],")"]],
+[2109,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

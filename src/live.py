@@ -74,6 +74,40 @@ def label_accessors(data, index, localize):
     return b"".join(pieces).decode()
 
 
+def scan_language(code, names, localize, formatter):
+    """Keep extension diagnostics in the scan's locale, even during a live switch.
+
+    Devin rechecks a cached scan after three seconds, comparing its full result,
+    including localized warnings. Pass a per-scan translator through the three
+    synchronous helpers. Keep their checks and the cache comparison intact.
+    """
+    validate, compatible, version = names
+    for name, params in [(validate, "r,o,e,t,i"), (compatible, "r,o,e,t,i"), (version, "r,o,e,t=[]")]:
+        head = f"function {name}({params})"
+        code = once(code, head, f"function {name}({params},__devinDiagnostic={localize})")
+    for fn, args, lookup in [
+        (validate, "t.productVersion,t.productDate,t.location,e.manifest,e.isBuiltin", "__devinScanText(t.translations)"),
+        (compatible, "r,o,t,i,s", "__devinDiagnostic"),
+        (version, "r,o,e.engines.vscode,i", "__devinDiagnostic"),
+    ]:
+        code = once(code, f"{fn}({args})", f"{fn}({args},{lookup})")
+    start = code.index(f"function {validate}(")
+    end = code.index("}function ", code.index(f"function {version}(", start))
+    diagnostic = code[start:end]
+    for ident in range(4923, 4942):
+        diagnostic = once(diagnostic, f"{localize}({ident},null", f"__devinDiagnostic({ident},null")
+    return code[:start] + diagnostic + code[end:] + '''
+function __devinScanText(translations) {
+    // A window can have switched to English while the extension host is still
+    // scanning with the Simplified Chinese pack it loaded at process startup.
+    const pack = translations?.vscode;
+    if (pack && !pack.toLowerCase().includes("ms-ceintl.vscode-language-pack-zh-hans-")) return ''' + localize + ''';
+    const table = __devinScanMessages[pack ? "zh-cn" : "en"];
+    return (id, fallback, ...args) => ''' + formatter + '''(table[id] ?? fallback, args);
+}
+'''
+
+
 def renderer(repository, rel, data, bindings=None):
     standard = rel == WORKBENCH
     mode = "workbench" if standard else "sessions"
@@ -89,9 +123,12 @@ def renderer(repository, rel, data, bindings=None):
     code = once(code, f"{state}={captured},", f"{state}=globalThis._VSCODE_NLS_LANGUAGE||{captured},")
     marker = f"function r(){{return {state}}}t.value=r;"
     code = once(code, marker, marker + f"__devinOnLanguage(()=>{{{state}=globalThis._VSCODE_NLS_LANGUAGE}});")
-    fallback = "o" if standard else "i"
+    fallback = cfg.get("argument", "o" if standard else "i")
     formatter = "DQt" if standard else "A1n"
     formatter = cfg.get("formatter", formatter)
+    if "scanDiagnostics" in cfg:
+        imports += 'import {messages as __devinScanMessages} from "' + module_path + 'devin-live-messages.js";\n'
+        code = scan_language(code, cfg["scanDiagnostics"], localize, formatter)
     start = code.index(f"function {desc}(r,{fallback},...e){{let t;typeof r==")
     end = code.index("}function ", start) + 1
     code = code[:start] + (f'function {desc}(r,{fallback},...e){{return{{get value(){{return '
@@ -137,12 +174,16 @@ def renderer(repository, rel, data, bindings=None):
                 + ready.replace("登录到Devin", "登录 Devin"))
     if bindings:
         ready = 'this.changelogNudge.classList.add("dismissible"),'
-        code = once(code, ready, ready + '''(()=>{
+        refresh = '''(()=>{
             const refresh=()=>{const zh=__devinDesktopZhLocale(),text=this.changelogNudge.firstChild;
                 if(text?.nodeType===3)text.data=zh?"查看更新日志":"View Changelog";
                 a.title=zh?"关闭":"Dismiss";
                 this.versionUpdateNudge.textContent=zh?"有可用更新":"Update available"};
-            refresh();this._register(__devinOnLanguage(refresh));})(),''')
+            refresh();this._register(__devinOnLanguage(refresh));})(),'''
+        if cfg.get("refreshUpdate"):
+            refresh = refresh.replace('this.versionUpdateNudge.textContent=zh?"有可用更新":"Update available"',
+                                      'this.updateVersionUpdateNudgeUI()')
+        code = once(code, ready, ready + refresh)
     ready = "update(e){if(this.label.showProgress=e.showProgress??!1,"
     code = once(code, ready, """update(e){
         if(this.container.id==="codeium.windsurf.settings"){
@@ -161,9 +202,21 @@ def renderer(repository, rel, data, bindings=None):
         # Give the menu builder the original message identity for subsequent renders.
         begin, end = code.index(cfg.get("menuStart", 'hjt(aB,"File"')), code.index(cfg.get("menuEnd", 'var Sns="devinPreview"'))
         block = code[begin:end]
-        block = re.sub(r'(?<!return )\bd\((258[2-8]\d),null\)', r'__devinMenuTitle(\1)', block)
+        if "menuIds" in cfg:
+            first, last = cfg["menuIds"]
+            calls = r'(?<!return )\b' + re.escape(localize) + r'\((\d+),null\)'
+            def menu_title(match):
+                ident = int(match.group(1))
+                if not first <= ident <= last:
+                    raise ValueError("菜单消息编号超出此版本范围")
+                return f"__devinMenuTitle({ident})"
+            block, count = re.subn(calls, menu_title, block)
+            if count != cfg["menuCount"]:
+                raise ValueError("菜单消息数量与此版本不符")
+        else:
+            block = re.sub(r'(?<!return )\bd\((258[2-8]\d),null\)', r'__devinMenuTitle(\1)', block)
         code = code[:begin] + block + code[end:]
-        code += '\nfunction __devinMenuTitle(id){return {get value(){return d(id,null)},original:__devinOriginalMessage(id)}}\n'
+        code += '\nfunction __devinMenuTitle(id){return {get value(){return ' + localize + '(id,null)},original:__devinOriginalMessage(id)}}\n'
         menu_when = cfg.get("menuWhen", "Pu")
         code = once(code, "original:o,mnemonicTitle:e},when:" + menu_when, "original:o,get mnemonicTitle(){return e.value}},when:" + menu_when)
         code = once(code, "y=j.any(v.onDidChangeWindsurfUserSettings,", "y=j.any(__devinOnLanguage,v.onDidChangeWindsurfUserSettings,")
@@ -189,7 +242,7 @@ def renderer(repository, rel, data, bindings=None):
                     "await this.writeLocaleValue(void 0),__devinReflectNativeChoice(void 0)," + current)
     service, params, inject, token = cfg.get("injection", ("R7t", "o,e,t,i,n,s,a,c,l,u,p,h", "m(11,ht)", "m(12,oXi)") if standard
                                             else ("Csn", "i,e,t,n,o,s,a,u,d,p,h,f", "b(11,Zo)", "b(12,ZTo)"))
-    pick = "async setLocale(" + ("o" if standard else "i") + ",e=!1){let t=" + ("o" if standard else "i") + ".id;"
+    pick = "async setLocale(" + fallback + ",e=!1){let t=" + fallback + ".id;"
     ready = service + "=class{constructor(" + params + "){this.jsonEditingService="
     code = once(code, ready, ready.replace("){this.", ",liveMenubar){this.liveMenubar=liveMenubar;this."))
     code = once(code, inject + "]," + service + ")", inject + "," + token + "]," + service + ")")

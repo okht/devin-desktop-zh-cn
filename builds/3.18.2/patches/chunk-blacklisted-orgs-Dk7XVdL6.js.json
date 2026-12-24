@@ -1,0 +1,21 @@
+[
+[1232,39,["(__devinDesktopZhLocale()?\"成功将组织列入黑名单\":",[1232,39],")"]],
+[1362,34,["(__devinDesktopZhLocale()?\"未能将组织列入黑名单\":",[1362,34],")"]],
+[1597,37,["(__devinDesktopZhLocale()?\"从黑名单中移除组织\":",[1597,37],")"]],
+[1722,46,["(__devinDesktopZhLocale()?\"未能将组织从黑名单中移除\":",[1722,46],")"]],
+[2377,38,["(__devinDesktopZhLocale()?\"加载黑名单组织…\":",[2377,38],")"]],
+[2729,30,["(__devinDesktopZhLocale()?\"添加黑名单组织\":",[2729,30],")"]],
+[2900,32,["(__devinDesktopZhLocale()?\"输入 GitHub 组织名称\":",[2900,32],")"]],
+[3130,9,["(__devinDesktopZhLocale()?\"添加中…\":",[3130,9],")"]],
+[3142,18,["(__devinDesktopZhLocale()?\"加入黑名单\":",[3142,18],")"]],
+[3377,36,["(__devinDesktopZhLocale()?\"被列入黑名单的 GitHub 组织\":",[3377,36],")"]],
+[3897,21,["(__devinDesktopZhLocale()?\"GitHub 组织\":",[3897,21],")"]],
+[4028,9,["(__devinDesktopZhLocale()?\"操作\":",[4028,9],")"]],
+[4756,8,["(__devinDesktopZhLocale()?\"移除\":",[4756,8],")"]],
+[4959,44,["(__devinDesktopZhLocale()?\"当前没有组织被列入黑名单。\":",[4959,44],")"]],
+[5104,24,["(__devinDesktopZhLocale()?\"从黑名单中移除？\":",[5104,24],")"]],
+[5141,71,["(__devinDesktopZhLocale()?\"你确定要将该组织从黑名单中移除吗？\":",[5141,71],")"]],
+[5609,34,["(__devinDesktopZhLocale()?\"被列入黑名单的 GitHub 组织\":",[5609,34],")"]],
+[5707,96,["(__devinDesktopZhLocale()?\"管理被阻止在单个令牌集成中使用的 GitHub 组织。\":",[5707,96],")"]],
+[5913,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

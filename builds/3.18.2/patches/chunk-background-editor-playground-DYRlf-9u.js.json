@@ -1,0 +1,6 @@
+[
+[922,6,["(__devinDesktopZhLocale()?\"发送\":",[922,6],")"]],
+[1601,13,["(__devinDesktopZhLocale()?\"关闭面板\":",[1601,13],")"]],
+[1615,12,["(__devinDesktopZhLocale()?\"打开面板\":",[1615,12],")"]],
+[2241,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

@@ -1,0 +1,9 @@
+[
+[351,104,["(__devinDesktopZhLocale()?\"限制会话所有者对其写入访问的行：一个标签、一个开关以及一行文本。\":",[351,104],")"]],
+[627,7,["(__devinDesktopZhLocale()?\"基本\":",[627,7],")"]],
+[734,66,["(__devinDesktopZhLocale()?\"只有你能够向这个会话进行写入。其他有访问权限的人可以阅读。\":",[734,66],")"]],
+[801,63,["(__devinDesktopZhLocale()?\"具有写入权限的人员和角色可以写入此会话。\":",[801,63],")"]],
+[918,10,["(__devinDesktopZhLocale()?\"已禁用\":",[918,10],")"]],
+[1218,56,["(__devinDesktopZhLocale()?\"在关闭此设备之前，请先断开本地机器的连接。\":",[1218,56],")"]],
+[2276,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

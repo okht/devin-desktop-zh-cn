@@ -1,0 +1,5 @@
+[
+[49051,41,["(__devinDesktopZhLocale()?\"Devin 和 Sequence 的阶段是相同的。\":",[49051,41],")"]],
+[49093,43,["(__devinDesktopZhLocale()?\"Devin 或Sequence 中未配置任何阶段\":",[49093,43],")"]],
+[49480,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

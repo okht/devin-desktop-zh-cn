@@ -1,0 +1,10 @@
+[
+[2507,10,["(__devinDesktopZhLocale()?\"会话\":",[2507,10],")"]],
+[2536,18,["(__devinDesktopZhLocale()?\"搜索会话…\":",[2536,18],")"]],
+[2727,163,["(__devinDesktopZhLocale()?\"sidebar 会话组的头部行，包含可折叠的搜索输入框、新会话按钮、可选的引导操作槽位，以及可选的尾随菜单内容\":",[2727,163],")"]],
+[2983,9,["(__devinDesktopZhLocale()?\"默认\":",[2983,9],")"]],
+[3262,26,["(__devinDesktopZhLocale()?\"使用 leadingActions 槽位\":",[3262,26],")"]],
+[3745,18,["(__devinDesktopZhLocale()?\"智能体连接器\":",[3745,18],")"]],
+[3824,34,["(__devinDesktopZhLocale()?\"侧边栏会话组标题属性\":",[3824,34],")"]],
+[5419,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

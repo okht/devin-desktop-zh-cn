@@ -1,0 +1,6 @@
+[
+[32705,13,["(__devinDesktopZhLocale()?\"红网攻击\":",[32705,13],")"]],
+[32829,13,["(__devinDesktopZhLocale()?\"红网攻击\":",[32829,13],")"]],
+[32916,444,["(__devinDesktopZhLocale()?\"该组织的渗透测试目标。红队操作员可以查看并修改这些目标，并为每个账户启动扫描。账户访问列表上的员工可以在此查看并验证这些目标，除此之外无需其他操作：添加目标、其凭据并启动扫描需要成为该组织的成员，并且必须在红队页面上进行。对于操作员来说，扫描页面、发现结果和资产在应用程序中以自己的身份打开：他们不需要成为该组织的成员。\":",[32916,444],")"]],
+[34021,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

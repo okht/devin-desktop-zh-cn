@@ -1,0 +1,20 @@
+[
+[328,57,["(__devinDesktopZhLocale()?\"如何圆角，以及嵌套角如何相互关联。\":",[328,57],")"]],
+[418,172,["(__devinDesktopZhLocale()?\"Radius 不是按组件类型分配的。它是等径的：先选择容器的外半径，然后减去内嵌部分的半径，得到内部嵌套部分的半径。\":",[418,172],")"]],
+[689,60,["(__devinDesktopZhLocale()?\"这使得嵌套的角落在任何大小或密度下都能保持平行。\":",[689,60],")"]],
+[772,20,["(__devinDesktopZhLocale()?\"同心角\":",[772,20],")"]],
+[825,122,["(__devinDesktopZhLocale()?\"一个 12 像素的卡片，带有 4 像素的填充，里面包含一个 8 像素的部分。使用相同的半径会使内角看起来过于圆润。\":",[825,122],")"]],
+[969,34,["(__devinDesktopZhLocale()?\"12px 外边距，4px 内边距，8px 内边距\":",[969,34],")"]],
+[1626,17,["(__devinDesktopZhLocale()?\"8px 内联 12px\":",[1626,17],")"]],
+[1715,12,["(__devinDesktopZhLocale()?\"同心\":",[1715,12],")"]],
+[1992,18,["(__devinDesktopZhLocale()?\"12px 内嵌 12px\":",[1992,18],")"]],
+[2082,16,["(__devinDesktopZhLocale()?\"非同心\":",[2082,16],")"]],
+[2132,7,["(__devinDesktopZhLocale()?\"比例\":",[2132,7],")"]],
+[2172,99,["(__devinDesktopZhLocale()?\"通过减去插图，可以生成一个阶梯式的刻度，从最小的控制项一直到独立的对话框。\":",[2172,99],")"]],
+[2419,7,["(__devinDesktopZhLocale()?\"拉迪亚\":",[2419,7],")"]],
+[2677,12,["(__devinDesktopZhLocale()?\"指南\":",[2677,12],")"]],
+[2750,107,["(__devinDesktopZhLocale()?\"让组件自行设置半径。普通按钮保持 6px 大小；只有对话框页脚的按钮采用圆角设计。\":",[2750,107],")"]],
+[2891,120,["(__devinDesktopZhLocale()?\"添加悬停操作栏等内嵌部件时，保持部件圆角不变，调整容器的圆角以与之匹配。\":",[2891,120],")"]],
+[3045,77,["(__devinDesktopZhLocale()?\"请不要在一个视图中混合没有同心关系的半径。\":",[3045,77],")"]],
+[4575,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

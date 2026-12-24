@@ -1,0 +1,12 @@
+[
+[4376,7,["(__devinDesktopZhLocale()?\"用量\":",[4376,7],")"]],
+[4644,13,["(__devinDesktopZhLocale()?\"构图\":",[4644,13],")"]],
+[4731,42,["(__devinDesktopZhLocale()?\"使用以下结构来构建\":",[4731,42],")"]],
+[5055,10,["(__devinDesktopZhLocale()?\"示例\":",[5055,10],")"]],
+[5203,15,["(__devinDesktopZhLocale()?\"API 参考\":",[5203,15],")"]],
+[5651,6,["(__devinDesktopZhLocale()?\"道具\":",[5651,6],")"]],
+[5693,6,["(__devinDesktopZhLocale()?\"类型\":",[5693,6],")"]],
+[5735,9,["(__devinDesktopZhLocale()?\"默认\":",[5735,9],")"]],
+[5813,13,["(__devinDesktopZhLocale()?\"说明\":",[5813,13],")"]],
+[7656,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

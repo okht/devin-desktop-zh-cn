@@ -1,0 +1,9 @@
+[
+[828,7,["(__devinDesktopZhLocale()?\"重置\":",[828,7],")"]],
+[880,26,["(__devinDesktopZhLocale()?\"MCP 引述网址卡\":",[880,26],")"]],
+[919,151,["(__devinDesktopZhLocale()?\"当 MCP 服务器要求用户打开链接时，会显示此界面。在新标签页中打开 HTTPS 链接后，卡片会显示「已完成」，并提供一个菜单以重新打开链接。\":",[919,151],")"]],
+[1100,36,["(__devinDesktopZhLocale()?\"待定（点击链接后，再点击「完成」）\":",[1100,36],")"]],
+[1475,26,["(__devinDesktopZhLocale()?\"链接到另一个网站\":",[1475,26],")"]],
+[1671,8,["(__devinDesktopZhLocale()?\"状态\":",[1671,8],")"]],
+[2859,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

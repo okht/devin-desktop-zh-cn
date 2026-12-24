@@ -1,0 +1,17 @@
+[
+[351,72,["(__devinDesktopZhLocale()?\"表单控件的文本标题，以原生标签元素的形式呈现。\":",[351,72],")"]],
+[524,7,["(__devinDesktopZhLocale()?\"基本\":",[524,7],")"]],
+[731,11,["(__devinDesktopZhLocale()?\"全名\":",[731,11],")"]],
+[783,10,["(__devinDesktopZhLocale()?\"简·多伊\":",[783,10],")"]],
+[820,15,["(__devinDesktopZhLocale()?\"带有复选框\":",[820,15],")"]],
+[1012,14,["(__devinDesktopZhLocale()?\"接受条款\":",[1012,14],")"]],
+[1051,13,["(__devinDesktopZhLocale()?\"使用开关\":",[1051,13],")"]],
+[1335,15,["(__devinDesktopZhLocale()?\"通知\":",[1335,15],")"]],
+[1414,10,["(__devinDesktopZhLocale()?\"已禁用\":",[1414,10],")"]],
+[1653,7,["(__devinDesktopZhLocale()?\"邮箱\":",[1653,7],")"]],
+[1714,10,["(__devinDesktopZhLocale()?\"已禁用\":",[1714,10],")"]],
+[1751,11,["(__devinDesktopZhLocale()?\"次要\":",[1751,11],")"]],
+[1896,17,["(__devinDesktopZhLocale()?\"辅助字段\":",[1896,17],")"]],
+[1940,7,["(__devinDesktopZhLocale()?\"标签\":",[1940,7],")"]],
+[2454,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

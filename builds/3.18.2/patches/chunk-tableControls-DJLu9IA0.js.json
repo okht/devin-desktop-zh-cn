@@ -1,0 +1,8 @@
+[
+[1561,18,["(__devinDesktopZhLocale()?\"加载请求\":",[1561,18],")"]],
+[1647,67,["(__devinDesktopZhLocale()?\"你无法访问这些请求。再次尝试是没有帮助的。\":",[1647,67],")"]],
+[1748,25,["(__devinDesktopZhLocale()?\"无法加载请求。\":",[1748,25],")"]],
+[1840,11,["(__devinDesktopZhLocale()?\"重试\":",[1840,11],")"]],
+[1922,18,["(__devinDesktopZhLocale()?\"目前还没有请求。\":",[1922,18],")"]],
+[5533,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

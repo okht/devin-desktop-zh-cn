@@ -1,0 +1,11 @@
+[
+[5195,9,["(__devinDesktopZhLocale()?\"放大\":",[5195,9],")"]],
+[5218,9,["(__devinDesktopZhLocale()?\"放大\":",[5218,9],")"]],
+[5356,10,["(__devinDesktopZhLocale()?\"缩小视图\":",[5356,10],")"]],
+[5380,10,["(__devinDesktopZhLocale()?\"缩小视图\":",[5380,10],")"]],
+[5524,10,["(__devinDesktopZhLocale()?\"拟合视图\":",[5524,10],")"]],
+[5548,10,["(__devinDesktopZhLocale()?\"拟合视图\":",[5548,10],")"]],
+[5755,22,["(__devinDesktopZhLocale()?\"切换互动性\":",[5755,22],")"]],
+[5791,22,["(__devinDesktopZhLocale()?\"切换互动性\":",[5791,22],")"]],
+[55260,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

@@ -1,0 +1,23 @@
+[
+[1212,19,["(__devinDesktopZhLocale()?\"语音输入级别\":",[1212,19],")"]],
+[1689,11,["(__devinDesktopZhLocale()?\"显示药片\":",[1689,11],")"]],
+[1785,11,["(__devinDesktopZhLocale()?\"隐藏药片\":",[1785,11],")"]],
+[1871,8,["(__devinDesktopZhLocale()?\"切换\":",[1871,8],")"]],
+[2424,15,["(__devinDesktopZhLocale()?\"本地开发组织\":",[2424,15],")"]],
+[2881,10,["(__devinDesktopZhLocale()?\"会话\":",[2881,10],")"]],
+[3024,10,["(__devinDesktopZhLocale()?\"会话 \":",[3024,10],")"]],
+[3454,10,["(__devinDesktopZhLocale()?\"设置\":",[3454,10],")"]],
+[4065,14,["(__devinDesktopZhLocale()?\"页面内容\":",[4065,14],")"]],
+[4579,68,["(__devinDesktopZhLocale()?\"在另一个会话中正在进行语音通话时显示侧边栏药丸\":",[4579,68],")"]],
+[4740,12,["(__devinDesktopZhLocale()?\"侧边栏\":",[4740,12],")"]],
+[5077,8,["(__devinDesktopZhLocale()?\"活跃\":",[5077,8],")"]],
+[5413,20,["(__devinDesktopZhLocale()?\"闲置标签（静音）\":",[5413,20],")"]],
+[5648,19,["(__devinDesktopZhLocale()?\"语音输入级别\":",[5648,19],")"]],
+[5693,20,["(__devinDesktopZhLocale()?\"紧凑型闲置标签\":",[5693,20],")"]],
+[6102,7,["(__devinDesktopZhLocale()?\"空间\":",[6102,7],")"]],
+[6127,19,["(__devinDesktopZhLocale()?\"语音输入级别\":",[6127,19],")"]],
+[6174,9,["(__devinDesktopZhLocale()?\"响铃\":",[6174,9],")"]],
+[6558,14,["(__devinDesktopZhLocale()?\"重新连接\":",[6558,14],")"]],
+[6877,28,["(__devinDesktopZhLocale()?\"侧边栏语音通话药丸道具\":",[6877,28],")"]],
+[8256,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

@@ -1,0 +1,4 @@
+[
+[88868,5,["(__devinDesktopZhLocale()?\"机器人\":",[88868,5],")"]],
+[94321,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

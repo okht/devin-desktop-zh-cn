@@ -1,0 +1,11 @@
+[
+[1059,17,["(__devinDesktopZhLocale()?\"错误 ID 查询\":",[1059,17],")"]],
+[1148,122,["(__devinDesktopZhLocale()?\"在错误边界页面上输入用户显示的错误 ID，以获取对应 Datadog RUM 资源的链接。\":",[1148,122],")"]],
+[1638,28,["(__devinDesktopZhLocale()?\"v:abc123... 或者 s:def456...\":",[1638,28],")"]],
+[1761,8,["(__devinDesktopZhLocale()?\"查找\":",[1761,8],")"]],
+[2146,7,["(__devinDesktopZhLocale()?\"类型:\":",[2146,7],")"]],
+[2237,10,["(__devinDesktopZhLocale()?\"RUM 视图\":",[2237,10],")"]],
+[2248,13,["(__devinDesktopZhLocale()?\"会话记录\":",[2248,13],")"]],
+[2682,17,["(__devinDesktopZhLocale()?\"在 Datadog 中打开\":",[2682,17],")"]],
+[2778,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

@@ -1,0 +1,19 @@
+[
+[505,58,["(__devinDesktopZhLocale()?\"无数据的加载列表或视图的边界卡片\":",[505,58],")"]],
+[803,27,["(__devinDesktopZhLocale()?\"真正的空状态带有操作\":",[803,27],")"]],
+[1354,17,["(__devinDesktopZhLocale()?\"目前还没有消息。\":",[1354,17],")"]],
+[1396,44,["(__devinDesktopZhLocale()?\"发送一条消息以开始对话。\":",[1396,44],")"]],
+[1536,14,["(__devinDesktopZhLocale()?\" 新消息\":",[1536,14],")"]],
+[1580,28,["(__devinDesktopZhLocale()?\"过滤无匹配项（内联）\":",[1580,28],")"]],
+[1900,22,["(__devinDesktopZhLocale()?\"无匹配消息\":",[1900,22],")"]],
+[1947,25,["(__devinDesktopZhLocale()?\"换个搜索词试试。\":",[1947,25],")"]],
+[2001,23,["(__devinDesktopZhLocale()?\"小提示\":",[2001,23],")"]],
+[2329,29,["(__devinDesktopZhLocale()?\"无法预览此文件\":",[2329,29],")"]],
+[2427,10,["(__devinDesktopZhLocale()?\"下载\":",[2427,10],")"]],
+[2466,30,["(__devinDesktopZhLocale()?\"无操作的无用空值\":",[2466,30],")"]],
+[2885,15,["(__devinDesktopZhLocale()?\"暂无令牌\":",[2885,15],")"]],
+[2925,33,["(__devinDesktopZhLocale()?\"你创建的令牌会出现在这里。\":",[2925,33],")"]],
+[2990,17,["(__devinDesktopZhLocale()?\"EmptyRoot 属性\":",[2990,17],")"]],
+[3037,17,["(__devinDesktopZhLocale()?\"EmptyIcon 属性\":",[3037,17],")"]],
+[3492,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

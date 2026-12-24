@@ -1,0 +1,5 @@
+[
+[20291,79,["(__devinDesktopZhLocale()?\"重新认证以继续。你将回到这里——再次点击「冒充」。\":",[20291,79],")"]],
+[101810,25,["(__devinDesktopZhLocale()?\"停止冒充用户\":",[101810,25],")"]],
+[134881,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

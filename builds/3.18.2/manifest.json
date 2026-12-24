@@ -1,0 +1,2753 @@
+{
+  "packId": "ms-ceintl.vscode-language-pack-zh-hans",
+  "packUUID": "e4ee7751-6514-4731-9cdb-7580ffa9e70b",
+  "packVersion": "1.148.0",
+  "packHash": "e87dc132730f259086a2927e1dc9829f",
+  "appVersion": "3.18.2",
+  "editorVersion": "1.149.1",
+  "commit": "b22fc24837bd3ed25768af47d2f58185381c8a81",
+  "host": "out/vs/workbench/devin-webapp-host/assets/chunk-entry-host-standalone-C0JoDnM_.js",
+  "sparseCatalog": true,
+  "nls": {
+    "keys": "5b20e88f3604e22908b96eb6eb7843151a187824313ec84f7f80bc3930b179ea",
+    "messages": "4120de0bb5e094c999797132290d3cff74c3285467cb0a9af2f2262803e7da7b"
+  },
+  "bindings": {
+    "workbench": {
+      "nls": [
+        "u",
+        "B"
+      ],
+      "platform": [
+        "Ys",
+        "SBi"
+      ],
+      "formatter": "Q1i",
+      "menus": [
+        "_fe",
+        "U"
+      ],
+      "selection": [
+        "uPc",
+        "pPc",
+        "hPc",
+        "mPc"
+      ],
+      "selectionIds": [
+        9657,
+        9656,
+        9635,
+        9634
+      ],
+      "languageNames": "kte",
+      "login": "this.loginNudge.textContent=\"Log in to Devin\"",
+      "menuStart": "WFi(sG,\"File\"",
+      "menuEnd": "var q0d=100",
+      "menuWhen": "ta",
+      "menuIds": [
+        33166,
+        33220
+      ],
+      "menuCount": 55,
+      "localeService": "die",
+      "localeState": "Sk",
+      "injection": [
+        "zHi",
+        "o,e,t,i,n,s,a,c,l,d,p,h",
+        "m(11,Ct)",
+        "m(12,N7o)"
+      ],
+      "refreshUpdate": true,
+      "scanDiagnostics": [
+        "Dvs",
+        "xLc",
+        "Pvs"
+      ]
+    },
+    "sessions": {
+      "nls": [
+        "d",
+        "U"
+      ],
+      "argument": "o",
+      "platform": [
+        "xa",
+        "rOi"
+      ],
+      "formatter": "NNi",
+      "menus": [
+        "Ege",
+        "K"
+      ],
+      "selection": [
+        "Nhc",
+        "Ohc",
+        "Fhc",
+        "Hhc"
+      ],
+      "selectionIds": [
+        9657,
+        9656,
+        9635,
+        9634
+      ],
+      "languageNames": "lee",
+      "login": "this.loginNudge.textContent=\"Log in to Devin\"",
+      "localeState": "mk",
+      "injection": [
+        "QAi",
+        "o,e,t,i,n,s,a,c,l,u,p,h",
+        "m(11,Et)",
+        "m(12,q1o)"
+      ],
+      "refreshUpdate": true,
+      "scanDiagnostics": [
+        "fss",
+        "zfc",
+        "vss"
+      ]
+    },
+    "hostReact": [
+      "Lp.prototype.render=Ip.prototype.render=function(e){",
+      "e",
+      "n",
+      "N",
+      "Is"
+    ]
+  },
+  "files": [
+    {
+      "path": "extensions/windsurf-dev-containers/package.json",
+      "original": "cf9ae4f33ec473372ea46b27606963642f03f43e322dc0d89ee832d22a0b4965",
+      "localized": "6d075f37d207b42c0dc3a21581db56aa9ea65f90b047e1d9c26ec93295f7b296",
+      "type": "extension"
+    },
+    {
+      "path": "extensions/windsurf-dev-containers/package.nls.json",
+      "original": null,
+      "localized": "a5c04f7b952af725d48e73a366fca292e5d6b78a68ac5735174eeb62169940e9",
+      "type": "extension"
+    },
+    {
+      "path": "extensions/windsurf-dev-containers/package.nls.zh-cn.json",
+      "original": null,
+      "localized": "72363879e6f62147c8ae7f22101b3300d9305de5c97ff78488c88c09b8d83269",
+      "type": "extension"
+    },
+    {
+      "path": "extensions/windsurf-remote-devin/package.json",
+      "original": "8e07803ea1da22b165ea853b1b1b074a12d20581b6ed5ccf46375df465e3d83c",
+      "localized": "b2a6a39c109eb1a2a4e109960179461dad484b02e86295c14f1449a31f1628d0",
+      "type": "extension"
+    },
+    {
+      "path": "extensions/windsurf-remote-devin/package.nls.json",
+      "original": null,
+      "localized": "85d8b578a007b7651eb66a865f752736e4865d809f9c22af4e8a342a743223dc",
+      "type": "extension"
+    },
+    {
+      "path": "extensions/windsurf-remote-devin/package.nls.zh-cn.json",
+      "original": null,
+      "localized": "4b6f74e3c59a0d258bcfd30cb1422074a65193e3642c1929ef15637aabe4f9c6",
+      "type": "extension"
+    },
+    {
+      "path": "extensions/windsurf-remote-openssh/package.json",
+      "original": "a69546e03e9427f6c54e45d6192c054fbafd1fab229a6c3c2dd33de3ab522bdf",
+      "localized": "0864676d824252825fd7c294a33af91c9288e2d1e3115f7a33a5ef4f85a6d0cf",
+      "type": "extension"
+    },
+    {
+      "path": "extensions/windsurf-remote-openssh/package.nls.json",
+      "original": null,
+      "localized": "1ae41ee0f8a16c976b17b38c264da1a4d6bf82200ae60601fe77c7535186e7e9",
+      "type": "extension"
+    },
+    {
+      "path": "extensions/windsurf-remote-openssh/package.nls.zh-cn.json",
+      "original": null,
+      "localized": "c1d5e7a56ac3d66d29711214bfd84940091a8f3a2cffa2484d2066c6a696578d",
+      "type": "extension"
+    },
+    {
+      "path": "extensions/windsurf-remote-wsl/package.json",
+      "original": "9b1db4ed97e2f4b5b783057464c1e52d373de7004ecb2ea95c5fd0c410445689",
+      "localized": "031c368cd6c809ab8418069a09532c830a334ff303389a671267b57be0da9104",
+      "type": "extension"
+    },
+    {
+      "path": "extensions/windsurf-remote-wsl/package.nls.json",
+      "original": null,
+      "localized": "a0f6bda5c4a45618dc563f23b6104a6cdf89f07c438f91bd9982f8874f63f9f8",
+      "type": "extension"
+    },
+    {
+      "path": "extensions/windsurf-remote-wsl/package.nls.zh-cn.json",
+      "original": null,
+      "localized": "3bbdf680544fd08c22d3753749459a4160559809d0bf469d2f87f9aed4b44f77",
+      "type": "extension"
+    },
+    {
+      "path": "extensions/windsurf/package.json",
+      "original": "efad776511097288d02459f29018cbe94cbbb6fdbfae73b975a8bcc9c38bce27",
+      "localized": "7413b064904692c1bc7efc054cbcd02167411b639f7c143ac7e06c58d65bf11f",
+      "type": "extension"
+    },
+    {
+      "path": "extensions/windsurf/package.nls.json",
+      "original": null,
+      "localized": "2d62e9951499e20b740a7c8fc21099b950b9861a0f8f3647141f24a4307c1bfc",
+      "type": "extension"
+    },
+    {
+      "path": "extensions/windsurf/package.nls.zh-cn.json",
+      "original": null,
+      "localized": "fc48c356f3dd7ae4830b3b2d945826b6ca807df42d24555b769af793da727f91",
+      "type": "extension"
+    },
+    {
+      "path": "ms-ceintl.vscode-language-pack-zh-hans-1.148.0-universal/translations/main.i18n.json",
+      "original": "65e6cc83b51025249dc3e3086f052e9fb3b9ea450b84494e6b6c906ef7441a45",
+      "localized": "df8bd380269af584db04d9fce1a5adb07758dbdb885ef9d399b2c0567967c8fb",
+      "type": "editor"
+    },
+    {
+      "path": "out/mainImpl.js",
+      "original": "2ab8d412e8c283e91ae445ae162e6e73398270ce0aea0e41d1e1575a0d42054f",
+      "localized": "e4e2a2f3faee3e956e772fdc65a95dabf73c730a8166e259bfc70f15979d19fc",
+      "type": "live-main"
+    },
+    {
+      "path": "out/vs/sessions/sessions.desktop.main.js",
+      "original": "18645b889dd31e1d3c244612a30ec0165e12fa74a0f5067fa0a8ce336ab8eb54",
+      "localized": "08b89bc8b9e873c2a69e946de773f80f166b5a93416a709e58b1290a4d3c1a61",
+      "type": "edits",
+      "patch": "patches/sessions.desktop.main.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-live-language.js",
+      "original": null,
+      "localized": "c4916c8be128972b2716642cb8d8a413e4f432d5b9b065e1f5889eea4661ce58",
+      "type": "live-runtime"
+    },
+    {
+      "path": "out/vs/workbench/devin-live-messages.js",
+      "original": null,
+      "localized": "e63fe513d359d397b5b6d33db232bf4a634941d99bc252a5d005a50bfca3be49",
+      "type": "live-messages"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-AddSecret-CG0J7p-C.js",
+      "original": "6df257bbe69e0890ab6d9c619387abb845e579eea6d70bfde380876c0489818e",
+      "localized": "ba7ad75e89ccae3dec9c13b25dcec623748c2d714c8d0da0ae9a80010989e44c",
+      "type": "edits",
+      "patch": "patches/chunk-AddSecret-CG0J7p-C.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-AdminEnterpriseSSO-DbfUVPhs.js",
+      "original": "196e861730a807d3bb30e704021046742a73c3a1b9e44c7e0512892ec4d4765e",
+      "localized": "f695aee7515dc9a87c4008f98c9a288d18342a631af45a6825f0639837abd3b0",
+      "type": "edits",
+      "patch": "patches/chunk-AdminEnterpriseSSO-DbfUVPhs.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-AdminFilterMenus-C2blIGb_.js",
+      "original": "c085cd6670d21d8f5c60f7135241eb76e4f4931048bd16f5d1d8c97b8ea1b395",
+      "localized": "3e4a5f7a9e51863f9bfde8f218934e40029b51d4fa6f759008a3174b7a4688b1",
+      "type": "edits",
+      "patch": "patches/chunk-AdminFilterMenus-C2blIGb_.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-AdminProductivityPanel-DHdudA97.js",
+      "original": "927dfee7e04f33a31d44896fd998eb69654c45918e807fc34b78c7bf3f18d941",
+      "localized": "7faeb291f3cb4905f9d92d61f9e022d0ce4007dfc59bb2db71a88528694da34b",
+      "type": "edits",
+      "patch": "patches/chunk-AdminProductivityPanel-DHdudA97.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-AdminRemoveMemberDialog-BGuT-bO8.js",
+      "original": "5cb7a2503d03eec91086072b4616675d620ef1ad4b5fc7e1c0b597e2571e917f",
+      "localized": "74b7d3b00f1f32d2186e3827b47a071173aff05272198fa455e6ef197e073b37",
+      "type": "edits",
+      "patch": "patches/chunk-AdminRemoveMemberDialog-BGuT-bO8.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-AdminSearchInput-CmV315lZ.js",
+      "original": "4b54cb6dfb51528ffcfd00e2427c8f5310569c4f6afb41fc879a9ace0077013f",
+      "localized": "51931b9a77fff5b3b36edcff770969ba0b70a7b5022491ea5353d8d90f93c5d9",
+      "type": "edits",
+      "patch": "patches/chunk-AdminSearchInput-CmV315lZ.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-AdminSessionsPanel-Dqc8Rm4B.js",
+      "original": "953c743346b0acfbecec0f3831a7b5c5d52b143d9cbe2fe79c121dcc3349b66d",
+      "localized": "f45acb35d8b25b80a13befc838e8acf369fdddf3d7c3bc535fdc8bf4499203bc",
+      "type": "edits",
+      "patch": "patches/chunk-AdminSessionsPanel-Dqc8Rm4B.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-BillingPhasesDiff-Bz1icWTg.js",
+      "original": "149f6d45f3accac3469fceacb7e262b3d44b480acf0a8895deb93861522687cd",
+      "localized": "a42fd20f970b4846342fb104a84017763c9fc14099ca741309e747a0ff9fce38",
+      "type": "edits",
+      "patch": "patches/chunk-BillingPhasesDiff-Bz1icWTg.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-BillingPromotionDetailPage-2Tx18OHe.js",
+      "original": "38e4af36bfb9e3f2a1b76a1952a31257987f83f72a38efa85ce4fb6a6831ccd2",
+      "localized": "0a51c6b06c002046bfeaeba47746314ef9ee49128933abdf0b961b35188ec349",
+      "type": "edits",
+      "patch": "patches/chunk-BillingPromotionDetailPage-2Tx18OHe.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-BillingPromotionsPage-DHc9fWiE.js",
+      "original": "7df6c7c4361edcd142f11fdad4ffcbffb2798a81a550a37f7e4bfca0b83640f5",
+      "localized": "f1469fb2813ad6d588d19b10c871ba3f89f8765ef094a8e560b63d97b593cd16",
+      "type": "edits",
+      "patch": "patches/chunk-BillingPromotionsPage-DHc9fWiE.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-BlueprintEditorContainer-lS7x1_Hj.js",
+      "original": "ea495794249edd2cae158957dacf99006d842adfe2d62f7818c59e197492f938",
+      "localized": "5db0adc615307a765d355ca6834e67d8800e70c69a9e8fdb759f5801fa64e1dc",
+      "type": "edits",
+      "patch": "patches/chunk-BlueprintEditorContainer-lS7x1_Hj.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-ConfirmDialog-6cIWuMlO.js",
+      "original": "9f760159a891ff1acdc2cc782165b86c409ca9d61c03a52cdd31d665a18384e2",
+      "localized": "cec7d43bbd6568dc0710472f5cb2d1ca9d27a7c2e6b03777065f725c5e000184",
+      "type": "edits",
+      "patch": "patches/chunk-ConfirmDialog-6cIWuMlO.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-CopyIdButton-DUtw-k5a.js",
+      "original": "f645e5462ffcd0ed302cbdb4c9855a21adcdf49f5cfa96642de42387c57debdb",
+      "localized": "bec3fa1478e065c01f7dfb66311d1b06d6987710fa2d33b347dcac8fa4ef8ea5",
+      "type": "edits",
+      "patch": "patches/chunk-CopyIdButton-DUtw-k5a.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-CreatePlaybookSheet-DRpfxlIn.js",
+      "original": "8109d09644faf9da195fa4aed84246375017002a90a7242c5df92b2dec421a39",
+      "localized": "4c8d5cf141bfa31ec9faf2d6e4c1bf92e4bb376362a24881d97e8b4a215f99d8",
+      "type": "edits",
+      "patch": "patches/chunk-CreatePlaybookSheet-DRpfxlIn.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-CreatePromotionDialog-By_1CluI.js",
+      "original": "cb144940faed67c5859ffec0a1d09ebb33798fa2f13b5bfb929428a7d6926445",
+      "localized": "e2ada943ca789e0d056e882f0e74af7cad6f8934f84de7099e0ad7884baac309",
+      "type": "edits",
+      "patch": "patches/chunk-CreatePromotionDialog-By_1CluI.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-CustomizationPage-BLoYDYMq.js",
+      "original": "7a167917e51dbd6b26044ed7e2f7852bff219dc5f180179a689734d1867e8740",
+      "localized": "b222e8edc063c8f191b15bad8776178aa4bbeca6721aabc1fd252357661f67a8",
+      "type": "edits",
+      "patch": "patches/chunk-CustomizationPage-BLoYDYMq.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-DeepWikiPanel-JOajZBUB.js",
+      "original": "eb893c0348dd3c2912606c1a6294dfeffc906968684cb3c1b8579af057e08c24",
+      "localized": "c205a398c3295d3efa741b884eb19e6fa66e3ae30c9cbd0672d7e8bb4516e422",
+      "type": "edits",
+      "patch": "patches/chunk-DeepWikiPanel-JOajZBUB.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-DeleteOrganizationDialog-DSbfp0UP.js",
+      "original": "a1d43afaee81d43b377f97b308e88b2ba2a31c5c9b8d5104200aabd1af8e56ff",
+      "localized": "8db75561c5fa6b5d961f1bbc0d71c051ede54602f1fc43dc12d6ce5c0368ab19",
+      "type": "edits",
+      "patch": "patches/chunk-DeleteOrganizationDialog-DSbfp0UP.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-DeleteSessionDialog-B-1-fRDw.js",
+      "original": "4a18f528869c3f54c6b6b7869dbc6211761e1a89833faa73be4bc2856e222746",
+      "localized": "72334aea3616213ffe52499207bc368d86562523b1ba7c6680d2cbc7ca9a70fc",
+      "type": "edits",
+      "patch": "patches/chunk-DeleteSessionDialog-B-1-fRDw.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-EditPromotionDialog-ld4lUU8Y.js",
+      "original": "ecabea8f467b01817caf88c4b9bf0ff865d9801c84cbbe448c868d03c786b5b6",
+      "localized": "0fb39a03480bcc7598c48851739809b0013f6ee9ff0cf029b1d832aa1c1c0c46",
+      "type": "edits",
+      "patch": "patches/chunk-EditPromotionDialog-ld4lUU8Y.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-EmailDeliveryPanel-4gLpijq5.js",
+      "original": "d2a1a3d2c391fcec1a30f6206ea2bc33e48783d55b39dc561d8e85947417d992",
+      "localized": "c3a78d84e1b475e257d1269ef06806405dc689f80a2d480e1aa44bd991ffca5b",
+      "type": "edits",
+      "patch": "patches/chunk-EmailDeliveryPanel-4gLpijq5.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-EnterpriseContractStatus-3lMKwP4N.js",
+      "original": "8f50138004276b74c91cc82aac8cd25d31a39bdd05d978763456cc8f51caa6cc",
+      "localized": "490585dce609ab5bbf764457721a2f4598990a7896c6a8fe8cc531815a6ed50c",
+      "type": "edits",
+      "patch": "patches/chunk-EnterpriseContractStatus-3lMKwP4N.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-EnterpriseDetailLayout-BlhS_zWz.js",
+      "original": "6fab739989dd72ae49cd3d23a86f021577094d64cf9f30a30a1ca870b7cb203f",
+      "localized": "b3770abb87190b5186a980d4d249d0595b535790c8a7c5a82e34634de9e31d34",
+      "type": "edits",
+      "patch": "patches/chunk-EnterpriseDetailLayout-BlhS_zWz.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-EnterpriseLogoUpload-Bc9icF9B.js",
+      "original": "00d6efdd296aa63b5368cd5bcfce7b5f925af49460c14bdcd06e9810ea3125b1",
+      "localized": "b673346762455079858d7293e89e73482ec2da5404d2a090405383e92bdd80b9",
+      "type": "edits",
+      "patch": "patches/chunk-EnterpriseLogoUpload-Bc9icF9B.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-EnvironmentPage-Dd5ani7M.js",
+      "original": "3c584d41b4d18fd0fef01e65ff7a3fe871e0a5263f46ee0ccf1e032624463f67",
+      "localized": "36dc918a3c3b380acffae2735729ec7add1e71515e897cd0698cd1b1b26ff34a",
+      "type": "edits",
+      "patch": "patches/chunk-EnvironmentPage-Dd5ani7M.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-FlagDescriptionPreview-HjPEaoRa.js",
+      "original": "4a2fc1fa31f3a5c6de80b3bd491f0c12c8229d0d14d14912963257aec7311984",
+      "localized": "3fea5de99d602cf0ef4633f61c203840e4596cd1691d9bc52b1c2c3382a074c7",
+      "type": "edits",
+      "patch": "patches/chunk-FlagDescriptionPreview-HjPEaoRa.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-FreezeAccountAction-BM3QTSdk.js",
+      "original": "69d9ecf956c213c63d54515e47ef53db9b7c6f71bb16c4c7dd03769ac9f89a64",
+      "localized": "1cd30162974d9c61a6680e65667229649f62e92d2663334068a7919c9a49df93",
+      "type": "edits",
+      "patch": "patches/chunk-FreezeAccountAction-BM3QTSdk.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-ItemsPerPageSelect-lVkcv-Ch.js",
+      "original": "3b6d4a34f54535d1611128614a90ba36c53cd400f7f23d180c7fe23b9e887455",
+      "localized": "f5c138d6a79aa292cef7b486c26b24072156a25c849027b44bc48fcc3ff061e3",
+      "type": "edits",
+      "patch": "patches/chunk-ItemsPerPageSelect-lVkcv-Ch.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-JobDetailDialog-zxAFzqQn.js",
+      "original": "ac681bef9b1a81754885a447978eef0d425db96cc913d17c131fc3804337f244",
+      "localized": "7048f1bd3e13d01d64a7ed2895b2ac8a168a8204db5b015b9095eea7825213f2",
+      "type": "edits",
+      "patch": "patches/chunk-JobDetailDialog-zxAFzqQn.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-LiveVirtualizationDebugWindow-awBayHdl.js",
+      "original": "adc53c93517684f17005a72c45c09db5176542dbd9915a5f8da0855c882e710c",
+      "localized": "d8f9aeb3d539bb06022d298bdeff138521526d1eab40aa94dc4417dbe5dbfe3f",
+      "type": "edits",
+      "patch": "patches/chunk-LiveVirtualizationDebugWindow-awBayHdl.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-LocalSettingsPage-CixJFh46.js",
+      "original": "a9d890a27ba7a8647216107be14f6d6d04bb955cd1f34a3ab1ef71a74d2a8675",
+      "localized": "758890b275147c0a2def0f964c570fa149f483cd779b6c69b65419d37d7d0e7a",
+      "type": "edits",
+      "patch": "patches/chunk-LocalSettingsPage-CixJFh46.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-ProductivityVisibilityControl-C5jSQyiT.js",
+      "original": "26dfe51f0b8c9d0baa89f2b9c6a39fa38d7c2e612d156de92cbd88f3f3fa9b44",
+      "localized": "f549e7283dd87ba9a7128bba04a5bf9b5936bf3c44d793d5db8afe23dd162128",
+      "type": "edits",
+      "patch": "patches/chunk-ProductivityVisibilityControl-C5jSQyiT.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-PromotionStatusBadge-CZLfSlJt.js",
+      "original": "8e380ebdd82a17c31f4f8f5a230d297fe216df9dc9861dd099b8ed4434ffa91e",
+      "localized": "d580c1e2d967504ccd3f5fa7ba3c0aef605a407cdc849f6de77c7a252c19afba",
+      "type": "edits",
+      "patch": "patches/chunk-PromotionStatusBadge-CZLfSlJt.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-RedTeamPromoButton-CBbts_gM.js",
+      "original": "85d7cc35abd9cb25ab54b3a731682833bfeeac4880090e8e0ab45d99c095d85d",
+      "localized": "7d00727f96d949b45aadf852760a8dccb63f35ad70c022701e6dd35094719ea9",
+      "type": "edits",
+      "patch": "patches/chunk-RedTeamPromoButton-CBbts_gM.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-RedTeamTargetDetails-BV3CC8HK.js",
+      "original": "2545264c3f4a185aacda7c03a44e7413c5d850b76599ac8a5c561c9ea7d099a0",
+      "localized": "356339ed6a0e7b58b25e680fe2a43525620a527eee78e9cb94b396ee7d13c8d6",
+      "type": "edits",
+      "patch": "patches/chunk-RedTeamTargetDetails-BV3CC8HK.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-RedTeamWaitlist-BgulqZyP.js",
+      "original": "57313f4c44d283c394832d3d7b02855d07b10dd439a5a00f91451d03b8bb67f4",
+      "localized": "c291914af3e78ee2f2f29aa9224273c3ac29d51026cc234113fcf7b93577ad94",
+      "type": "edits",
+      "patch": "patches/chunk-RedTeamWaitlist-BgulqZyP.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-SessionsTable-BSf6r68q.js",
+      "original": "b80d77416923c661c3e714d79ccd69ceca44f3af08775273d37d9633da65161e",
+      "localized": "7bef6d105ed1b424bbf25cc011a7e0a72aa6a575ae76b1cc1d5f2c9b7bb307c0",
+      "type": "edits",
+      "patch": "patches/chunk-SessionsTable-BSf6r68q.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-StaffProductivityViewer-CtE4W41D.js",
+      "original": "3422007d3d078dd9d28efd90711864fdf8d5ffbfdb6cc6d700d187caee201d70",
+      "localized": "08a2ae7724f451293eee5fcd9e64bc3ed00fbd677bf382f5785a115b48c9e016",
+      "type": "edits",
+      "patch": "patches/chunk-StaffProductivityViewer-CtE4W41D.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-TranscriptPlaygroundDebug-0TobTJow.js",
+      "original": "e4f0d3b571a4e888e2004e766c5c6152ee7d68d4bef4b87fa29b480193563a4d",
+      "localized": "61d6cbb9e9d209525041e699b387a09cca21a582d55a4a52de5bfac7854544b3",
+      "type": "edits",
+      "patch": "patches/chunk-TranscriptPlaygroundDebug-0TobTJow.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-_accountId-CDhL5UEM.js",
+      "original": "042df2da491a53989d777a3e34a4cd83c46af0ec304aa927613b8435a3c43d2b",
+      "localized": "1a056b515355195dc249225eae2c424fbda55eb9be93e00fc513ecb14246edb8",
+      "type": "edits",
+      "patch": "patches/chunk-_accountId-CDhL5UEM.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-_componentId-CW_7d-YY.js",
+      "original": "611a9ac8843fc3a3f5f758de5f61c661ef69886efdeb6ae3592ba9134f04b9b5",
+      "localized": "a95cc7f6683b40a035f77b2550f2eb056a17d01947536b14c2dff450afe59c66",
+      "type": "edits",
+      "patch": "patches/chunk-_componentId-CW_7d-YY.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-_enterpriseId-CXNtv5nB.js",
+      "original": "f870eab23555874fec9d9363652a7425499acee522c0ae899e0b859682df023e",
+      "localized": "27276944a7bf9cf50656b035bb501511c5f4f60c4fbbd69c52e59608557363fa",
+      "type": "edits",
+      "patch": "patches/chunk-_enterpriseId-CXNtv5nB.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-_id-PgKOQ8Y6.js",
+      "original": "d083bf8f5a9ec1dd5429e7a654ff8f6eb69943686889f566494ae4a3cfb6b493",
+      "localized": "8daba6ac945d66789e6c0ffc3aeedc1bb4c0a3e6df8800ee37610bd5b56f4d9c",
+      "type": "edits",
+      "patch": "patches/chunk-_id-PgKOQ8Y6.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-_mapId-CRosNM0F.js",
+      "original": "3f23de85975a19e591aabfa739f9d589a1f29f88d33dd8d320b0382a75cc0bb8",
+      "localized": "d6860923893e992e0bdd06a8d44a2302379c3ca1dd1aa642ece8786ea5730b4d",
+      "type": "edits",
+      "patch": "patches/chunk-_mapId-CRosNM0F.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-_orgId-Dz5Z30DC.js",
+      "original": "02232ff7c5ed699b03e601c5ea0c1f02ed106ab6bd2d439fbaf664b455dfd40c",
+      "localized": "6c379b090766b5dac0ac146eb115043c3bebfaabaa8b8eda7a634b38e05cebf7",
+      "type": "edits",
+      "patch": "patches/chunk-_orgId-Dz5Z30DC.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-_requestId-CfOeDe0H.js",
+      "original": "5d96e81b47d707399f90f15268d951390435c1a13b044fba5e44fa98be51ee48",
+      "localized": "e2ed87eacdf5b011687e6ec86f8ed396984ee5f2b0c4ce86ebfcadf04d287d7e",
+      "type": "edits",
+      "patch": "patches/chunk-_requestId-CfOeDe0H.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-_sessionId-Dz8o6z9i.js",
+      "original": "4c3fa7b90659044418839869b59ec43a40749f4f1ba570efd6d34660c5ebd0ee",
+      "localized": "5065f3c279ebd32a4664d9362aae56215e3c99e087d3685820283f079f20231c",
+      "type": "edits",
+      "patch": "patches/chunk-_sessionId-Dz8o6z9i.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-_taskName-ByiDd0Wn.js",
+      "original": "d0f17c4c5a8afe431f297524d7ba0cd668761203b72aa169bab2e0b659afe33d",
+      "localized": "e44c3b2776d77ada18a8098b5d134282ab6cc2fff9507f431ba69f4416dc27b7",
+      "type": "edits",
+      "patch": "patches/chunk-_taskName-ByiDd0Wn.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-_userId-D6h5j0Z2.js",
+      "original": "0b86fb7cd57387574405077162539f40a601849ca8eb96c1df36ea67546a1657",
+      "localized": "5f556f59add8403faf33584804365f9c3297e51b84943df0346dc135d2baf1df",
+      "type": "edits",
+      "patch": "patches/chunk-_userId-D6h5j0Z2.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-access-list-Bt8grOEV.js",
+      "original": "c33e4cb74a03178dc2cc6acb89aff7498b50db2922ee8caf781e28a32214606f",
+      "localized": "93a6d50c6f515edcda79a8246b8a257157b286f014824792e4334073041ad37b",
+      "type": "edits",
+      "patch": "patches/chunk-access-list-Bt8grOEV.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-accordion-DYrEFi-y.js",
+      "original": "d9be8d8a52010b1b4d8fabf2ab0ffd969ca3123dce4641d61539dbfd94e4cffe",
+      "localized": "188f195ccd195189f62bc7465f7146c88ffb0366287c4f80b186f8df642a8229",
+      "type": "edits",
+      "patch": "patches/chunk-accordion-DYrEFi-y.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-action-ByjVrj8m.js",
+      "original": "10c8030c9e83fc0a1ccddf54e15b178c9188ebebc2972d57f6080f8166f9f429",
+      "localized": "09b8dc4b8d29be1d384644a3b703ebc5968da8e4f8f655f2ec6eccc82365e421",
+      "type": "edits",
+      "patch": "patches/chunk-action-ByjVrj8m.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-action-bar-ACW1SLAa.js",
+      "original": "197b0f9c297123ddcfbe88b96160c803a73c1fbd011097471d83f7e380c64068",
+      "localized": "9df71021af3cd939d2dd72c71e64e7d0c0bbde2e54af227d40bff8a6df21ea8b",
+      "type": "edits",
+      "patch": "patches/chunk-action-bar-ACW1SLAa.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-actions-toolbar-DUwX1ocx.js",
+      "original": "dd1bfb0463b8467e39ea875d705255a24ee21925a6b51801be54af45d1f2611e",
+      "localized": "fbbdb7ef2120c8517881e21a2e57dc76962f9f6e6a1765708aedda5390bac364",
+      "type": "edits",
+      "patch": "patches/chunk-actions-toolbar-DUwX1ocx.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-add-context-menu-DS0NsSjK.js",
+      "original": "be25c6e4e78ec5e94820b677f40b412e25bf4f7d51257a0b49bcf1a5ea5cf1e5",
+      "localized": "17eec2c59aee1952ba1b0cc4ea2f0a8efa5337604f790dd6ba74215124f8b0e4",
+      "type": "edits",
+      "patch": "patches/chunk-add-context-menu-DS0NsSjK.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-add-tab-menu-BpSTEUxv.js",
+      "original": "9e1dd51437e33080435fca9bfbcf9901fddb5eb6179040905f86ec05be4ddf9d",
+      "localized": "e887d804d06b7ae36df6640178f5bb1d25959a9203aa6ad436980aff3c9857f6",
+      "type": "edits",
+      "patch": "patches/chunk-add-tab-menu-BpSTEUxv.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-agent-icon-iEQvSnsj.js",
+      "original": "8c5e73864a94dd368cd706385ea35a9f5986eec64ad5364556664e7626cb804e",
+      "localized": "c5917d8e71bdd733da2310483ba095da394a2f747e212cd826d1de85b5ab10b1",
+      "type": "edits",
+      "patch": "patches/chunk-agent-icon-iEQvSnsj.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-ai-gateway-BiQyUO8h.js",
+      "original": "5c7bde36b8767abb04187b1d229ac16c630d1ef52d9464a3835fb8e011216002",
+      "localized": "897f42930bf58a728e0b6d110b50c3b2ee9586cd5f04d148c476a2661187a146",
+      "type": "edits",
+      "patch": "patches/chunk-ai-gateway-BiQyUO8h.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-announcement-toast-B-3rECjZ.js",
+      "original": "abb9ddee0bb5459a99375d908140ee84d45a624e0e00df2808e1b35a32cc43ea",
+      "localized": "2ad1275a12402603e75088b66baec15aabc1b03757c794a5a112a1a5decbd684",
+      "type": "edits",
+      "patch": "patches/chunk-announcement-toast-B-3rECjZ.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-announcements-BVylAbAw.js",
+      "original": "6e4729a2a3e34af537a2fc873594c00b4546669a9e4d9b213716fe57cf28ecf8",
+      "localized": "7f880d1899251e17a747194fe7d34578457f4e6826dbd90ab895ec04b7eaac0f",
+      "type": "edits",
+      "patch": "patches/chunk-announcements-BVylAbAw.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-ansi-text-2DN2W01u.js",
+      "original": "dc36ff85f56d2429aa840da80c1bcaef431184dc4b29560a04f5658bf8df9bbd",
+      "localized": "e2a10c251d5938a71c9d43c7d626a3453a0fd1f286b877e81e13561a4b1b3216",
+      "type": "edits",
+      "patch": "patches/chunk-ansi-text-2DN2W01u.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-app-initial-BE8bzGVl.js",
+      "original": "253d8df32f74ab05ca3349055c395b8809a6769ebf2b554a5c7bca049587c09d",
+      "localized": "da4fc1cae3d29c9cda67514c6ad852163d0bc1eae2ad9b5a172522ba86efb0e6",
+      "type": "edits",
+      "patch": "patches/chunk-app-initial-BE8bzGVl.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-app-initial-Bp8-J2xj.js",
+      "original": "4fcbc5abdfbb599c2b38d2f2495006d0e6ecc25a8d19cc96f7c7cce5cc5e2bb5",
+      "localized": "75aec9e63d9bd6e7980f0803afef6b182fd0fc722bfd89533514fee819f50251",
+      "type": "edits",
+      "patch": "patches/chunk-app-initial-Bp8-J2xj.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-app-initial-BpDswuAV.js",
+      "original": "2acfc97865066a3c233cb2a94672edd089f97adb7310f9090f3448e4dd693ef2",
+      "localized": "0afc93ab7a89481cd9a15f17309746b53ca696087d8c497e6a8dc9988c969280",
+      "type": "edits",
+      "patch": "patches/chunk-app-initial-BpDswuAV.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-app-initial-CD7u_w0Y.js",
+      "original": "4479f987c56c5b5d4a9c8f4bba4d9b69f4140e9c82d403cb8243021d7a0d837d",
+      "localized": "5796922fa033dade8271b9aeb26405f8d6d8d67101e2eccc5049575bdef883df",
+      "type": "edits",
+      "patch": "patches/chunk-app-initial-CD7u_w0Y.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-app-initial-CL28OZN_.js",
+      "original": "5f12d29f4fbb8db3bcaf7198f786146419026482252a22a3abe5f4622c9fb1f6",
+      "localized": "6a55cf3b4ce18b401753eec058703549bd21ddba39211e078b92805da9390481",
+      "type": "edits",
+      "patch": "patches/chunk-app-initial-CL28OZN_.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-app-initial-CTrZhO15.js",
+      "original": "fd3012411b1371e4d17dcf0bf0a3065fde58bc0f17d77e4a48c62edc6cbd6ecb",
+      "localized": "8118a4130fc69761d415bd6babd2916d7bf8b22508fd43d8d1a95cca869ae803",
+      "type": "edits",
+      "patch": "patches/chunk-app-initial-CTrZhO15.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-app-initial-CfGjsnWy.js",
+      "original": "daf78af97320b0445b55b7e768191a5811c92d3f4dc0c15cc373450aa7f78d8e",
+      "localized": "447c469b06a58bdff646a6ff3641208fff025e054872789ff986506f301bd6ef",
+      "type": "edits",
+      "patch": "patches/chunk-app-initial-CfGjsnWy.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-app-initial-D_VIp6DJ.js",
+      "original": "9c4e4bb09d49f3b5db75548f2ced329d6cadc85fb41cc49a0da85df66a129b9d",
+      "localized": "38384b2b35102a489dfc0573f83bb4f355d953b1f2d66c53a46e897a5102a89d",
+      "type": "edits",
+      "patch": "patches/chunk-app-initial-D_VIp6DJ.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-attachment-BCl3UEFS.js",
+      "original": "38d5ef6739573a98a939142fc22df34421003a0ac6ae94fbe9fe5417c8c4266d",
+      "localized": "7b4899d91a0d1c47a4133db6faba8e5fa3fde8a59b5e538c970b8c0ed5863209",
+      "type": "edits",
+      "patch": "patches/chunk-attachment-BCl3UEFS.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-audit-logs-B_Pr4Nfn.js",
+      "original": "1a2e25eac7b3e86e578a0bf6a280bdff51933dd2267f58596ead21c5bce87b45",
+      "localized": "31d60a059d5616429af8920ebc56349af3e9cd41682fb1ccc1751cd2e6439e5a",
+      "type": "edits",
+      "patch": "patches/chunk-audit-logs-B_Pr4Nfn.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-avatar-BAZR-zew.js",
+      "original": "291171cc31809eacc8d198778d51c82d96d9ba61e28422263a083829743434ce",
+      "localized": "974cdc67530f3ebe20a7c424d0f8b660a272812484bf1200c7ab866c1103c305",
+      "type": "edits",
+      "patch": "patches/chunk-avatar-BAZR-zew.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-background-editor-playground-DYRlf-9u.js",
+      "original": "3f6e6da42af544a48582ee8ffeae785c6bf69bfddc0d57e5709f6691c6728420",
+      "localized": "2419326116e4e89561bd61353c64827922652e70b07c5e5353385d14e2864588",
+      "type": "edits",
+      "patch": "patches/chunk-background-editor-playground-DYRlf-9u.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-badge-D4UHZzNb.js",
+      "original": "11ad14240a52d50dbf864eb3bb6cbcdaffe9398b8bef46de073b28efe3243641",
+      "localized": "ffd7198da5de85047d0da91fc4d81d5b752e56769b433dfb68a93cef885726f2",
+      "type": "edits",
+      "patch": "patches/chunk-badge-D4UHZzNb.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-band-list-6huTER_5.js",
+      "original": "566adaec20ea20f75c4a53988129c182911e2ac18378f4cff6e0f378c8eb5ba0",
+      "localized": "3a99bbbc8bd4c382ff27c04db2437415854dcfa72be4a779e6e03ac36f574dde",
+      "type": "edits",
+      "patch": "patches/chunk-band-list-6huTER_5.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-banner-BjoBOG7n.js",
+      "original": "deb3d2401414171cc5893a94bbb10a745a599da9a1a3d2f6f7b087a891890590",
+      "localized": "3fa39ac8ac0aa55283a822ae5a7cf020cd3f26da126059b380497da2bf3cdc93",
+      "type": "edits",
+      "patch": "patches/chunk-banner-BjoBOG7n.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-blacklisted-orgs-Dk7XVdL6.js",
+      "original": "0b822974ac0e46a8d5c118739176632d4bdee8ff39181af0602d26ee2f178c27",
+      "localized": "891dae1763446ecbbc5c8689f341523f704d426d84c116c957d73defb558f1b8",
+      "type": "edits",
+      "patch": "patches/chunk-blacklisted-orgs-Dk7XVdL6.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-blockquote-CxJj-NmD.js",
+      "original": "79033819944a5044b9a021e13d6daca29db0f140a2ef729268d68ed8c474486e",
+      "localized": "84744872ca9811f121a9293b3776c6b8b60b88c36a30d22a861d2a9483d501ee",
+      "type": "edits",
+      "patch": "patches/chunk-blockquote-CxJj-NmD.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-bot-avatar-picker-BwXtv5PC.js",
+      "original": "347c50ca742b722ccb9be28909feaaee2338201727fe288ecf723f2aa8fce05e",
+      "localized": "ba7989e7b0d4b1c261bfd147db052ce118813ef4242ee880758ecaff5d052397",
+      "type": "edits",
+      "patch": "patches/chunk-bot-avatar-picker-BwXtv5PC.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-bot-frame-tVbyeDjh.js",
+      "original": "563ad70b7e5a27719e5673895748e7d874c1b204b34f62bb559a69e5a1a0949c",
+      "localized": "a9aa43f18c600a0788ff2881d491b0cc71865f92faa3fbec47a774cd8cca4a14",
+      "type": "edits",
+      "patch": "patches/chunk-bot-frame-tVbyeDjh.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-bot-setup-card-BXGCPVuD.js",
+      "original": "c79ea6bf5af24f03e93405c2d7f6164516cacc56614bf010c967b3b78177c092",
+      "localized": "64296b41adaf78e8e5f92e947a492cf4f46b412a4a8a60df2832d81097a5c88a",
+      "type": "edits",
+      "patch": "patches/chunk-bot-setup-card-BXGCPVuD.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-bot-template-share-card-DrFzQCj6.js",
+      "original": "8e1dc266c8aca063b2a67c804651321ea75b86d4d1d7ebf5266ca2befdfbabba",
+      "localized": "c0845324f0a626d6f72b3cf3cbacc3e668348aea5d4dc51cb2f1ed091ee5b5d2",
+      "type": "edits",
+      "patch": "patches/chunk-bot-template-share-card-DrFzQCj6.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-breadcrumb-CNkpJCqM.js",
+      "original": "7ac5806fc3aba6f8df1e4528b5940ea47fa97426053788d28c6bd2371c6972f9",
+      "localized": "0ddf9322d219f6c55c6c10da34e8ff5ba33c2d0bb9a93c497579684cbd20e6c4",
+      "type": "edits",
+      "patch": "patches/chunk-breadcrumb-CNkpJCqM.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-bulk-grants-5f6EsgMe.js",
+      "original": "1b3fe869839164cf7d2828e01f794e5d9c7a3d62ba87e32ef79d09bab4e97e54",
+      "localized": "97b5db5593309121eff43f4e4bbc9092f3838af0c40ef7ac8660841eca19b81e",
+      "type": "edits",
+      "patch": "patches/chunk-bulk-grants-5f6EsgMe.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-button-DN3_pN24.js",
+      "original": "b2a9e094fd42b1cc23bf3d01bf9d0d82d6edf7d8180325a85331dadbbfd2ea7b",
+      "localized": "7ab5215300ef494899320559d5d44236655017cd06af6704b02336bfb784c0b5",
+      "type": "edits",
+      "patch": "patches/chunk-button-DN3_pN24.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-button-group-47ftNVOg.js",
+      "original": "f755f9de64ebea85887783627fa84e7632b792eb0b6bbd08d32ffbc81296f9ee",
+      "localized": "4928072c6d25835aefec384a769a234218560022f8fbf75eb5a1e047933e2353",
+      "type": "edits",
+      "patch": "patches/chunk-button-group-47ftNVOg.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-capability-menu-DHSBvael.js",
+      "original": "88d2c0e4c72908873e74089ef161be14d6a8bce37a07d4d3f0321cce1a517e38",
+      "localized": "cfd19850df7f7aadf7077953a59e3cc6c42c4ac1ad00db79c0057f69d3e01c5b",
+      "type": "edits",
+      "patch": "patches/chunk-capability-menu-DHSBvael.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-capacity-schedules-CW4tlWoA.js",
+      "original": "efada6948f03af680c2be2cef9d590c9477aaf3366175d93b601a5109d4ab8aa",
+      "localized": "28e7d429378c1753f7ca842bd82f935ac091165e42dccb93604eec117e2505fb",
+      "type": "edits",
+      "patch": "patches/chunk-capacity-schedules-CW4tlWoA.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-card-BHvP__yj.js",
+      "original": "2b8c76773dbe0e0b510ab42fb6cfa4ad0d33dce8c54b063743920c4aa72cf018",
+      "localized": "ee3f976fc3adbe758a99e41de9bb6a79f6e6ea5abf1a587f470a1485191ea7d2",
+      "type": "edits",
+      "patch": "patches/chunk-card-BHvP__yj.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-card-audit-Ma6askJZ.js",
+      "original": "5ca9864aed99f8570bd76191484c1f62eb90c272db875fd8a19071cbb2debb48",
+      "localized": "21d2e51ef5d4ccc62ed611fdfb76835d63f1caf5f5fe500f108a980bae90f0fb",
+      "type": "edits",
+      "patch": "patches/chunk-card-audit-Ma6askJZ.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-card-audit-layout-CLMUJ20b.js",
+      "original": "51e3b8d0e8a6d36550a20716939ef994934a31068685e5467016e906925820c3",
+      "localized": "779de61f646c5db7568dd8d6527f7e574567b074c14d12d7123ec669365f4ecc",
+      "type": "edits",
+      "patch": "patches/chunk-card-audit-layout-CLMUJ20b.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-card-fold-DkufakfU.js",
+      "original": "13e5dc6b3c753d68033e9f62df6156080f5748ce3816e4669c297b0351fe1ce7",
+      "localized": "5827c5503367c2cbf820a44541e2780fa888f8929367f92059b19a7906969d5c",
+      "type": "edits",
+      "patch": "patches/chunk-card-fold-DkufakfU.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-cell-flags-B_o7Bdvb.js",
+      "original": "515a0a854a79cef741b23425cdc296205510523ac3c48828c3ff14ca5c0943f8",
+      "localized": "98846386dec58318f7312f2413ca76fa8a7e3c4281662115b6f17142b5bf72d1",
+      "type": "edits",
+      "patch": "patches/chunk-cell-flags-B_o7Bdvb.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-charts-wJ5phTHN.js",
+      "original": "7af2b460ece5c7890a57135ff830dc3c8519efa8c36df7fcffa6530036051e41",
+      "localized": "fa1355fbc07c216abe280a0b74619aa0bf79d3404879f7b08fc78449b8527bfe",
+      "type": "edits",
+      "patch": "patches/chunk-charts-wJ5phTHN.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-chat-primitives-DUN5lzaU.js",
+      "original": "445be4c655ca850105eae85e4d038302828da70dd25c05f7ca2876e5b50b0819",
+      "localized": "b7f8836acc53b0f318ef8e56bd0aba10ac88ff1a44c1fe0510dffb4bbf8c36f1",
+      "type": "edits",
+      "patch": "patches/chunk-chat-primitives-DUN5lzaU.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-checkbox-0S36HstM.js",
+      "original": "96f7179cd3a1dbccebd6cb70b2f8e79b506e01f41cd88b690f8bdf37b1191a6a",
+      "localized": "50ea57b1ce5690bae05689f045018c17974d02831d09a62b2ca96097a393fa89",
+      "type": "edits",
+      "patch": "patches/chunk-checkbox-0S36HstM.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-chip-D1LipcEv.js",
+      "original": "2e4920f359c4fc12b437df9b9c5f9f8f2a60780d9fea51a1d5f5c917f93562ea",
+      "localized": "7fd9a20c28602fa44263c1c8380703620e95472c49437a8242f48c1422f7f5b9",
+      "type": "edits",
+      "patch": "patches/chunk-chip-D1LipcEv.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-chip-input-Bhbfnh-7.js",
+      "original": "4b65aee799c462b90f4447d5f9d6e8a88f61feefd3a8ffb0ea2de326de80bf3d",
+      "localized": "3d95b2eb59807fdadf44821e1002da4a8ebc936207a2bd5a9c31c635fd76f3cb",
+      "type": "edits",
+      "patch": "patches/chunk-chip-input-Bhbfnh-7.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-circular-progress-DnwSCi5E.js",
+      "original": "9b63056cdb52e7da0574a9ba2fc79e9748a26c4562a08051ec878c38c1a3fc26",
+      "localized": "6de57e7bcba32cf7802bbe99bf7513c67960ec4785a78952b6fce7b231fea52e",
+      "type": "edits",
+      "patch": "patches/chunk-circular-progress-DnwSCi5E.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-code-block-Yv4mCJyS.js",
+      "original": "238dcba178f576f471a42b7c170fc29819ecf08b2564fc5706ba0520442f6048",
+      "localized": "92c27089ef55a0ebd45bd5178e4d714364a853abc03c6ce579eaa4a8800c0dfb",
+      "type": "edits",
+      "patch": "patches/chunk-code-block-Yv4mCJyS.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-code-scan-finished-BIRoimgR.js",
+      "original": "0c51f5303ca4550fd4182e86b12fedb9cf2036915f7e73366e9fce1ab8f1150f",
+      "localized": "bbafbbae6593ed98a16c81112453c3632790d3d8ac3299902f5660ee0e3c8523",
+      "type": "edits",
+      "patch": "patches/chunk-code-scan-finished-BIRoimgR.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-code-scan-started-CpiluCnh.js",
+      "original": "4c5f56afb40e2f13f644275bbae2d7371a498dbb65cf83ab0143cf11ed38641f",
+      "localized": "a3c82d850b8eb670ed73d190555e728b911c9716499b16915185f4134dbd9c22",
+      "type": "edits",
+      "patch": "patches/chunk-code-scan-started-CpiluCnh.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-cog-face-gallery-CSGQwRB1.js",
+      "original": "4a6b667e7109688e77fd200c2e04956e3f93920e2757d420073eca0a9b5d6728",
+      "localized": "2eec92bccd327da6b7988283ed4a3d8ca3e844571e24afe35a8021db7b94192b",
+      "type": "edits",
+      "patch": "patches/chunk-cog-face-gallery-CSGQwRB1.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-collapsible-CwmmNzVv.js",
+      "original": "c488f7662118849919f4e676d8f50150e6c80b53874457fa0d1d696fdcd30020",
+      "localized": "a96bc22ed68cc1aa6577080cb4e04ed43f853d9b36c16105155d78cf24e10a6b",
+      "type": "edits",
+      "patch": "patches/chunk-collapsible-CwmmNzVv.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-color-dot-BtEouMog.js",
+      "original": "bd6a734f955e90a22c09c94225dfbd24832a0bff20ac9d7a106ba25b54e955e2",
+      "localized": "09a25880a205ddebd9ec99219821e7692d1d334f2f5596e761663d4d038ff8d8",
+      "type": "edits",
+      "patch": "patches/chunk-color-dot-BtEouMog.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-colorSwatchUtils-DGwv4X_z.js",
+      "original": "780350f8adec15a3c8c68d9f7f0075275ba3d67228c5ff834030e8e1bb1a45d1",
+      "localized": "a5c8582b34b35314375835deb6993cba628c3dd0bf87d363ea8c80be54a9f490",
+      "type": "edits",
+      "patch": "patches/chunk-colorSwatchUtils-DGwv4X_z.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-combobox-SrxHEZkU.js",
+      "original": "88d75a530981550840ed045f5adbc378e60b7da7d6c49722aae1899061a1d474",
+      "localized": "42e663d4d90067bc41ad2ad33a39a47aa1d38fe65a34c8c2ba4291af74d9d746",
+      "type": "edits",
+      "patch": "patches/chunk-combobox-SrxHEZkU.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-communication-manager-debug-ltDYPogM.js",
+      "original": "5b965f5aebd2f0e6910576742d83adecf54b08fa431dbd899ec556dac5c15b6a",
+      "localized": "7f7645186916ddc78b4dadc0e1b5691b0f480eb239ac1d0ff32ac68ddfca8fa6",
+      "type": "edits",
+      "patch": "patches/chunk-communication-manager-debug-ltDYPogM.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-compact-user-message-DAMFuS4x.js",
+      "original": "4cfd31da1c9010678d4ce4a78c7079a9aa57d1bc311dff771b1735282d0289a3",
+      "localized": "af9d4564b09c1adeb2a2ba134f45ea0755cf26b9a996a557ed43afbbe7e7d368",
+      "type": "edits",
+      "patch": "patches/chunk-compact-user-message-DAMFuS4x.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-composer-toolbar-Bqukz5Rm.js",
+      "original": "443bcaf09e8cfe8d372ff60b49a7a8fb8c27eb7110e50416aebf4344e1c4b240",
+      "localized": "2ccd7e7db0c2dba944635a84fa481aec356e2ba4933ab7235ff7d4cc50bd7591",
+      "type": "edits",
+      "patch": "patches/chunk-composer-toolbar-Bqukz5Rm.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-content-DrMZvuE0.js",
+      "original": "8cd190468eb2259d4c461001bd0452b4fa7a7e790a6ebe42bb2bcdd9153d1bde",
+      "localized": "94a08e5a15356fdafc1a5d1309081090b08e9747a19d2531d9d8f2f81231e3aa",
+      "type": "edits",
+      "patch": "patches/chunk-content-DrMZvuE0.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-context-menu-D38ikjdQ.js",
+      "original": "7c1d03a04d775bbe495e34e69f15f23722ec5534cc38c64521586c0e5c0806d1",
+      "localized": "fb045919eae5c812883ae6f1281eac65d6d8069ca24351ee7997a7506e8dec9c",
+      "type": "edits",
+      "patch": "patches/chunk-context-menu-D38ikjdQ.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-contextual-callout-DJg2JD7Z.js",
+      "original": "7c708d3883af79d4b958ddc41c8095906701f9971882a0e9ae184fe8d6099514",
+      "localized": "8f7a703a9fdad2901caf1711bcf614dc6147913d12f87f3c33f5d17fe767cff6",
+      "type": "edits",
+      "patch": "patches/chunk-contextual-callout-DJg2JD7Z.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-convert-limits-to-dollars-dhLvaHY-.js",
+      "original": "fcc392d85ffcf0f504bc62c79cd8f3a5375c9c7f562fd5287435d43e8ebd1e12",
+      "localized": "1e34e4f761b03835b4788920379a35834a36814f65df30b824806e875350666c",
+      "type": "edits",
+      "patch": "patches/chunk-convert-limits-to-dollars-dhLvaHY-.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-copy-button-BNEFHCc_.js",
+      "original": "6c4e486cd47c00da7a302226139bedbca16434521b5df996d28d95515a0a4e1c",
+      "localized": "1b1fdd379a5211aac26dfd180b875894210dcd96484197605b620de67d7f0774",
+      "type": "edits",
+      "patch": "patches/chunk-copy-button-BNEFHCc_.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-copy-icon-button-DMDs8Ivg.js",
+      "original": "88e90187f87cbf6e2a5c0d42963e8c3eaa65b626272df4e9e4e570a2a5cf166e",
+      "localized": "41d89eac181e7f2c55ae32fbbea2f6e385337fdb5704a4a2d541cdad8ac39961",
+      "type": "edits",
+      "patch": "patches/chunk-copy-icon-button-DMDs8Ivg.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-create-0LBNSu7L.js",
+      "original": "15d1a61a9c3b36d67b48ae8e1d7e5f23a79a092337b9f5fe5c9bb870946791df",
+      "localized": "2621b942a9fadf991f7c4132674c422b52e248598d107fb417ff64cfa37c5a37",
+      "type": "edits",
+      "patch": "patches/chunk-create-0LBNSu7L.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-create-store-DZ9jEAnT.js",
+      "original": "28c36ee50b2f80ba8481eeb77bd61e368362280f5debea41a858a54bcd583d5a",
+      "localized": "a643667315bd09b02256b37ed87aa99df7db3ac38531e2275b34306edeac9f47",
+      "type": "edits",
+      "patch": "patches/chunk-create-store-DZ9jEAnT.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-data-deletion-NLmCoFJt.js",
+      "original": "afb4451c16edc7c2d072c624cfde12bc3ff0216effeca84e8ed21f66d871fb7f",
+      "localized": "f4ec020a7d080f457a801200406d6176028dbf1fb3c013d226767d883748a30e",
+      "type": "edits",
+      "patch": "patches/chunk-data-deletion-NLmCoFJt.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-data-table-DLyTJRal.js",
+      "original": "eae35fde31c909e869c084020773bc9719eed4be628aeb01b15586ca5cdd9a87",
+      "localized": "e17a995eb4f88eb1a36f5e6ffad653da3f2b30bd77ee543967db1753a4dc8641",
+      "type": "edits",
+      "patch": "patches/chunk-data-table-DLyTJRal.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-date-picker-CgC2_UcO.js",
+      "original": "fa103f18d8e703f3cc63cd6e2da15400eb9f4ccbb60a50bb1ab2617ddb067b3e",
+      "localized": "ca02897cc4aa14806e3625e98febe5126d77ffdb619643e28bcef5074df70cea",
+      "type": "edits",
+      "patch": "patches/chunk-date-picker-CgC2_UcO.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-de-bot-side-chat-CEZnx0BZ.js",
+      "original": "4dfd939d2bad35f6ab81b06a23a67b86137e7d5af738de647234be392dbcc683",
+      "localized": "45cdced9d38754eacb7b4c0d384559854561cd57be6eb2101719d0723c6c443d",
+      "type": "edits",
+      "patch": "patches/chunk-de-bot-side-chat-CEZnx0BZ.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-deepwiki-CG5rCgj8.js",
+      "original": "e0cf3057d7b332ad77c73b96af896dece0cf2ba4c2a22e14ea017554f2b21271",
+      "localized": "565e3d49824bf3b5362aced59fe10517987424a3d81ea336022ec480d4f0d85d",
+      "type": "edits",
+      "patch": "patches/chunk-deepwiki-CG5rCgj8.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-deepwiki-takedown-DFmf1RuG.js",
+      "original": "68d0d35df0226a6d37d6b34d3a9511bac7378534dd9aa206b8b0337c6761f511",
+      "localized": "4acae898626aad49c14e6ef39d39e6137b4392fdca9c825244578c7fa016fd13",
+      "type": "edits",
+      "patch": "patches/chunk-deepwiki-takedown-DFmf1RuG.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-default-tenant-hypervisors-CT1excJX.js",
+      "original": "1525fb7229064b0e91da702d3c193e5b6998e9542119b5105848893928f26868",
+      "localized": "ca83f20eb37588fda35da677caa780bc5bc22df7afff0b9d1a0ebf9925293dd8",
+      "type": "edits",
+      "patch": "patches/chunk-default-tenant-hypervisors-CT1excJX.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-design-system-D3UaqF-R.js",
+      "original": "472b22ce857691fc0c54236995c4be51a5395a504e5df0587adb9a64ad42b948",
+      "localized": "4a8d245fcc1647a4c926c5be862dc45d5e5e84052cf6f87eb01791a8ddd8912a",
+      "type": "edits",
+      "patch": "patches/chunk-design-system-D3UaqF-R.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-devin-activity-status-C12itrDD.js",
+      "original": "fa3cdc639d8e49cd36c78d0829fd5814bf2870428bc1e75faaf845f2fde478cc",
+      "localized": "dca157c2a07f533244a08eb7d80136de09a2cefa644ddb3f2e859da72c847622",
+      "type": "edits",
+      "patch": "patches/chunk-devin-activity-status-C12itrDD.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-devin-costs-CCgsGnSH.js",
+      "original": "9f3e2eecc4a5a75ab92f856d72c01a5719ba8b2b62ca3f6af60b6744bda0ea59",
+      "localized": "e50010d34961d7849d315afde529355255cf4991658f2d9e4f46933259ce6738",
+      "type": "edits",
+      "patch": "patches/chunk-devin-costs-CCgsGnSH.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-devin-persona-w_HqFnns.js",
+      "original": "4eaa0b0e0889ce834cb8ff8697b81e252ab413c5a44ff5b4436edced23b0ae48",
+      "localized": "e44145991765a0b669c68c7add38660f604c641ce75a0cc59bad6a6b42e025fa",
+      "type": "edits",
+      "patch": "patches/chunk-devin-persona-w_HqFnns.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-devinapps-takedown-7Na9yQB7.js",
+      "original": "c0b6663a8776e6fd0becedacada311ab5e44a2d07aa4f0faa3ed29a6b0f774bf",
+      "localized": "61e658a7bd05f70491622453e3e488ce85377d2dc3935ccd97076491ff4ceec9",
+      "type": "edits",
+      "patch": "patches/chunk-devinapps-takedown-7Na9yQB7.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-devins-tool-access-CZCkI2ng.js",
+      "original": "ecc4708cdb414b8f9a9731e5224bdfdb6388c1da1cd4bb3e5487fa3f0badfb80",
+      "localized": "ee42470a086c9f38488d56d83cdd75539cb0580594c4bfba54da7e706e8756b4",
+      "type": "edits",
+      "patch": "patches/chunk-devins-tool-access-CZCkI2ng.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-dialog-7jCjhlcQ.js",
+      "original": "38b81631b2edcaf54b55da8f0aefd74787b11762f5a1937bebc49b1bc17ed185",
+      "localized": "8e22b14ee1e0230df4e29750eae1d83f2adbb47c6eebd8d62c47b0144f1f068d",
+      "type": "edits",
+      "patch": "patches/chunk-dialog-7jCjhlcQ.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-dialog-migration-mocks-BxyOLHc2.js",
+      "original": "e2797ba8a7acd06dcf43452e3ab0764d60f3d77cc1e80a6baf759ee6bf896035",
+      "localized": "cd0c8462fa9cab32c0d68548cc7705fa5cebf1d71d6377e0b980e23f17eabd3a",
+      "type": "edits",
+      "patch": "patches/chunk-dialog-migration-mocks-BxyOLHc2.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-dialog-submit-button-ByxUN1bI.js",
+      "original": "ba0cde060fae54de82bd4617f78b8fcd7ff9945ff30a74fe9ee7ee1d30194d8c",
+      "localized": "3e81f28fdf0fed1ef97c54e2cb1972d40ad483f41c0b33a0ae63644547748f94",
+      "type": "edits",
+      "patch": "patches/chunk-dialog-submit-button-ByxUN1bI.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-done-B7K0-boh.js",
+      "original": "c8a56669989ff0181f210a28964fc888d4e276fa867f8bd34ccc8a6523a51050",
+      "localized": "0b639cc996aaf36c8102b1bb6a14307617de1e17bdf0805ade3469f093413b23",
+      "type": "edits",
+      "patch": "patches/chunk-done-B7K0-boh.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-dots-lab-D2yZ5hew.js",
+      "original": "130efc464dabc0dd48e1b684c30fbac807939c6398a7f45e9069a71d3932e89f",
+      "localized": "a0411c87d3e936b851f0877795482e2ae22abae244cb9e2ecff508bfa1678ae4",
+      "type": "edits",
+      "patch": "patches/chunk-dots-lab-D2yZ5hew.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-ds-migration-CniZLsrA.js",
+      "original": "765c788d0abb76408eb9fd7c15f8196bcb8c5587ab9945a7aec6f183f4ee3df6",
+      "localized": "8ac1a69a28c495619d3cf284f8c69ee4566fc89d885aa86770a1d5a9d1ef6405",
+      "type": "edits",
+      "patch": "patches/chunk-ds-migration-CniZLsrA.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-empty-state-h4eFTl4M.js",
+      "original": "bd47f2423d3e2bb21307735ac03ae71c899bc013334c3244c016b5375ad5b120",
+      "localized": "3e4867c0d71ef472a724da0c7fa527b7bd0b3dc69736ccedbb3e572090920f1d",
+      "type": "edits",
+      "patch": "patches/chunk-empty-state-h4eFTl4M.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-enterprise-dashboard-Cz7XshGu.js",
+      "original": "80997366cb27e46f703fed681cc4b9b14b3ac26e386d823ec7ae0f596014fa1a",
+      "localized": "61c01ea21a065e4a0aa76ce4c13ce6bd8fa4b03dc95842894bca2ca23a0121d7",
+      "type": "edits",
+      "patch": "patches/chunk-enterprise-dashboard-Cz7XshGu.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-enterprise-insights-CAw_TaA7.js",
+      "original": "061d6d004c0513f027573270aeae578d88bb449bef8f44170cc8e6386fcd601a",
+      "localized": "fdfeab21ed4247dfd8a9e5d617f6d09d5eaaaa3eb3527644d00c0caee0121acd",
+      "type": "edits",
+      "patch": "patches/chunk-enterprise-insights-CAw_TaA7.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-enterprise_vpc-C2OAD3FM.js",
+      "original": "919317cf7148f73090cea27ae7c5f83bc8e4c6fdc736dac4813de8007d4f29d8",
+      "localized": "26b0fa9d15b83f96fdead023e67e2703e4f0b46ab3c85ea395423504e5411df4",
+      "type": "edits",
+      "patch": "patches/chunk-enterprise_vpc-C2OAD3FM.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-enterprises-C_sy_rFM.js",
+      "original": "c031874f695f525d166be8e33fb64175193211164b0d4e61e1b406f473a0a829",
+      "localized": "2e3f3e9ce3a6951bd73745658be02bd2ee225cbb90a74328475aff5c023e2544",
+      "type": "edits",
+      "patch": "patches/chunk-enterprises-C_sy_rFM.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-entry-host-index--T8VSGeW.js",
+      "original": "d48ddd739ab019116a0a7907b64dbf79d953e43038fa3bcb7b2cdc472229c939",
+      "localized": "7af4f678a0c54231c4e291eb5e935e7e00780b4b81dc2e3b7065274e1e44c801",
+      "type": "edits",
+      "patch": "patches/chunk-entry-host-index--T8VSGeW.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-entry-host-standalone-C0JoDnM_.js",
+      "original": "bdd203d282f8dd8a074c4e8c89e672d270689090513d6fed0219abe480ec631f",
+      "localized": "a582abcd2144f649d6dc1d99bb6baf74ca2e7090c42298cf6dc8b69cf1fc0582",
+      "type": "edits",
+      "patch": "patches/chunk-entry-host-standalone-C0JoDnM_.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-error-lookup-DE_OFVWS.js",
+      "original": "085a2443bb68d698cf6d41363fdb111177111e6fe3fe150b91efddfc9b05b153",
+      "localized": "0083a76f1b1d05f4246a1d68d45eaaa42bba9d95aedbc0682446442944497320",
+      "type": "edits",
+      "patch": "patches/chunk-error-lookup-DE_OFVWS.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-event-renderer-C7zb6qKX.js",
+      "original": "dbe099dccc5835fbdf1812febda1a0f7eb7dd7d3630f7d15d7b0345963ab7f8e",
+      "localized": "df632d47b407108ca276f9e1eff86639f4e028596d0e320211e5d1f6c5b7feda",
+      "type": "edits",
+      "patch": "patches/chunk-event-renderer-C7zb6qKX.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-existing-secrets-list-0HURaJ4D.js",
+      "original": "2df5912a2b48dbf979d53a4600d53f111853ec0864265b64e75936a270119e49",
+      "localized": "fda88cc3481771fe02c1ea9709c6795515fd0c4eb75d9847afc4863da6b98f6d",
+      "type": "edits",
+      "patch": "patches/chunk-existing-secrets-list-0HURaJ4D.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-expandable-D0aaLvNl.js",
+      "original": "b91cb3d12558424e353de97d93b258648514f93f83d4569fdd918899c3d2547f",
+      "localized": "4bb5bbec9c848551d81191249a9c0097ed2c8b04a35a7f3376f11b52bba98d9f",
+      "type": "edits",
+      "patch": "patches/chunk-expandable-D0aaLvNl.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-external-link-DwkUvFlK.js",
+      "original": "dc092e6a475b630899bd94147c2cf30d1615a880491c962e430e307a3af9721e",
+      "localized": "96ccdb2471fbff0e7056b802f945436591b13ed30cfe9f40d5187e4321820132",
+      "type": "edits",
+      "patch": "patches/chunk-external-link-DwkUvFlK.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-external-logos-D-ejkx-9.js",
+      "original": "f666aec01cb04d02f665232f68e4aeed46af3775b7a5ffa2332c235f80534176",
+      "localized": "6ebb569e8b785af995b873b947dd14c7731b588401ca2e01949579f0ee4aa20e",
+      "type": "edits",
+      "patch": "patches/chunk-external-logos-D-ejkx-9.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-field-WjE1L-SP.js",
+      "original": "029fc1a3e59bd74e3275e32be0f879b780692b48b726b0d39574e8b5c4d23646",
+      "localized": "35abb92496152ce0dbf029c5284c6c314f0e587c00b69120adb2e403b255f245",
+      "type": "edits",
+      "patch": "patches/chunk-field-WjE1L-SP.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-file-browser-card-BSk7pHyw.js",
+      "original": "27b52505881aa16559c67f25395770fafdfce749ad744f162ba660b34ab8ffdc",
+      "localized": "65cbe25e3740e17218b52af1e3cdd39682e46bda0638d65d214f5682205e50f4",
+      "type": "edits",
+      "patch": "patches/chunk-file-browser-card-BSk7pHyw.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-files-Dy6EOwtR.js",
+      "original": "9e5b844d9b4c1b4954f8a281da36367c5cf6b62ec220804d63981049a7ecbe38",
+      "localized": "7ca1fb82f4a89a14bd9bc1e88b5c5cbfb8e2029b8317de0d50695ebc9c1da4d0",
+      "type": "edits",
+      "patch": "patches/chunk-files-Dy6EOwtR.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-filter-pill-Cts1RRoM.js",
+      "original": "b2463f240d9c26844d7fad8af0e4a9e45c453a82f875af6eda91a5d51d2a6002",
+      "localized": "37912a8b44c466e67d0430b6c43f59ffc0eaffbddd3d9df1a21a92c6fa33e799",
+      "type": "edits",
+      "patch": "patches/chunk-filter-pill-Cts1RRoM.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-fixture-actions-CEipj0bY.js",
+      "original": "554da192fab525a3831d0338d41ccb74f4ce79229961f02bf7c8b7a1f9d7a061",
+      "localized": "d8ed97f18f49dac271213467954a0901acefe440f9862ee07bbf34008b11a065",
+      "type": "edits",
+      "patch": "patches/chunk-fixture-actions-CEipj0bY.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-fixtures-CoBIq-e9.js",
+      "original": "d9e48a7c487da090a9ba6b392b4827ff4ebaa36dc6927d247954abd101788d26",
+      "localized": "3cee6072d13fb9a2ef0e678475fdabddc38414f4a9ee37260e1c6669971e00fb",
+      "type": "edits",
+      "patch": "patches/chunk-fixtures-CoBIq-e9.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-flags-DG1401T6.js",
+      "original": "c3bfda9101dfd14fe370687b8f665304cc4cfacc98458b01e8312ba723ee7d3e",
+      "localized": "ade764b2416a1017a849571e9283a905fe27038dc9b627e8fa65b79f992340f4",
+      "type": "edits",
+      "patch": "patches/chunk-flags-DG1401T6.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-folder-picker-menu-items-CKMwfvQJ.js",
+      "original": "674fb3d90afe0d9b4acb6e41fc414faf2b102cb04288f4cf67b734d42c0b8bdb",
+      "localized": "3c2b15f15a45f2d4f9ea2fffebad887c070fa3b40a0c40478afef373bb80b996",
+      "type": "edits",
+      "patch": "patches/chunk-folder-picker-menu-items-CKMwfvQJ.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-force-open-session-dialog-CTkOZ-cl.js",
+      "original": "e78354372bf9864785daaa48f75a019cea2a2cadf1a8250cefa1817d8ff7e3c4",
+      "localized": "1c5bace918c892aeeb1fa599b311209c461e24fc1eddee4f60c8e4da90f3630d",
+      "type": "edits",
+      "patch": "patches/chunk-force-open-session-dialog-CTkOZ-cl.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-format-Beg678rr.js",
+      "original": "c04a118579ed9f4b321be730b2baa37989c879ef4e5b5866bd614c41a9f7109a",
+      "localized": "ea89b3abfdb780d2e1cb9678771e7567318b5f34cd176953fbd1591841bc241f",
+      "type": "edits",
+      "patch": "patches/chunk-format-Beg678rr.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-foundation-elevation-4qk7Y1V2.js",
+      "original": "3aa5690f423db00b8fda0ac939966c7015dbae3efca5e61b5fd77065f19629d4",
+      "localized": "61ea66fa23ca9d87c1ae7603530ec4483967096a3e9898c52e2bccf0da7b1296",
+      "type": "edits",
+      "patch": "patches/chunk-foundation-elevation-4qk7Y1V2.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-foundation-motion-BlIABlT-.js",
+      "original": "52e06c6739bc80e5a47a3fcd990fd9c2b9d4ea84a0b2b44698edd630e85a0eb3",
+      "localized": "26968fb9a3776e4c22738d7a60756a007c545f7509f33d0b50c783d9fca81f91",
+      "type": "edits",
+      "patch": "patches/chunk-foundation-motion-BlIABlT-.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-foundation-radius-BnxbJwTx.js",
+      "original": "58dd4c95817a45825e9a41a224538d85e18b88f8d6d9783a3530f6c7d4abd182",
+      "localized": "89d2f76bdf6e787b623917322b625e365fe4b3612a0c45541ba1bfe5dde92c32",
+      "type": "edits",
+      "patch": "patches/chunk-foundation-radius-BnxbJwTx.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-foundation-spacing-Cfc47BvL.js",
+      "original": "91dd6bb9239c60194d6e7b0dc1c4d90d1b89e9fdc7b35e618f7872d113fac88c",
+      "localized": "e8a9534b05b69de862f4d15985ce2f54e9da2b78df2f8c5dd5d1bade392b7475",
+      "type": "edits",
+      "patch": "patches/chunk-foundation-spacing-Cfc47BvL.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-foundation-typography-BaYt7a24.js",
+      "original": "cfccd2602c665e7cee058f0e6833332b042c8554eaf4c2ee62cbee53eb101b6a",
+      "localized": "5b93f3bf52438888e4116b6baa7b993a5e2bfca77340f48187564ac0998aa7ff",
+      "type": "edits",
+      "patch": "patches/chunk-foundation-typography-BaYt7a24.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-foundations-DhzL7I7R.js",
+      "original": "982c6a9fbc1552b3985b6561cecce817f6f1678704856e67b31433a06d11859c",
+      "localized": "e8a57c3ea1bcf50827affd6fa1210925d6ce66958d7b2a360cf06c2e07c1a7af",
+      "type": "edits",
+      "patch": "patches/chunk-foundations-DhzL7I7R.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-gateway-D31_cuE7.js",
+      "original": "33f004f929ab204d50827ec0776477b11afd60d2140feddb10ef4fef89c77fda",
+      "localized": "bd7755412d2eb133311149d9bef69db04348734f048c776f64221ceb45701be7",
+      "type": "edits",
+      "patch": "patches/chunk-gateway-D31_cuE7.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-generate-license-Cw9SUUml.js",
+      "original": "880ef1b73d3457f04fa895cd0bb2a2ba9c7bd1d318772b9d17b3236dd57513a7",
+      "localized": "16e295fe1acb5490a9e3caa5a8efe0ccefc7786f4f2ac5bc387e3c5d0bc396a3",
+      "type": "edits",
+      "patch": "patches/chunk-generate-license-Cw9SUUml.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-github-rate-limits-DoiM8Yod.js",
+      "original": "d5c56bc7a7fde9bc88eb9c010c7f7affa092f2dff894c24b955657f90912c737",
+      "localized": "29f624e28c1db467451c8bdc1da852b9d0d1aeb6a37f7239381974ff1a2d7ae9",
+      "type": "edits",
+      "patch": "patches/chunk-github-rate-limits-DoiM8Yod.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-governance-C3ZcgNAb.js",
+      "original": "672d67f43d8a42f73641ac83217ee43c6922076eecda7b77614d56d272d1217d",
+      "localized": "79f09ae31d63371645adfde1dfec361cafc6befc2d9b78105be381e9446197fb",
+      "type": "edits",
+      "patch": "patches/chunk-governance-C3ZcgNAb.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-groups-Z7n5G15H.js",
+      "original": "a9afc3505e04a79b433a9b03e016dc45ee5543cd70f7d6d88d83f5e27c79e16e",
+      "localized": "08020d6c907fff248054a94796128f2de9d0e42d36b13bed5d45af5535deb244",
+      "type": "edits",
+      "patch": "patches/chunk-groups-Z7n5G15H.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-home-page-CkGvghVv.js",
+      "original": "ec66712709f67895fff83fac37b67b4d4655efb08512cae6993c8a14addb833a",
+      "localized": "50a77a6fedc10ae34ca163e4b28e95bc4b33ce235cd75cf562985461b56b34da",
+      "type": "edits",
+      "patch": "patches/chunk-home-page-CkGvghVv.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-home-page-DhuRzzYd.js",
+      "original": "2d7526f92362bfacdc8bba3d581d1085942cb4c0860cfa14a97a9291958ef5be",
+      "localized": "17345948ba4e892a971af9e6b1a7172a3621063703928823a192b5b98eaa9ffe",
+      "type": "edits",
+      "patch": "patches/chunk-home-page-DhuRzzYd.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-hover-card-C9PyBK3o.js",
+      "original": "20ffcaee8b88218da6100b1a0b50a2dbdadc905d2ee5869caa695ea35d1bb34d",
+      "localized": "e4bdb8a046a2797a84951925465737b402e9dcf855ec16f0ce871953f67cc9ff",
+      "type": "edits",
+      "patch": "patches/chunk-hover-card-C9PyBK3o.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-hybrid-management-CZELzZSS.js",
+      "original": "a15b924b3b89cec52372bd78fbc6a1994954a38af4e261c102e67d3f14a8ea10",
+      "localized": "a605a29690c327c752d0485af8d3214903465124903fbc42da57bf7ef073edf3",
+      "type": "edits",
+      "patch": "patches/chunk-hybrid-management-CZELzZSS.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-impersonate-CjXxR245.js",
+      "original": "d68c99e889bdbbbd598824693bbd2d7209c8ccf40c620f46bdffe351efa26434",
+      "localized": "d20ca890922e53012c3cd7aaff91d9ddbe3226f821e3ab325cc367880509a7c1",
+      "type": "edits",
+      "patch": "patches/chunk-impersonate-CjXxR245.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-impersonate-D4CoraF7.js",
+      "original": "f0aec5bc17762c6228bb8c663db494054a2f28cae246db76ff7cb2f110736785",
+      "localized": "be4aea8d43e92b68f863797991995e3cf65e0a1278e8b039b157cd635d04cb30",
+      "type": "edits",
+      "patch": "patches/chunk-impersonate-D4CoraF7.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-inbox-item-time-CMbKMO3t.js",
+      "original": "dc3e9c1b2905b546c86f186efe63b1e078aeb96b3860f67ccabb4dfcbf4d8c50",
+      "localized": "f2915f553f1206f739b638271f5014e1b1f3cbc762fe6f3105d72449e27fd3fc",
+      "type": "edits",
+      "patch": "patches/chunk-inbox-item-time-CMbKMO3t.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-inbox-reference-chip-CGedh622.js",
+      "original": "80154650033682b48b45a26b849f75a8a795ca25a2f0badce020683fca3952db",
+      "localized": "5a0b075fb36422aa14a51c503fdb5ac19d7bf0417989e2fb7969dd86597b853e",
+      "type": "edits",
+      "patch": "patches/chunk-inbox-reference-chip-CGedh622.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-infinite-scroll-sentinel-UtF1PbhF.js",
+      "original": "3e1271a43f2aac4a3e8c3e878e9fa04e7bcd0da019622860b34332cb951c8084",
+      "localized": "296eeea9f82f4d94741643c7e0f83737cdb6587581b365012d4afae86ff67214",
+      "type": "edits",
+      "patch": "patches/chunk-infinite-scroll-sentinel-UtF1PbhF.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-info-tip-CMD39CNi.js",
+      "original": "33a854d9717e00fd6362fadbb13a983c37726754f1288605d7976e7cdb307384",
+      "localized": "6f886c8711a2a7f18c1b5a492a130df5de4285ae79c4604e6ef17a6acacdd43a",
+      "type": "edits",
+      "patch": "patches/chunk-info-tip-CMD39CNi.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-inline-chip-ntmOss6v.js",
+      "original": "30927ba2f98a1bd645ea1c1d8c9f9719a0330c782a7afa9c6451c2e16bd1d1c3",
+      "localized": "2d79701a07b2a9bb645428f16aaf0f4d8c2b9923c96e2b1c758a943d2d73f824",
+      "type": "edits",
+      "patch": "patches/chunk-inline-chip-ntmOss6v.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-inline-icon-tile-CfDHiDM_.js",
+      "original": "76782f6978961a98c1eb0c89660be9a3c84968a05d16f481b5c2874e2dd7659d",
+      "localized": "f63537cae3c4a5251e9c6ae3fc5b385bbf861324694bb78795a7f209a6cce676",
+      "type": "edits",
+      "patch": "patches/chunk-inline-icon-tile-CfDHiDM_.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-inline-rename-DGc1ULnM.js",
+      "original": "6b2bb0d13c93b3e0d743a5cc5a01347157dd7605627ca2cce6c7373974a14138",
+      "localized": "9165c96d571ec566e3a27e15cfe7f1e5b3a41872ffdb36d120742e43757ed87b",
+      "type": "edits",
+      "patch": "patches/chunk-inline-rename-DGc1ULnM.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-input-B6D5p5K8.js",
+      "original": "4690e397acbb9accb93a157ea50842a9b804aaad25b21a52438945c3d66e3f0a",
+      "localized": "477709c5a6ec2d3cd9c19de208373b7010caa27e601d74ad69abb3e126f2212c",
+      "type": "edits",
+      "patch": "patches/chunk-input-B6D5p5K8.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-input-group-X_Gl-4hh.js",
+      "original": "0a44d76d754137be26063850c1bb28128eb17fe05b66324ca80c7949813c08fe",
+      "localized": "6f49705d15e7ce21b9fda79b9475f3ffd4696cae973347e50f09631f8b836395",
+      "type": "edits",
+      "patch": "patches/chunk-input-group-X_Gl-4hh.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-input-otp-BZyOgI4z.js",
+      "original": "9dd8ea3a2edc0f16189b5144d0d13bb8457a62d7e701002dbdd30c320093b67b",
+      "localized": "c48c30a0be7e6eac0ceeb7a5fcbc4440271c610317c69e674b08e10a910db5e5",
+      "type": "edits",
+      "patch": "patches/chunk-input-otp-BZyOgI4z.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-input-shell-jgS0F2_z.js",
+      "original": "7a3d411b581b3a9c338736a708d844e2b8b52840a56d4aaa407c99d93e95c96e",
+      "localized": "58485d26a03535da263792dca836ed7e8c1ecfed08a204118baaa13799a14759",
+      "type": "edits",
+      "patch": "patches/chunk-input-shell-jgS0F2_z.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-invitations-3TLPxXrI.js",
+      "original": "67f4ee8447b58b94bf0f521137e89deef2c98426af5deba09c24855c95a82ee2",
+      "localized": "aaa80b212102f03aa2fa5184c0969a87eafe3e49fd5448d54dd81b4ec69c8828",
+      "type": "edits",
+      "patch": "patches/chunk-invitations-3TLPxXrI.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-jit-access-D-iNfzCi.js",
+      "original": "0047f6a2461f90cbc3ddb8e301c3a045bea24cb3bbc85c595b010b4a54f5364e",
+      "localized": "9a796eb58b88256d086da7910e8eb2a2fa55f88847360ef255fc9195421dffce",
+      "type": "edits",
+      "patch": "patches/chunk-jit-access-D-iNfzCi.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-jobs-CUHIND6J.js",
+      "original": "144aecdd1087b2694536144095dc89db6c603b823f4a6a58dc6a046347b304c2",
+      "localized": "c8584009426c731aea00c6be420424057d07d7dbade2f9d70943fec16bced4ee",
+      "type": "edits",
+      "patch": "patches/chunk-jobs-CUHIND6J.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-kbs-C7LTA7PH.js",
+      "original": "70727cc5188d329bb8d677e250ceed62fc33e389368c8cb58d4592d58c30a599",
+      "localized": "1d847c0da739d9ee9b5fed13fe875fa8ad069b89f6c645c98fbb5b4e2676f331",
+      "type": "edits",
+      "patch": "patches/chunk-kbs-C7LTA7PH.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-knowledge-Bn983ZXe.js",
+      "original": "635d1a6c815e9eba7aab18ac550fc3714acaacefa69cfdc38e8221c6b7a889f2",
+      "localized": "2d20e56fdcb80fec65efcd77239d30bc66220916619992db6ab13c7ee0b739fe",
+      "type": "edits",
+      "patch": "patches/chunk-knowledge-Bn983ZXe.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-label-DVr0i-rr.js",
+      "original": "e35f7784dd7a202545027a787937c52c065673d92a2c32012afd167cd156f66d",
+      "localized": "5793bc350e1c8b7be73eb2c161dd22e81e61a7ca27954fb3147624e1b4490cef",
+      "type": "edits",
+      "patch": "patches/chunk-label-DVr0i-rr.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-lease-manager-CBqjWJjv.js",
+      "original": "5e1e37fe181e914b84ca2f3a849e30c3c8d2dd70c0629a21739240a2937fe22e",
+      "localized": "43e4230148849154e1a4bd9a6b71e30799add04dab458256711b7de1078eb923",
+      "type": "edits",
+      "patch": "patches/chunk-lease-manager-CBqjWJjv.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-lib-initial-C0jWSkAR.js",
+      "original": "2cd1aa8b877746d5afdb2527c04874b627452d35c0e535e5e4c8de445a2f608a",
+      "localized": "5d09faae1c65da48204065fbd1886898f8e53d1e388474dd810b858f4fcb8a82",
+      "type": "edits",
+      "patch": "patches/chunk-lib-initial-C0jWSkAR.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-lib-initial-CNfuBLnP.js",
+      "original": "3fd074db370f10950e97f00fc3e38da0e0a735e0b4da026f2a2b25c979797fd6",
+      "localized": "9014465d794461a2199139e51f571915b5034a66b21934033fd15bb6778ef8d9",
+      "type": "edits",
+      "patch": "patches/chunk-lib-initial-CNfuBLnP.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-lifeguard-evals-B50cLtRL.js",
+      "original": "5024e5ade1e9ab35c18e412a0f2e0455e46c614c875f165dcdc7a147798ae802",
+      "localized": "683a35e2f5414dca75aaa38c8852c663b0eb009f45a6aa9d16d3c07da8697270",
+      "type": "edits",
+      "patch": "patches/chunk-lifeguard-evals-B50cLtRL.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-lightbox-TwcmUJJa.js",
+      "original": "9c3899140275cde06fbfc6af8ace16fefb774c241cec3341de677abc4e25242a",
+      "localized": "5a5f64ba267a34b6bef62f412ed6c58e1aa87b56558fa30fa8c9f24d4d8cd05e",
+      "type": "edits",
+      "patch": "patches/chunk-lightbox-TwcmUJJa.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-linear-Bf0kzoqO.js",
+      "original": "d948505215dac4a684f99219962f759a44115ba50428323777604e12d8f6435e",
+      "localized": "8d83d74cb48d12ceee7beb3f458054de52c9e76be10c3dd1fde0ccdf7d38f367",
+      "type": "edits",
+      "patch": "patches/chunk-linear-Bf0kzoqO.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-linked-session-card-C0IJqIjj.js",
+      "original": "7d15dbf43d4b606af9911478039ada49f3637382b0afea15a9d7c935626e882a",
+      "localized": "73efc83187ef17aa7945a275078249982a493add69bf46f272bf2a30fc203733",
+      "type": "edits",
+      "patch": "patches/chunk-linked-session-card-C0IJqIjj.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-linq-lines-CCqZx-jQ.js",
+      "original": "2b297b7d6a1aa05b150ce62b5c9786986bb5f81933374c42573e058ccadb490c",
+      "localized": "f48cfd06beaaedf82df39f6312beaf27f27e9b29ccecc8325f0e0b3082dd2d79",
+      "type": "edits",
+      "patch": "patches/chunk-linq-lines-CCqZx-jQ.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-list-row-l-vCy1lM.js",
+      "original": "6e39f50563a200982526bf4f96d27ca3d55c84142f67fe4517f094a456c3d9d2",
+      "localized": "31ae568e63d9d6fc829cbe8f5bc62ac0e213bd428cb3439750c448efcdb9e0c0",
+      "type": "edits",
+      "patch": "patches/chunk-list-row-l-vCy1lM.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-loading-y10rF9Mx.js",
+      "original": "eca9e7a2a8d499fd058ac88867e1c630a163caf96a2227f036e39c054384106e",
+      "localized": "009ea4ca8e732ad77667cc8e62b4af7d18b6e5cfaff6d2d0e2622b2d3554741b",
+      "type": "edits",
+      "patch": "patches/chunk-loading-y10rF9Mx.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-logo-gltDJMu5.js",
+      "original": "62110e77e2224eccc9d394824a19f4201ee28eb4908920fac09a2320e1009772",
+      "localized": "ab785ea3de35b2265760d492b55a7e67dd066a78f24a28e796ab4ff968d1e031",
+      "type": "edits",
+      "patch": "patches/chunk-logo-gltDJMu5.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-logo-tile-kUq92Py8.js",
+      "original": "3772e55340daff191b58e1adcb16bf5ab4dc191cd80bc4a78d35a06e2396ee4b",
+      "localized": "54da04e47c98fe39572fed93af62015de98504d77756b473b645b210af93b543",
+      "type": "edits",
+      "patch": "patches/chunk-logo-tile-kUq92Py8.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-markdown-CmzUeCDS.js",
+      "original": "8868096d10753379ddd99d29aeae73b0c0165b22705a2f60706865ed3671ea1b",
+      "localized": "3aefb7935814e75b4c4aac49c37e8b9a130a91bd4fbfc860b150b4e645fa5bc1",
+      "type": "edits",
+      "patch": "patches/chunk-markdown-CmzUeCDS.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-markdown-audit-CXz0jkcp.js",
+      "original": "1aa3150523199fdfae0d06ad2d789cef036739517fd4546a2abf7c7c1f55407a",
+      "localized": "781233d018d1be17d11c84f6e64f7ecd5055bd2f7c30f5f90792175e0af379b2",
+      "type": "edits",
+      "patch": "patches/chunk-markdown-audit-CXz0jkcp.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-markdown-diff-BnU3gMPw.js",
+      "original": "88567ce98bdaf09d2dfaec626f0a3c42771f4651630a5e633b8016d356fc0b12",
+      "localized": "b3987a99906a5c63c4215d2693143f042c5edb21526c5347674f3bc608a8bc13",
+      "type": "edits",
+      "patch": "patches/chunk-markdown-diff-BnU3gMPw.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-marketplace-sync-Dwu0FY8K.js",
+      "original": "fcb02e95a23480728709a93c6fb3883f39ddb8a7ada3255713e306899a2ad126",
+      "localized": "2397beb04804623b55d370a5bc3f04731d63457813ae82ce14e9a9a34d7c6de4",
+      "type": "edits",
+      "patch": "patches/chunk-marketplace-sync-Dwu0FY8K.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-mcp-elicitation-form-card-ByhBUDS4.js",
+      "original": "742cf19fff5acc6e2a0c6370f3e18f00a60dab6f5fec64f410ec41374fc69268",
+      "localized": "c2f57be153dff3437fcf276a49ce83dba25c886ff301289a178ea06c04d50677",
+      "type": "edits",
+      "patch": "patches/chunk-mcp-elicitation-form-card-ByhBUDS4.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-mcp-elicitation-url-card-CCWyprR0.js",
+      "original": "efd4f05581ad45e50b526c73301e43ac236ce82471241ebed9e2d45efb3b7f9d",
+      "localized": "69b2739226e27d43eb37b4aa0b2ad2796fb91136866124ac10788382b1f0002c",
+      "type": "edits",
+      "patch": "patches/chunk-mcp-elicitation-url-card-CCWyprR0.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-members-B2751_qx.js",
+      "original": "cdb65e5d2de56b300b3dc406c83d9ff6e397af9f7f073c48067477ee855ddecb",
+      "localized": "65cef9783e0300f2d7b36d0f35ae1d6425e2ea6434bcac196a9883cdac1ba521",
+      "type": "edits",
+      "patch": "patches/chunk-members-B2751_qx.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-menu-BMPPLsi-.js",
+      "original": "d53fdd8833bdd882e5999747746e5436410c8ec9bd2891874134e862f7629231",
+      "localized": "aa26ac57e4f79b3a6eeac1f80eb8f02af8a13ff57680894398d962566e2ca6d2",
+      "type": "edits",
+      "patch": "patches/chunk-menu-BMPPLsi-.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-message-preview-R_BhIqkp.js",
+      "original": "1a5e99096f3944699094314194c5fe6b5b2265a54a2883fe982d69d923ab11fa",
+      "localized": "73304d1b7d66987366c41a3cadc25dbcbc78cd1a082a0a96ec8061ef08dbea4c",
+      "type": "edits",
+      "patch": "patches/chunk-message-preview-R_BhIqkp.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-message-reactions-8fFlzpT_.js",
+      "original": "70f01e69ec0aee885fd4f460bce92970ce98d015d10656b3efc2ad039cdc87b6",
+      "localized": "0f039a7599c01aea300db3afbca40b528e206bf33e0b46f4712326941c360e40",
+      "type": "edits",
+      "patch": "patches/chunk-message-reactions-8fFlzpT_.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-metric-proposal-card-HgvcvsNA.js",
+      "original": "26fc2023dff8af467a22ae01284d71753d37bdd151307acad95ac4450bfbcb5b",
+      "localized": "6e77eb5c6549f7249157af081170c6c0d3b98e6f73701322fd88310de0643c11",
+      "type": "edits",
+      "patch": "patches/chunk-metric-proposal-card-HgvcvsNA.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-middle-truncate-DO1lz29e.js",
+      "original": "30af2b92da8ecc69e27023f01996933c9e3e350742bbff9bba217b9670ee66bf",
+      "localized": "902a92b35671cd30f24c6385a9e5a18dfe948c127659d84e5a54e6cba4f4cc7d",
+      "type": "edits",
+      "patch": "patches/chunk-middle-truncate-DO1lz29e.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-model-picker-concept-DGufawbK.js",
+      "original": "1e1d90fb3dca0aa9bf5c76e551b14d5944fa17027b6075a1cbcf16dfaf19891b",
+      "localized": "637c5e288dda961f49893324a96405585b547c47abb53b6f1700ceb0e2a44173",
+      "type": "edits",
+      "patch": "patches/chunk-model-picker-concept-DGufawbK.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-navigation-menu-D5uyRQ5K.js",
+      "original": "a43c5333c187041efb0fa20ebc047614ac51f957bfdf74e644e0bfe4aa021e28",
+      "localized": "f62c72f19f21b2c2557edcc5471e003efc1354397138cd3e7fe6fc51e5b3fc30",
+      "type": "edits",
+      "patch": "patches/chunk-navigation-menu-D5uyRQ5K.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-needs-you-card-SzgyvS80.js",
+      "original": "0cec092f27e5cad1b0b811cfedeab49550772bc937c602b3877c7af0609b917c",
+      "localized": "6117fe3b37dd73160c09ae9572a4fe4e8a4724ef8d57cb719d03eac844a94cd6",
+      "type": "edits",
+      "patch": "patches/chunk-needs-you-card-SzgyvS80.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-network-access-governance-DIHvoOj8.js",
+      "original": "cd844648db3fe922fdd0b5db9d1997f56df296764f761ba08b6792c9ece8eb33",
+      "localized": "b573ef11c7cb708b1f1c8401c292384e8d6332f63206dec04a33daf4dd8a764f",
+      "type": "edits",
+      "patch": "patches/chunk-network-access-governance-DIHvoOj8.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-network-access-request-card-BnBBzvD2.js",
+      "original": "99b686f15e513c71274b56e880c91d37b0815522d78bc4b846eb9f7ef1c5499a",
+      "localized": "06286b3c8d698f6dd105bff51d91923ad923b555d602e8ed3bac178e091dce86",
+      "type": "edits",
+      "patch": "patches/chunk-network-access-request-card-BnBBzvD2.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-network-policy-editor-Bm3uFW39.js",
+      "original": "0188e1d10c50b7c99f251d4cbeafafeb0868d70774f156c42df8418e38940f7e",
+      "localized": "7729cea29effff318f5ba6f0ad2537d63a2ef550c93c33df7336360e63276995",
+      "type": "edits",
+      "patch": "patches/chunk-network-policy-editor-Bm3uFW39.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-networking-DgODjtRg.js",
+      "original": "9322c320a962d511d02654fe5519a0cc85fc02b44954197f657aafaa33bf5900",
+      "localized": "1432684be02d4d8aa3b89699c1f3aa4d5455a35f9f2e5c095359e62972176749",
+      "type": "edits",
+      "patch": "patches/chunk-networking-DgODjtRg.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-no-break-icon-Dvruzo8Q.js",
+      "original": "2b399c26a8b3c5b8d45cd8b12894fea99f514fa329ad26e33763767ecc58b72b",
+      "localized": "1363b90b9ed545a8a0e15b2df7165f4f71c5a44f4c98c0e6f15994f6f4c3581f",
+      "type": "edits",
+      "patch": "patches/chunk-no-break-icon-Dvruzo8Q.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-notification-row-DcXfK8a1.js",
+      "original": "e96ac9af754a94cf15c7ebe72ffaf4f319eef6e4f149244063c08ecea1736e46",
+      "localized": "ac3efbe497256f607265a3d3ce234046ae5ec8dac606da2096539d658e4082d8",
+      "type": "edits",
+      "patch": "patches/chunk-notification-row-DcXfK8a1.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-notifications-Bgx0IMsv.js",
+      "original": "805e50b2c25baba0c3946e77fe98a29e5781ebf1846f8806939b7bb15007ce05",
+      "localized": "c8215b5ba7433ac2029cb75e9c797e913b397ebb77175ab4a6da9ebc724af4b1",
+      "type": "edits",
+      "patch": "patches/chunk-notifications-Bgx0IMsv.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-org-chart-DXwoCU6y.js",
+      "original": "a386e37f27f16a650a3c1cc2a80f1111353111d6cfccd68db9bb948a1c2425f7",
+      "localized": "fb5b7746a096c391b4a73daa99407809061c85f1fb5e749ba1debc6d02e6223b",
+      "type": "edits",
+      "patch": "patches/chunk-org-chart-DXwoCU6y.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-organizations-DOn8RtMa.js",
+      "original": "d3e10e549c4cb38998f1e6fc118ccb7dc18fed0d8607a4c7f3781355b09dddf9",
+      "localized": "ecd11b7123f8a474a72fc65e1cb7ece6e07a50e6650d75e433b61c5cf391d5f0",
+      "type": "edits",
+      "patch": "patches/chunk-organizations-DOn8RtMa.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-organizations-Djuu2FoG.js",
+      "original": "579e54c7154374f1769bdfeafd44e3ebe2004f92580177d8573450474f18d0f5",
+      "localized": "33223939f43e5cf4fe82c483acdb6fad03b49444c862227e9b721fea8e36333d",
+      "type": "edits",
+      "patch": "patches/chunk-organizations-Djuu2FoG.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-owner-only-write-toggle-CxflAY_R.js",
+      "original": "975dd1f5e33a2819283048eff781fffeaea25318782a15204ed1c1cc85971089",
+      "localized": "3bf99c1f1b389425db7f7d86c5f27df010ced0f1e16cf7246f914cdf51f120b2",
+      "type": "edits",
+      "patch": "patches/chunk-owner-only-write-toggle-CxflAY_R.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-pagination-DI2oxGbK.js",
+      "original": "c247fcda74d3dde3a8b0a36cc0bf6880bdfd881353deb697ce0bb620a1c19b98",
+      "localized": "8f35bcb012f5cbf68f73a9a26702a1b9fd8ad5ae4ae615e57da9697e1e085fe7",
+      "type": "edits",
+      "patch": "patches/chunk-pagination-DI2oxGbK.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-perf-CWc6jAgX.js",
+      "original": "0fe6ae5fcd6eb271d01c6852bcadca232b6a8b67b326b8dbbe92bdfbd049e77c",
+      "localized": "91f1d4cda13f46f75d73be1517ebbcd12d127ff403eccce17c2379861dfe1847",
+      "type": "edits",
+      "patch": "patches/chunk-perf-CWc6jAgX.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-pinned-rebuilds-BeTJcd0a.js",
+      "original": "989b70f6a0c498b87359868e6a9f4e7d06c8c8d0934312967c13e8477552f842",
+      "localized": "edae501b40d8ca2fb57d436e768d8db290d1c7f5af4fdf4702e798653a45a0ca",
+      "type": "edits",
+      "patch": "patches/chunk-pinned-rebuilds-BeTJcd0a.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-plain-table-DClyNwMA.js",
+      "original": "8791c4ac6be3bdd665a666b2bf9bbb6459f220a613f124e6eec8219f6cacd8c2",
+      "localized": "c14890931041f4b2726177e06cd3ec2f409ea6191960e817a99d736c4bf9d33c",
+      "type": "edits",
+      "patch": "patches/chunk-plain-table-DClyNwMA.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-plugin-catalog-BJE1d4Cg.js",
+      "original": "62425058870ad3989e1774b4595c2c03585e1f1fedcc190db4be79c22d1ced8a",
+      "localized": "96efe7d9836b56569eb7051e7039b913f5083dfe299e5e8a734c8dfc8c254b31",
+      "type": "edits",
+      "patch": "patches/chunk-plugin-catalog-BJE1d4Cg.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-plugin-install-warning-dialog-DnDEkeQ2.js",
+      "original": "c3312e6eb34707a7c9d19be31a870c5ca1a0145a470638957930b41be7dcddca",
+      "localized": "5643dd7f0a6f6f31ac84c1985beaf71db9aaa74f44e47fb9b9b706353386fd02",
+      "type": "edits",
+      "patch": "patches/chunk-plugin-install-warning-dialog-DnDEkeQ2.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-popover-BTpFmsPd.js",
+      "original": "920f1740f81e06bda9a95be352b5551ed0ee94d1722d50177d09d22097343c8a",
+      "localized": "23aad37281b8be310b87c183f8f84fa15a8ff9678d6a5afdd8040543171a7b50",
+      "type": "edits",
+      "patch": "patches/chunk-popover-BTpFmsPd.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-pr-card-CyAJ8oDS.js",
+      "original": "fd2c1e7f9f7295ffd337fa820c57c1d82990391dcdef7cbb2e45879369889a45",
+      "localized": "18f357a1053e339560ee9a271200f97e9a5d4b5a94c051a2399c6331542c4d78",
+      "type": "edits",
+      "patch": "patches/chunk-pr-card-CyAJ8oDS.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-pr-state-icon-BlbGYeyM.js",
+      "original": "cdcdf9992642e1e3cbe1f824c3d10cfe3298205d2cc8cb2bf055943f1c86fefe",
+      "localized": "ead35249df0e5da1782f66a81a52a3055ff4115e448a2fab030e35c062549a0c",
+      "type": "edits",
+      "patch": "patches/chunk-pr-state-icon-BlbGYeyM.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-preview-card-DdQJGfxV.js",
+      "original": "209d51b21b2b9e62c5828b7cd38a205c85eb68af343971cb63fe28dc209ef765",
+      "localized": "a4d7e32201cbce40f6d1b17443af13ed557ea79281c441b3b3600c6d02092048",
+      "type": "edits",
+      "patch": "patches/chunk-preview-card-DdQJGfxV.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-productivity-BIv9Drnn.js",
+      "original": "f1cc011ebbe8f620f4058638f519c80934a8a1cbb238563fc16203f0787005f9",
+      "localized": "2bcf31efd21b1225d260c33348e55ec549eb5b11427041ccb9db84f802111357",
+      "type": "edits",
+      "patch": "patches/chunk-productivity-BIv9Drnn.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-productivity-DN1EUQGA.js",
+      "original": "05f02c9f87a6c232a4fef54e61d16605c5cf89480a22fcf1a6a769f09b06f02e",
+      "localized": "1553be816fba13da3a713acb4b733cacd488ba8572dcb582f1aed055bc817456",
+      "type": "edits",
+      "patch": "patches/chunk-productivity-DN1EUQGA.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-productivity-v2-DfHyDSi7.js",
+      "original": "36a09e07dab8fdb1b4b276b05a6a03f3f5302a75841b709ead60f4d0e9b7c287",
+      "localized": "754b39d2371640081e2a1e75f9c7c047850d3c6a268414642da405edb1c34181",
+      "type": "edits",
+      "patch": "patches/chunk-productivity-v2-DfHyDSi7.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-progress-bar-CsRK3soG.js",
+      "original": "4ff194c958a785f9176662ec38a2c26511df77ac21c7cb93fa6b5e6d83826504",
+      "localized": "e89f87ce3755b27d84993fc001046a5e4894062835b23b7d2ebcbf57521cb0e2",
+      "type": "edits",
+      "patch": "patches/chunk-progress-bar-CsRK3soG.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-queries-Cxd3khkW.js",
+      "original": "88cf8f3fe7bf6e28ba6cce0e46ef51a1b74c01c0ba46365386fae7c7432ab25e",
+      "localized": "d2b383f4e1cac0ae3fbd8dfbc28df73114477ce5a8ab0b9203caf81e1c1e4c0e",
+      "type": "edits",
+      "patch": "patches/chunk-queries-Cxd3khkW.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-question-options-c9r_Jf0B.js",
+      "original": "defef02d073b4144dec796f6d3fb8b07190d5c5840c290d4ff058ff5996457a5",
+      "localized": "1381de50286cea77c34db8d9c63057561796e41ca73345bfdd5d715fecc157cc",
+      "type": "edits",
+      "patch": "patches/chunk-question-options-c9r_Jf0B.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-queued-messages-Cjgx6cd5.js",
+      "original": "5510aca2179e222f9581a167fe5d411e40e0408b45bebad8adfe2635287ffcef",
+      "localized": "6a4c4c374c6242841e3f6fdc3747734d20b765973328e806d20f12deaf96531c",
+      "type": "edits",
+      "patch": "patches/chunk-queued-messages-Cjgx6cd5.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-quote-attachment-pill-B46i3ePn.js",
+      "original": "533f28daec243cb73a3c02a193c28164bb43defe9463c1e5a4491d03f70401fb",
+      "localized": "84ef2356699d2ed5567bef5b296e753e3ff3cfb54100903c27abaae45d9159e2",
+      "type": "edits",
+      "patch": "patches/chunk-quote-attachment-pill-B46i3ePn.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-radio-DdAK5ZFQ.js",
+      "original": "f8c1deea1f159823c4183432f09bc8607fcc458d5e7793321762a5e4d25dcecf",
+      "localized": "31b11191366342afe0107f7c6aebd55d3270bd9857ebbd7addeef9ab8a1aee1f",
+      "type": "edits",
+      "patch": "patches/chunk-radio-DdAK5ZFQ.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-range-slider-D0vg3Ula.js",
+      "original": "7996c42f85fc29293dcfd7d144d82723f11831ce2d6785b97426f57324fbd2d6",
+      "localized": "4ebf6f25124bfe250112e12df2b03836e03e44a3876ee9fc8d2a5a9a89d0035e",
+      "type": "edits",
+      "patch": "patches/chunk-range-slider-D0vg3Ula.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-read-only-copy-field-CC9pIf0a.js",
+      "original": "fa97ae9b218c72f3aebd7f8c1b65642e2d8825de09738edbaf4951d08ffef685",
+      "localized": "2e0af443ea63f99f8884d323ce011fd315fd375fb178af308a79d848e3e35c57",
+      "type": "edits",
+      "patch": "patches/chunk-read-only-copy-field-CC9pIf0a.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-red-teaming-BVq6q-Vv.js",
+      "original": "2e289407845bbd743df249e0a3f80be46d42e65d99ef2a262268bd468a8e9e92",
+      "localized": "15e8359afcf02ffb6cc90f32d69483461491f400d3bd151f2f1d5403a0c88b6c",
+      "type": "edits",
+      "patch": "patches/chunk-red-teaming-BVq6q-Vv.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-red-teaming-DqqDTJOc.js",
+      "original": "9c140dabea884e22ddc856e215efaf834597212514fd8ac88ad71ea141e288c0",
+      "localized": "3e16dd53c8752feef150594907f5f6825dc3118b5e966b5fe8db6df3cf02a9f5",
+      "type": "edits",
+      "patch": "patches/chunk-red-teaming-DqqDTJOc.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-refresh-BosMALIu.js",
+      "original": "bc03d8f680ce2f374921320803d22154a9e60e96c5486e1b7c38041de0cf596e",
+      "localized": "fac843713c9b148c2483e0ff2d19d58d1b7c5b5bf8377118b6e12664276c3cfe",
+      "type": "edits",
+      "patch": "patches/chunk-refresh-BosMALIu.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-report-blocker-card-CFIZY5Jp.js",
+      "original": "a6a9c707e662404650ad388394cbc94781164e6a71cdfa8293db3644ca1fc444",
+      "localized": "b7aadccd5e29b812d0aa06cd7b93bcc5b2891393ecac3e91fb688fb7ebb1d200",
+      "type": "edits",
+      "patch": "patches/chunk-report-blocker-card-CFIZY5Jp.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-repositories-CNU3OSF0.js",
+      "original": "c4310f17022f1ff939389c044e621de45afb8adc5d5f301fd8bc245eb7e734d7",
+      "localized": "5be60b0a7927c4093da277985cb6395ce9b2b7c41c0a378aaec3de4d80ab7279",
+      "type": "edits",
+      "patch": "patches/chunk-repositories-CNU3OSF0.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-resizable-zbm19A2X.js",
+      "original": "d3d396d4848201d24704d27a3b37f83393719c5c04725c2dae99677d193d3af7",
+      "localized": "63db92a50f8b94fc45fdd4a074dd33334e506ad6e79be02f6d845f390ec8039a",
+      "type": "edits",
+      "patch": "patches/chunk-resizable-zbm19A2X.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-roles-Byhpyw1Y.js",
+      "original": "6889b90b79401d65f3a5c067bde7f8651bc6546f7e5377bd492b1e39351d8b4b",
+      "localized": "4a1e3ae28e112758605e1adf7023c9fd0075b04dcfc90f0ded54790dc99e44e5",
+      "type": "edits",
+      "patch": "patches/chunk-roles-Byhpyw1Y.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-route-Bv0Yf-9H.js",
+      "original": "e16daed8196e872895c21548d93d67884061b6b4e8f000d561b662df342ccc22",
+      "localized": "08f744aec2a23b6957ec3432efe6dd08a0bceb83e0222637fa5d76f81673950b",
+      "type": "edits",
+      "patch": "patches/chunk-route-Bv0Yf-9H.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-route-C7TanU8x.js",
+      "original": "dd20caaaf18c8739d8729448f94f3ff3ad3111183df333a28bebd804dc79e053",
+      "localized": "db8233886280e53f1fc0849caf18c1fd5fbd02bbbd6f70008f028cfbec74f481",
+      "type": "edits",
+      "patch": "patches/chunk-route-C7TanU8x.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-route-DAsgrYY-.js",
+      "original": "80c1ab59f17ec70ffea397c08c43e6091cb515bb42716fc339eac3ba9110914a",
+      "localized": "a34ed7ca9839beb2b1aa95370ee71ddba48dfd6fca187f39e312d04d7b1e6691",
+      "type": "edits",
+      "patch": "patches/chunk-route-DAsgrYY-.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-route-NAW-m9ZR.js",
+      "original": "87d3f371e3a4d4ef96181f09bcfda084bdff32a5d7fd3332331a6a6fe23bed0f",
+      "localized": "bccc287d164ae7b047516d2ecca9a9fd9783df6a2c66665808d6db29efc0ff0f",
+      "type": "edits",
+      "patch": "patches/chunk-route-NAW-m9ZR.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-schedule-time-select-DE0h1mm1.js",
+      "original": "a0ba2f4d9840163011005401934f619c9b686f2f400a3e0687d7cfaed0d474ad",
+      "localized": "f4c6105b68cb4954faa01088e6560dff3fdd5b5f39c86e43011aa581e4ac7a15",
+      "type": "edits",
+      "patch": "patches/chunk-schedule-time-select-DE0h1mm1.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-scm-Bz6jOguL.js",
+      "original": "71c3d51a78f90b6a6490b1bf73c6c8fb8942d08c4eb1d826c1f8f05fb5a07d07",
+      "localized": "6dcb6fe1cd115bd98bde5692155c9a999aba0b0db0c370245c369dffd44bc698",
+      "type": "edits",
+      "patch": "patches/chunk-scm-Bz6jOguL.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-scroll-area-BZlvAYM4.js",
+      "original": "9a58761bed129697203a5340581b9506db27aaec512fe116ef5b2472cb3e5d9e",
+      "localized": "471c4f78e53ef625ae155f4aad4b4468f6b1701c4309274217577ad1a0e5a0b0",
+      "type": "edits",
+      "patch": "patches/chunk-scroll-area-BZlvAYM4.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-scroll-to-bottom-button-BguYlVbq.js",
+      "original": "ed691f2226e295cf010f1060f3be507459a5d8576cfa727007c1ed13ff60427e",
+      "localized": "a08d4c76cd970ee8fb284e886d52f5726668d735d16e21147abbee2df378f606",
+      "type": "edits",
+      "patch": "patches/chunk-scroll-to-bottom-button-BguYlVbq.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-secret-input-DHpvAUEQ.js",
+      "original": "613d9e9af79ee340619669df0ef29ecf6c0f86a45784535da32f34b242ef1e9e",
+      "localized": "ef4ec77c5b823eb7b527f1fc11312171f8decae9e7bd1e69b544fe63c861d6d4",
+      "type": "edits",
+      "patch": "patches/chunk-secret-input-DHpvAUEQ.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-security-threats-vs2kW0_4.js",
+      "original": "516f09fe42035b698b66d2f05a32f5688c0939150eacdebaa642f0fdcd14e3df",
+      "localized": "627351ee02618e8a7444982a898546b693f736ca0587aa3505e7dccd47e6cdb9",
+      "type": "edits",
+      "patch": "patches/chunk-security-threats-vs2kW0_4.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-segmented-control-BkvGn9_b.js",
+      "original": "c7200a8212f9ac451d53f7be6b84da05fd60b4573be9292843d2ac411ce089ae",
+      "localized": "2b9672e2cf0aeae612979c7ea9f5f06fdfbe02137dc027a28097664b29c58298",
+      "type": "edits",
+      "patch": "patches/chunk-segmented-control-BkvGn9_b.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-select-Ccw5Hb85.js",
+      "original": "2ce07048a5860b24e2761062a88abc75507e43eb8946fcc149d4c0cb242dee95",
+      "localized": "f0447ebf421f1fddefe62abdd633d281c9aade1c801c332c4a0e408b5719b22d",
+      "type": "edits",
+      "patch": "patches/chunk-select-Ccw5Hb85.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-sequence-sync-SweA-UL6.js",
+      "original": "98498a0c02d2aee1560a05dbdc0c32869a84aa9e577b3f4638395e3e3cc3975d",
+      "localized": "e6f4c5ce33b00d61f2cb6ec2dbafd9a107c429a887e3056dc2b432acc3bfb4d2",
+      "type": "edits",
+      "patch": "patches/chunk-sequence-sync-SweA-UL6.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-session-analysis-BMAAY0E4.js",
+      "original": "a46eddb989d62e44063f78b5af32a263efc88f41d6ccee660cae3447b828c7c8",
+      "localized": "407329ab42b883f7ca351ca6d9405bb2788b7d1f168d49e8f70e6c37a820bd03",
+      "type": "edits",
+      "patch": "patches/chunk-session-analysis-BMAAY0E4.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-session-artifacts-B0K2fxhX.js",
+      "original": "78207897ce313762901b2258c6d24bcc616d77d9dcdd4e2b9dfb15c1211a94ee",
+      "localized": "c2ff3a6fa74c2b09c59e46033571da94bb48361c057bf4cf4aeb8f7b7633ab3c",
+      "type": "edits",
+      "patch": "patches/chunk-session-artifacts-B0K2fxhX.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-session-dialogs-U4Zj-BRQ.js",
+      "original": "c848651e28315f3675141b1fa78306fc0ebcdde060ee6fef2291bb3c43a706e7",
+      "localized": "feab04afd4eab76e62ee60a705a737588ebb0157f013f82ec7b605b7338a7987",
+      "type": "edits",
+      "patch": "patches/chunk-session-dialogs-U4Zj-BRQ.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-session-groups-CZBvTBdQ.js",
+      "original": "ec67a2f06f1ade984ed639100f2c01a910fb2bdf85cfcc26ce721173328b223b",
+      "localized": "89fe674a49d6109f9c1f08646daf3cf28a4e62b5140a0f6335371a75591397a9",
+      "type": "edits",
+      "patch": "patches/chunk-session-groups-CZBvTBdQ.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-session-item-CmZ6Omz8.js",
+      "original": "6347fbda351e9df08715e51b205329946a031d4009bc2cf1f164aca64a66eaaf",
+      "localized": "576360c9770c27339ce797941acab73a256c0c4574fcfc0129f6c755c1aec1c2",
+      "type": "edits",
+      "patch": "patches/chunk-session-item-CmZ6Omz8.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-session-lead-states-7fYT-QJO.js",
+      "original": "fa0c2bb6db3fb9376b1a8663bfde61c3cf350debbf2a5de497a19f6d5ec32d31",
+      "localized": "babb44f2d19ae0b3a02d3c8654a5868f0a1a62c1b834a29c28373bcf3d49d6c7",
+      "type": "edits",
+      "patch": "patches/chunk-session-lead-states-7fYT-QJO.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-session-list-menus-DR0Blaz1.js",
+      "original": "e1596a278844b5eae53ed0ec85c4caa91d32a14610a558f03f807632ac05a840",
+      "localized": "84c258fb8887953bbd814e2d01881b27df72c491e0e888f8135650457e7735f6",
+      "type": "edits",
+      "patch": "patches/chunk-session-list-menus-DR0Blaz1.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-session-list-row-Bjv-cFbT.js",
+      "original": "06043fc3c0c35ee0b4a649c5aaaee153f1c09ea855ee8aa4c658dd853573c4c0",
+      "localized": "31dfd4244d1ca85aad43c3adddcdc50a2146d1636079c9b23e69e766164d25d6",
+      "type": "edits",
+      "patch": "patches/chunk-session-list-row-Bjv-cFbT.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-session-pane-Cc1YTf56.js",
+      "original": "761134b853d0685a37e33915ae519e49dbf12638ac8d019562e9d01be9a82a0e",
+      "localized": "7a8c53b4794b71b9f62a1bfe8febe3970f1ec46febbbefb4c1d8185147393064",
+      "type": "edits",
+      "patch": "patches/chunk-session-pane-Cc1YTf56.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-session-pane-DepitAlT.js",
+      "original": "06d02e697a5892f5b3bd341fe8c57736a08931757fd83f125e19665eb9eec238",
+      "localized": "366ee67e91b977e6c4caea319ae19dc969c807bca6af9f5365d292803b96c233",
+      "type": "edits",
+      "patch": "patches/chunk-session-pane-DepitAlT.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-session-panes-CcPH8eff.js",
+      "original": "8ed69dd084735994f9281a1efeed69cc47076500a3794225e50cd253f4e35ce9",
+      "localized": "da2977d306d78c0955da533bf079de8998c6cfbba208d2c178f8a0ca469985e1",
+      "type": "edits",
+      "patch": "patches/chunk-session-panes-CcPH8eff.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-session-panes-XpMomuM1.js",
+      "original": "a95d8175967406090fce720bf856ddcf6d6e24bfdfd449a538fbde7ba4e04d07",
+      "localized": "7542a21cb977730611949c82f84b23681dcc3a1d69a3e7ff9dc6e9b6cf17b4e9",
+      "type": "edits",
+      "patch": "patches/chunk-session-panes-XpMomuM1.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-session-panes-lib-CzD2jqa2.js",
+      "original": "0d329d78ab8aa9c04a0c992d1c8d51ff430eb55ce1bb855fca2fea5f13f47437",
+      "localized": "b186903eab5f2e45a5b17cd9d819593862bf4489e6b54d2702745c1b3def71d4",
+      "type": "edits",
+      "patch": "patches/chunk-session-panes-lib-CzD2jqa2.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-session-preview-card-DGDT5YOi.js",
+      "original": "7851e09e934030fa2a6cf7be7e43e679b8b53c5acad46b8c2f91f1e9e42d08a9",
+      "localized": "3559fea6711a08f1e28ba7dc409ee04f51fe765091c28c260ab02ff7e2b79509",
+      "type": "edits",
+      "patch": "patches/chunk-session-preview-card-DGDT5YOi.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-session._sessionId-DqxBq42u.js",
+      "original": "1c258d2d4b562266904b71ee766c4ad041390fbdee76231294734bf3ba2eac62",
+      "localized": "d59e26583bcc130bdce1cd2462f029e1c3acfd8e6b04ac3cc0d538b629622668",
+      "type": "edits",
+      "patch": "patches/chunk-session._sessionId-DqxBq42u.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-sessions-CidFaGZV.js",
+      "original": "d99f2f6a644590421c9aaa80d56bd24d4b8e43e8e849afb1603782f96e6ec026",
+      "localized": "3360d7a066b5e9d8b0902d728f24db72c0ae8bfdd6bcbbfd899e3f8979ccca14",
+      "type": "edits",
+      "patch": "patches/chunk-sessions-CidFaGZV.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-settings-BCJKBG9W.js",
+      "original": "1733d50faf1703c4ed522dd8c7c082c8a204133709ffdc798d2cfd6cf47a41c6",
+      "localized": "317e838735736cab1b4266c20d42a76479f25d0d8097f327d4c050712ecef9cb",
+      "type": "edits",
+      "patch": "patches/chunk-settings-BCJKBG9W.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-shared-B9TZ0uLi.js",
+      "original": "e43525a3852cfdcdb7c1cc1c629fd43eb5488a4ebbdc70c3d340b14feefb65a2",
+      "localized": "b4a68a17c29d41e78a82577d3b6d001cff4dcb5bd4658c785995ec0c4995d2e4",
+      "type": "edits",
+      "patch": "patches/chunk-shared-B9TZ0uLi.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-shared-CjaTTT8N.js",
+      "original": "ad04a4f9c5e060bbdc8c1b0c7f2084912007b6d376f415819c9f7430d1724d97",
+      "localized": "d541257ebcce85cfffe0b0bc7eff4a42568045034a26fb8be261102a26a3b234",
+      "type": "edits",
+      "patch": "patches/chunk-shared-CjaTTT8N.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-sheet-DofUo9YH.js",
+      "original": "042341b87bf4698977010ca9f46f105a13965fd61ab6d2f27011475160a77024",
+      "localized": "8890de466a3458cdc3e19b2e868ce0e033c75f4104a23892f69ec80f306ac59c",
+      "type": "edits",
+      "patch": "patches/chunk-sheet-DofUo9YH.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-shiny-text-Cp8h4sEx.js",
+      "original": "f668ff1b9445caf016d68e5b6ddbd976bb807a6f659a79edbce75f2cd355fddd",
+      "localized": "61ebdda92a73bae5db49d9f0be252a02b7aa0d565b19716405ba395d9b106854",
+      "type": "edits",
+      "patch": "patches/chunk-shiny-text-Cp8h4sEx.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-sidebar-BXCmBShK.js",
+      "original": "5201e1b7931a47000f69ea6a6f9eef64fe88bb5415dfb2cdebd01370aefefcf7",
+      "localized": "69b4b4f5437083728c86bd20abbaa7a8636d175bed8631bac7feaee687d59b4a",
+      "type": "edits",
+      "patch": "patches/chunk-sidebar-BXCmBShK.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-sidebar-sessions-group-header-D5RXA4Cc.js",
+      "original": "809a2bb5951b1c23520141c91a43809e017cad7f8ff05f23d5e36d65110c328a",
+      "localized": "5473e233c6e421b3f76a66387d85d85b04df9632af6eb199376a7d6d52688bec",
+      "type": "edits",
+      "patch": "patches/chunk-sidebar-sessions-group-header-D5RXA4Cc.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-sidebar-space-header-B974kmtQ.js",
+      "original": "f74d1a4883ec9e4c078ff00172103bf711f48856f914be23e0896f98c9357a21",
+      "localized": "3ac3ba6cb9cd84e310c8a15d148f341023ce9ed387ffd984b5e06b4593de0e3d",
+      "type": "edits",
+      "patch": "patches/chunk-sidebar-space-header-B974kmtQ.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-sidebar-voice-call-BGRqCLc0.js",
+      "original": "bf7f02bc71d99ab3fbbbee9cbe84dcf2e150ca821b51b695f595abd916e279dc",
+      "localized": "8050cf37096dffc778b54e920dfe887a48067dee814a4cd1f1679e9c7941ab76",
+      "type": "edits",
+      "patch": "patches/chunk-sidebar-voice-call-BGRqCLc0.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-site-banner-dmKpjgs-.js",
+      "original": "55f8802764120d4c218a76cb97bbca089b38c346e324a7cb0783df094fca5df5",
+      "localized": "77f386f391f274cfd37f38e70753b79082e61c1310acbaf17c06adce6d785bb2",
+      "type": "edits",
+      "patch": "patches/chunk-site-banner-dmKpjgs-.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-skeleton-C7LP1r6Y.js",
+      "original": "b9b93e00169bba630035f36d71633be6b08a396bb093fd7d7fc1c03448cde70a",
+      "localized": "8397f6e1ff059bff37d71beefdf5091221154765c5f764e0f6d50f7e5de52adc",
+      "type": "edits",
+      "patch": "patches/chunk-skeleton-C7LP1r6Y.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-slack-org-charts-CaNqw7-a.js",
+      "original": "a661c3e53675818f8b77a92712d06768741ba0449b6e502d042fa79f77bc8696",
+      "localized": "8a335334d49548d60f9e80f271b67cdb0c6ebfdf285aac7d591f0a4fcd5c0806",
+      "type": "edits",
+      "patch": "patches/chunk-slack-org-charts-CaNqw7-a.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-slider-CpO37SA7.js",
+      "original": "186b6b6c2bfef6611f869c44557cbd5e7662dc7ab7893f080f09e5bd8d65c32f",
+      "localized": "3dc062e3ec99413b5a119c548daabcf700f6cdb36d49cf8e22a86aa0ebb9d2bf",
+      "type": "edits",
+      "patch": "patches/chunk-slider-CpO37SA7.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-snapshot-build-jobs-CnMQJotK.js",
+      "original": "c1f39161234676d22e9bedc9068d73f927dc1850289f7fb28eac264265507b1d",
+      "localized": "a40ac6946af4988ec1bee4397801997cb2c36e6ea9abb542cd5268cde948c534",
+      "type": "edits",
+      "patch": "patches/chunk-snapshot-build-jobs-CnMQJotK.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-sortable-list-C4ITijO3.js",
+      "original": "b060a39b19f9e22c4e1705a3fffa187ec19806d817807273067ace93d07b9a11",
+      "localized": "55737fb859c74203551d8fececad7ba4ff25d2251b53bfff0efaf0eaf46572e9",
+      "type": "edits",
+      "patch": "patches/chunk-sortable-list-C4ITijO3.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-space-header-BgpBPbek.js",
+      "original": "074f3876f03d3fffe67e698a62955a0655f0d9f198300a454783af158eeb412c",
+      "localized": "d3d95044818423cb3d975a8889936fd8477b5e6af8a25dcb65456a3ff1283b6c",
+      "type": "edits",
+      "patch": "patches/chunk-space-header-BgpBPbek.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-spinner-BBz3DEY6.js",
+      "original": "8966020465db9aebbdce4ce1b6af2aa095552162c608da9f23c604896cc0caf1",
+      "localized": "56cf60243c9dcf7f46951eedea6309bb45727dded3d3fcfda2fdd11175b6c3c0",
+      "type": "edits",
+      "patch": "patches/chunk-spinner-BBz3DEY6.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-split-button-playground-DwQjIVQd.js",
+      "original": "2ce0e2b189f77e6c321dfe8e7d8c16b57ea478a6be68dff5a1d6bbb293bebc94",
+      "localized": "b9b1e4985d21c330d6e1f51fa542b85046393c6777745b82553bb111cf199a36",
+      "type": "edits",
+      "patch": "patches/chunk-split-button-playground-DwQjIVQd.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-stack-member-row-CCS7BIs1.js",
+      "original": "6fb33109d69a4be248851dbdc9a093a1b418d5f1a7f23bf13c04883fd598aab9",
+      "localized": "1b212500516eaf43c1d229f465ccf0cbab59d68f5dacf7dc034c5dbef2c4c75b",
+      "type": "edits",
+      "patch": "patches/chunk-stack-member-row-CCS7BIs1.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-statistics-DGfs3RKK.js",
+      "original": "515604f378b58b4d87fb236303edcfe9d2927427f4bccd6dcdc94ed903165c12",
+      "localized": "872a35a1c094e6fae9eba9d2c93ccbd3a6d29fe9804943a11b9de9dbb317be2b",
+      "type": "edits",
+      "patch": "patches/chunk-statistics-DGfs3RKK.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-step-up-Cr1KMI-U.js",
+      "original": "ea07543ace5a17558cf1b4343f06c6acd7196dac83cbd433d50821ccc678047e",
+      "localized": "01c6abacc937f39e01bf5c76c8b76bce48e0f3be240c611235b27d2928971bef",
+      "type": "edits",
+      "patch": "patches/chunk-step-up-Cr1KMI-U.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-storage-migrations-yl1gaX2n.js",
+      "original": "3b03eea410831844048e73446a90cc2e17212a7865dfda35cbd69420aac45c21",
+      "localized": "91abec3a58e30f9a6e59a6cc798e287cb4bbbdc7a978b5ed924b8a3aee041e25",
+      "type": "edits",
+      "patch": "patches/chunk-storage-migrations-yl1gaX2n.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-streaming-markdown-block-link-suffix-CC8c0dvw.js",
+      "original": "33742ee20a65426058c342f708ba5b6c1f09587b2799ddb690d00e1d76b8c1ff",
+      "localized": "aa1103eb745aa42f19b23391cf900dd550fc3554b2e922d469830225a17b68a3",
+      "type": "edits",
+      "patch": "patches/chunk-streaming-markdown-block-link-suffix-CC8c0dvw.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-streaming-markdown-demo-Ds7_XcUW.js",
+      "original": "a080976d90fd04ca969eece0527ed779b189ee4d1d559cf354b3fc06125bbf55",
+      "localized": "0840d518e3b939b00290b6e763e00393f7cdf73581831082f4d5a0474ffcde5a",
+      "type": "edits",
+      "patch": "patches/chunk-streaming-markdown-demo-Ds7_XcUW.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-streaming-markdown-math-3Vgw_rbS.js",
+      "original": "f024f9280a01f1929ee3cbe96bfcac1d49ea9a3d605bb8ecd11740bf1c4fe164",
+      "localized": "a936b8e3ed87e18ba103b43601d883ef225559417ce4d080f17f7e657312c2a5",
+      "type": "edits",
+      "patch": "patches/chunk-streaming-markdown-math-3Vgw_rbS.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-style-BGgrVIcB.js",
+      "original": "8b4199aedeeeca20c021f109bb09519f82ee0635e3696492dec0ba1e21c2e8c2",
+      "localized": "e596aaf9795e62676a3147b06cc3a9ec742af9aefa1402750b8253509bb6bfcc",
+      "type": "edits",
+      "patch": "patches/chunk-style-BGgrVIcB.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-suggestion-pill-BjjEKXfe.js",
+      "original": "049fbc96dc6620428ba29940cd3f42b821114f3d6d7223adcb66868ffa5ce361",
+      "localized": "ce020784f6e4f707c5fbd27c1edbc0258795ee9edef5bef04a33a0a62fc67388",
+      "type": "edits",
+      "patch": "patches/chunk-suggestion-pill-BjjEKXfe.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-suggestions-dropdown-_wfzVUjs.js",
+      "original": "f439b3c3ed36ac21be22e47e147f22f4848953efa72cb44058c87f7b85887734",
+      "localized": "1df590b289a94a7732afdfdcd8ffe0652da35f8e3d87e71d96b0f3f0230b2953",
+      "type": "edits",
+      "patch": "patches/chunk-suggestions-dropdown-_wfzVUjs.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-support-tools-WjlwXdF2.js",
+      "original": "9fdb7b7b7f61e5ce1cd5c7b0f0448346098cc65ada224c1efec19496135c1848",
+      "localized": "1a4ed7e893e2e195f689751e8cd176df51d0c180f04ec7d29cf42e073c4686e0",
+      "type": "edits",
+      "patch": "patches/chunk-support-tools-WjlwXdF2.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-switch-ChkiEL3i.js",
+      "original": "01b23efa055f6e6eb50410a60da015f6d4f84de80f28167c7ac21027104602a3",
+      "localized": "b0010986070c29ac79dbac00c5052f9c18a037fa3ae6eebe979ea89c25325259",
+      "type": "edits",
+      "patch": "patches/chunk-switch-ChkiEL3i.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-synced-loading-circle-CK35dps_.js",
+      "original": "f02f2b2cadd365fc24586ade2b50948fa121e4c4a8d58d471f6f5df1240a04b0",
+      "localized": "008df1e24689d1a0ede0e051eefd1363cf4a00a2f14dfe9c332b575c546e19c1",
+      "type": "edits",
+      "patch": "patches/chunk-synced-loading-circle-CK35dps_.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-table-C74mXMHm.js",
+      "original": "4adb7a9f8677fd02805c6764dae17e9257c178c47730f847b637093f27d2845a",
+      "localized": "a92616fd6d9dfc49c191b9897f3f00aa5f4802402c503ca54bb85d7c97f0c64e",
+      "type": "edits",
+      "patch": "patches/chunk-table-C74mXMHm.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-tableControls-DJLu9IA0.js",
+      "original": "cc963cda1b602df09dc713e9599f491a7e3b7da8c65e90a9af5af29f1fa56fe1",
+      "localized": "ae5a3b8686daefe3c10d1101f08054befc9032533ad4758dbda6b6dc7b0a6c11",
+      "type": "edits",
+      "patch": "patches/chunk-tableControls-DJLu9IA0.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-tabs-DY-bZSuR.js",
+      "original": "5368f4442233013deb20b745ebba2205ee1974bf5377512c124f1c0dfdb39fc3",
+      "localized": "47f64ff9b5e96c75ca11cbba578d9487c076eb16b2e3d6e28ec0257a5f937b80",
+      "type": "edits",
+      "patch": "patches/chunk-tabs-DY-bZSuR.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-teams-graph-subscriptions-DU5NCput.js",
+      "original": "a33d298de183c1891dd2987a13e0a879b22f03740a258d64ba7d75ebd4c12ea0",
+      "localized": "0929ef870a310ae4b3e6e9161f20a8178383e6714717933db48d224da3bfeb2c",
+      "type": "edits",
+      "patch": "patches/chunk-teams-graph-subscriptions-DU5NCput.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-template-library-rail-gDMyYbiV.js",
+      "original": "fca9b98132583eea93719ec4749a58fbd8a625126999f8be9648edc82a9db006",
+      "localized": "c3131f2cc8ca12e214f480140ea2719e7da200645186eddea1880e0654edfc06",
+      "type": "edits",
+      "patch": "patches/chunk-template-library-rail-gDMyYbiV.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-terminal-container-Cxxj--0Y.js",
+      "original": "8bf033fd8aeaf9caefca58e072d68c62dfccfe390a5dbfe9c7c09ed26185dba8",
+      "localized": "8ffd32f975748df420ed5502b8fac36fa16f9585425b6c332571699745a89f55",
+      "type": "edits",
+      "patch": "patches/chunk-terminal-container-Cxxj--0Y.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-test-recording-3S2tqRwv.js",
+      "original": "008dc04c376662d52993e1c8655332dbd922a0e4aa461c61b521c0f99a078b8e",
+      "localized": "38e50a3aad9ec638836896fe36035abc4ca20a32d883fd0fd709c882eb90c47d",
+      "type": "edits",
+      "patch": "patches/chunk-test-recording-3S2tqRwv.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-textarea-ByG17WD1.js",
+      "original": "86097b776eefe27c0298ac775d93e40f66d1b5e594110ecf2ee5b316214cb027",
+      "localized": "56025425914719caca3adf164f1d6312b450b8a4d20a46081bb1ed4551389e06",
+      "type": "edits",
+      "patch": "patches/chunk-textarea-ByG17WD1.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-time-ago-DS0PVUbl.js",
+      "original": "080ac66cc71084ca93750fcf4e893b34bc0d66b54fcde1e8943bd15256f891bc",
+      "localized": "9efc7ba375ec27d375cfa41056049cd7c3c80154c1ce3604a27c9c4d63c5fc8c",
+      "type": "edits",
+      "patch": "patches/chunk-time-ago-DS0PVUbl.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-timeseries-CpF5RyT-.js",
+      "original": "5cd2b13aabbaa5e4f076eed24558ff0e55f55701a1bd7108793376b5d49ac2c0",
+      "localized": "5ae419f61971d3dba2e0cfe0559ad2df262660d11655a5e57b1791470697bebf",
+      "type": "edits",
+      "patch": "patches/chunk-timeseries-CpF5RyT-.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-toast-CYjGnfzj.js",
+      "original": "a7b073f11e0657fd9b3ad96d8b9d35ce6b28acacdc3698018e99ccadbfeec266",
+      "localized": "140985a801fe00583e0771e56190db7781c346d82660c06ebbbfbf10faf47c7b",
+      "type": "edits",
+      "patch": "patches/chunk-toast-CYjGnfzj.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-toast-gallery-content-BBlE7kGh.js",
+      "original": "d20d2eda71a8e96ef8eff2cae27af6d01486a99f8cade67bd9af795f0aff3b51",
+      "localized": "e5ef78ca1a77401c1fe2780b820ee3324548f3d35284737789916a4f44b54326",
+      "type": "edits",
+      "patch": "patches/chunk-toast-gallery-content-BBlE7kGh.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-tooltip-DLAJ_68v.js",
+      "original": "15afb246e9c035059424962f776c3b2f62ae16fa3ef5195254d8d2d47f8077b1",
+      "localized": "631ec0333dd58fadb359533d389cfafe0e5736024304d93b0338d689ea0714a6",
+      "type": "edits",
+      "patch": "patches/chunk-tooltip-DLAJ_68v.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-transcript-FSiTcc9I.js",
+      "original": "59c2d1576a5b3bf9415b2e216fe99acc12a21fcf84012301b1ca75fe01786661",
+      "localized": "af8499d5c2b68a6b05c87e87390893a7a0ccfe1e61a1a7b293f7e04361283271",
+      "type": "edits",
+      "patch": "patches/chunk-transcript-FSiTcc9I.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-transcript-gallery-qn8gLdPo.js",
+      "original": "f19a4478985b305756f5c593a38d24a83c95efc772641565d582fa0800b7419b",
+      "localized": "ff186284ed013d5dd7a7817d9f1ef0e0bf5ea8a8fe41e903af8adf5b0406be71",
+      "type": "edits",
+      "patch": "patches/chunk-transcript-gallery-qn8gLdPo.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-typing-bubble-CSHmitJJ.js",
+      "original": "71450b9d7c99902d96bcf658f1bda6763b7f5a710195eeb2bf1ec984d1eec8af",
+      "localized": "a0280f3a4e147b29f6a50d5d108967294a4be373a1349ffe8ecaad79a26bb2a8",
+      "type": "edits",
+      "patch": "patches/chunk-typing-bubble-CSHmitJJ.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-typography-BpbtsvOz.js",
+      "original": "138168c6c1278ebbd1b172b0abb614ef80eecab929da5bbd42ec9de3d5bb36c6",
+      "localized": "afc457260a479d38a39c066a46f339162d0d048dc54ab0e7e7dc1fcfde235fbe",
+      "type": "edits",
+      "patch": "patches/chunk-typography-BpbtsvOz.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-usage-ByeciGYm.js",
+      "original": "6ca43aafa06709ce95caa4ed2c9921ff14c4c9a66e30b7776b4b12f6ad9f0de0",
+      "localized": "f75c06bdb87a6bdbb8fecbdd83d5a282c5a7ad4519cab88711c53b2100b14240",
+      "type": "edits",
+      "patch": "patches/chunk-usage-ByeciGYm.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-usage-policies-Df7R0_d8.js",
+      "original": "6f42dec49dab41a075a125b2d4f9394dd2d1934728d7f2b314baf8d3f5bc41da",
+      "localized": "ef8676dd8720b9ee40211f86816ef9c8b80dbbd9b3524d8a43c913a005bf1ab0",
+      "type": "edits",
+      "patch": "patches/chunk-usage-policies-Df7R0_d8.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-useCostQueries-JpZ6rk1U.js",
+      "original": "d3da36e4cf7ba065b43894064201756e3b23f5644f8b122ce358a060cd8b510c",
+      "localized": "3603624255861709aa5b113357158b56b6ece2069f5398bbd168c06815c33e02",
+      "type": "edits",
+      "patch": "patches/chunk-useCostQueries-JpZ6rk1U.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-useMutation-B6c3HwAl.js",
+      "original": "83bc40bb353df91a7ea3901736f91b421ee6b9cac2438e3c5ab381b51a72981f",
+      "localized": "87af3f351d062b80ca3040e6323fcd00e4dc2fe3213021000ae2ed24aa4b3ec8",
+      "type": "edits",
+      "patch": "patches/chunk-useMutation-B6c3HwAl.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-useQuery-CA9KTLGy.js",
+      "original": "11d15ca275d5a0e55fb7662b199c6ab53e78ebf35d3960549d9077fbd4c8fca3",
+      "localized": "0404b53133ca63896cac78600aaf4b56cc07cd40598957f96851356dcc2bc007",
+      "type": "edits",
+      "patch": "patches/chunk-useQuery-CA9KTLGy.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-useQuery-CX6Z85ef.js",
+      "original": "e0471a47e24d2679bd647af0a331f8ec66fb435e34efa315f978c1f43c28fb83",
+      "localized": "0207c2906fdbd8db2409cfe5c0795d7fb175c3a1dcc3bd45b4782fe28f9ab219",
+      "type": "edits",
+      "patch": "patches/chunk-useQuery-CX6Z85ef.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-useQuery-CZ3yBu81.js",
+      "original": "ca616bccbb39fd5cdefd764e04579518dc2499ea34a0754f4752343ca9f2e865",
+      "localized": "6f40d05faa76442f68c259c461c1282b3e6572ceb60c912e34bfcced5fb1e135",
+      "type": "edits",
+      "patch": "patches/chunk-useQuery-CZ3yBu81.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-useQuery-DEYy6A-T.js",
+      "original": "fa7446d32bff85cd3ca2e611fa17cd4c59f1f556b321a70f2102561df1a44d0e",
+      "localized": "49855b92fbcc8e9d7ee2e650b2223d22d4a0f1e26e6a15f4b7ba6f43808b61c6",
+      "type": "edits",
+      "patch": "patches/chunk-useQuery-DEYy6A-T.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-useReadinessBlockers-Ck4N8wJ4.js",
+      "original": "5bcb9c0e7cb067c3357484b317fc5559769dc389e6f440131b1025491da044c3",
+      "localized": "55719ea51a88d50c13013762c0c95e5d790b35dc58cfae9a3e77536de2397ac1",
+      "type": "edits",
+      "patch": "patches/chunk-useReadinessBlockers-Ck4N8wJ4.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-useSalesforceValidation-BF4xoZ9m.js",
+      "original": "036db1dc04f8058f1feec2110b6ff12e6a3cca853f6aae18a4946d0170ccea6a",
+      "localized": "3a861fc7f8ad890c0c31cb046255b3a17738b584ab20c8c5291397e5d662be58",
+      "type": "edits",
+      "patch": "patches/chunk-useSalesforceValidation-BF4xoZ9m.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-user-limits-migration-email-BvVJqDOM.js",
+      "original": "50085bb43de87e31d4a4e69bfdb47dede24f0539983df2544a43b39310b20e25",
+      "localized": "5feee78710ffacbb76078200fc37c0419ef2c3f1654b8de25392b00610441ca9",
+      "type": "edits",
+      "patch": "patches/chunk-user-limits-migration-email-BvVJqDOM.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-users-CJku77az.js",
+      "original": "b5e2cd966ebd833a4e12a969a56f4f5d00b4328b417ff47e1545850f0077de86",
+      "localized": "31df2f0e265147f423bc50f0e69d3e2d9d93f8be3062d0d30370fae8e577fe75",
+      "type": "edits",
+      "patch": "patches/chunk-users-CJku77az.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-users-DMk_hKX9.js",
+      "original": "081121e0f0e2e2030fb5ab3788f1e8442e034c02ab2f880bbab31c5db354fc5a",
+      "localized": "2bd2b11de29c4020289beb4f98feab0378804be2b05d176ea8ef6d12d42fff22",
+      "type": "edits",
+      "patch": "patches/chunk-users-DMk_hKX9.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-video-attachment-DDoTg1ZE.js",
+      "original": "46bed61f0264e47bdcf84137a2aa9ebcea3c3ea3ab8d06aba02cd7528d690084",
+      "localized": "7e5da6dc6e079ea4b69f130e0a7e997237628c4c4a4011515bd43cbdd255a361",
+      "type": "edits",
+      "patch": "patches/chunk-video-attachment-DDoTg1ZE.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-vnc-screen-lF6lbUvW.js",
+      "original": "5dde11e4651e1c22fbb4ea271bbfe3b85710d51d172c2f035c6c715cd3aad73a",
+      "localized": "220d16fca0db721c7894540efa5e63fb066c4e0bbb31f3e4a80e33b9ea614d00",
+      "type": "edits",
+      "patch": "patches/chunk-vnc-screen-lF6lbUvW.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-vpc-BHU0vwgi.js",
+      "original": "8201ec8f1227d760e655d88448da66128287380d2b0b1e285de09bc6c3dda0a9",
+      "localized": "703907c450d4ef3fd5fc226db12ba82123ed94b27ccf1b59e6a53a1d6a37bcbc",
+      "type": "edits",
+      "patch": "patches/chunk-vpc-BHU0vwgi.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-vpc-BhlSJ0qk.js",
+      "original": "fe8bb1529552c62476ab28a84fa3ee6dc6fec80d83dc77eb19a22611c3ef9aa4",
+      "localized": "ebcfab8ec8eaafa638620825537896da30c0b55872ae67450203c49f0d6cb58e",
+      "type": "edits",
+      "patch": "patches/chunk-vpc-BhlSJ0qk.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-vpc-enterprise-HlIw0rQ_.js",
+      "original": "883f75363b57c084070ccb268c03ab13cd7e456a2963e4fdde8e7a4ad87bbebd",
+      "localized": "991562876f4521607095c07684013811ea0d80879c78500e52cb223822cec83f",
+      "type": "edits",
+      "patch": "patches/chunk-vpc-enterprise-HlIw0rQ_.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-waterfall-B2MxYts4.js",
+      "original": "388b9cd934d85c19227806cf5f0205a3b55b6503f2d0ac766034cfdadb317523",
+      "localized": "e790efe70227484d4e53254da1ed20e1b445ca227e4a0467870aa5e0e71eae00",
+      "type": "edits",
+      "patch": "patches/chunk-waterfall-B2MxYts4.js.json"
+    },
+    {
+      "path": "out/vs/workbench/devin-webapp-host/assets/chunk-workshop-readiness-zfWFye_Q.js",
+      "original": "ec72faa83d7af337583e020344311e8151a7c1848b1c9d5a598e0eb5eee980c0",
+      "localized": "bcdb8f855a3b7a2a2e1a1acafc2c24123c5fb107ccbeafce50692fa92fc37297",
+      "type": "edits",
+      "patch": "patches/chunk-workshop-readiness-zfWFye_Q.js.json"
+    },
+    {
+      "path": "out/vs/workbench/workbench.desktop.main.js",
+      "original": "4f4ab08ae70e021548d1fedd6e52f5a379ffaa1cc148db3446bb2f33598cbeb8",
+      "localized": "81d6968ddcf9098fe980ed10aacd86a77854ebc723af972f7deb66eb4a9dc5d9",
+      "type": "edits",
+      "patch": "patches/workbench.desktop.main.js.json"
+    },
+    {
+      "path": "product.json",
+      "original": "9aee76cb60063ae7c26de2105532f2ee5bb5caad1774208897a8aa9344c97074",
+      "localized": "e5d84707bd3681a33aaa6eaec542b49ef0292a2f9dd08bbc5a7e5fce9f5ebef8",
+      "type": "product"
+    }
+  ]
+}

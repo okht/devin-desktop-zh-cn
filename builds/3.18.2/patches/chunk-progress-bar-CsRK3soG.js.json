@@ -1,0 +1,16 @@
+[
+[307,69,["(__devinDesktopZhLocale()?\"一个水平条，用来显示任务完成了多少。\":",[307,69],")"]],
+[477,7,["(__devinDesktopZhLocale()?\"基本\":",[477,7],")"]],
+[635,15,["(__devinDesktopZhLocale()?\"任务进度\":",[635,15],")"]],
+[676,7,["(__devinDesktopZhLocale()?\"宽度\":",[676,7],")"]],
+[811,15,["(__devinDesktopZhLocale()?\"任务进度\":",[811,15],")"]],
+[872,7,["(__devinDesktopZhLocale()?\"空\":",[872,7],")"]],
+[1028,15,["(__devinDesktopZhLocale()?\"任务进度\":",[1028,15],")"]],
+[1069,6,["(__devinDesktopZhLocale()?\"完整\":",[1069,6],")"]],
+[1228,15,["(__devinDesktopZhLocale()?\"任务进度\":",[1228,15],")"]],
+[1269,10,["(__devinDesktopZhLocale()?\"多个\":",[1269,10],")"]],
+[1560,15,["(__devinDesktopZhLocale()?\"任务进度\":",[1560,15],")"]],
+[1613,15,["(__devinDesktopZhLocale()?\"任务进度\":",[1613,15],")"]],
+[1666,15,["(__devinDesktopZhLocale()?\"任务进度\":",[1666,15],")"]],
+[2388,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

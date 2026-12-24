@@ -1,0 +1,20 @@
+[
+[929,9,["(__devinDesktopZhLocale()?\"关闭提示\":",[929,9],")"]],
+[1240,22,["(__devinDesktopZhLocale()?\"更多驳回选项\":",[1240,22],")"]],
+[1563,21,["(__devinDesktopZhLocale()?\"沉睡一小时\":",[1563,21],")"]],
+[1649,23,["(__devinDesktopZhLocale()?\"推迟到明天再处理\":",[1649,23],")"]],
+[2191,22,["(__devinDesktopZhLocale()?\"圆角分割按钮\":",[2191,22],")"]],
+[3123,21,["(__devinDesktopZhLocale()?\"分隔符颜色标记\":",[3123,21],")"]],
+[3338,14,["(__devinDesktopZhLocale()?\"重置值\":",[3338,14],")"]],
+[3549,13,["(__devinDesktopZhLocale()?\"复制值\":",[3549,13],")"]],
+[3779,23,["(__devinDesktopZhLocale()?\"仅图标分割按钮\":",[3779,23],")"]],
+[4053,10,["(__devinDesktopZhLocale()?\"已禁用\":",[4053,10],")"]],
+[4064,9,["(__devinDesktopZhLocale()?\"已启用\":",[4064,9],")"]],
+[4145,6,["(__devinDesktopZhLocale()?\"发送\":",[4145,6],")"]],
+[4308,19,["(__devinDesktopZhLocale()?\"更多发送选项\":",[4308,19],")"]],
+[4415,15,["(__devinDesktopZhLocale()?\"在 Slack 上发送\":",[4415,15],")"]],
+[4523,31,["(__devinDesktopZhLocale()?\"文本分割按钮属性矩阵\":",[4523,31],")"]],
+[4925,10,["(__devinDesktopZhLocale()?\"已禁用\":",[4925,10],")"]],
+[4936,9,["(__devinDesktopZhLocale()?\"已启用\":",[4936,9],")"]],
+[5691,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

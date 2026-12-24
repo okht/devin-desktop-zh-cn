@@ -1,0 +1,14 @@
+[
+[2228,30,["(__devinDesktopZhLocale()?`搜索${n.toLowerCase()}...`:",[2228,30],")"]],
+[2335,12,["(__devinDesktopZhLocale()?\"无匹配结果\":",[2335,12],")"]],
+[5022,15,["(__devinDesktopZhLocale()?\"新促销\":",[5022,15],")"]],
+[5382,12,["(__devinDesktopZhLocale()?\"批准\":",[5382,12],")"]],
+[5927,12,["(__devinDesktopZhLocale()?\"添加过滤器\":",[5927,12],")"]],
+[6280,15,["(__devinDesktopZhLocale()?\"清除筛选\":",[6280,15],")"]],
+[6611,36,["(__devinDesktopZhLocale()?\"没有符合这些筛选条件的促销活动。\":",[6611,36],")"]],
+[6648,16,["(__devinDesktopZhLocale()?\"无促销活动。\":",[6648,16],")"]],
+[6812,11,["(__devinDesktopZhLocale()?\"加载更多\":",[6812,11],")"]],
+[8028,115,["(__devinDesktopZhLocale()?`促销活动 ${e.promotion_id} 适用于 ${e.owner_name??e.owner_id??`unknown owner`}，${V(e.starts_at)} – ${V(e.ends_at)}`:",[8028,115],")"]],
+[9695,14,["(__devinDesktopZhLocale()?\"推广 ID\":",[9695,14],")"]],
+[9745,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

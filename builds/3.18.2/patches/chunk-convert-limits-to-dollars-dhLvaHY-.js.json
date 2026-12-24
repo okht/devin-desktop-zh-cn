@@ -1,0 +1,10 @@
+[
+[951,31,["(__devinDesktopZhLocale()?\"将 ACU 限制转换为美元\":",[951,31],")"]],
+[1054,102,["(__devinDesktopZhLocale()?\"为当前或即将进行的计费阶段设置美元限额。在转换之前先预览更改内容。\":",[1054,102],")"]],
+[1324,16,["(__devinDesktopZhLocale()?\"企业 ID\":",[1324,16],")"]],
+[1447,17,["(__devinDesktopZhLocale()?\"每行一个 ID\":",[1447,17],")"]],
+[1646,34,["(__devinDesktopZhLocale()?\"覆盖现有美元限制\":",[1646,34],")"]],
+[1821,9,["(__devinDesktopZhLocale()?\"预览\":",[1821,9],")"]],
+[1921,9,["(__devinDesktopZhLocale()?\"转换\":",[1921,9],")"]],
+[2890,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

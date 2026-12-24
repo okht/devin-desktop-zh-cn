@@ -1,0 +1,9 @@
+[
+[447,42,["(__devinDesktopZhLocale()?\"尺寸，带有标志，以及备用方案\":",[447,42],")"]],
+[904,91,["(__devinDesktopZhLocale()?\"不透明的背景填充了瓦片；透明的标记保持在外侧，较浅的标记位于较暗的瓦片上。\":",[904,91],")"]],
+[1430,19,["(__devinDesktopZhLocale()?\"不透明背景\":",[1430,19],")"]],
+[1624,24,["(__devinDesktopZhLocale()?\"深色不透明背景\":",[1624,24],")"]],
+[1823,18,["(__devinDesktopZhLocale()?\"透明标记\":",[1823,18],")"]],
+[2016,24,["(__devinDesktopZhLocale()?\"半透明标记\":",[2016,24],")"]],
+[3689,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

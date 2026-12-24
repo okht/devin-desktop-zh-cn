@@ -1,0 +1,18 @@
+[
+[748,69,["(__devinDesktopZhLocale()?\"排版工具和渲染器可以将 Markdown 显示为样式化的富文本。\":",[748,69],")"]],
+[1003,16,["(__devinDesktopZhLocale()?\"可排序表格\":",[1003,16],")"]],
+[1369,36,["(__devinDesktopZhLocale()?\"宽表格，包含一段式列\":",[1369,36],")"]],
+[1778,13,["(__devinDesktopZhLocale()?\"表格单元格\":",[1778,13],")"]],
+[2508,8,["(__devinDesktopZhLocale()?\"状态\":",[2508,8],")"]],
+[2541,7,["(__devinDesktopZhLocale()?\"分享\":",[2541,7],")"]],
+[2626,8,["(__devinDesktopZhLocale()?\"失败\":",[2626,8],")"]],
+[2700,13,["(__devinDesktopZhLocale()?\" (4 条痕迹)\":",[2700,13],")"]],
+[2800,23,["(__devinDesktopZhLocale()?\"四例（4 个案例）。\":",[2800,23],")"]],
+[2858,7,["(__devinDesktopZhLocale()?\"链接\":",[2858,7],")"]],
+[3170,36,["(__devinDesktopZhLocale()?\"参考样式链接 (MarkdownV3)\":",[3170,36],")"]],
+[3608,28,["(__devinDesktopZhLocale()?\"哑光表情符号在暗淡的文字中\":",[3608,28],")"]],
+[4079,10,["(__devinDesktopZhLocale()?\"无需：\":",[4079,10],")"]],
+[4202,7,["(__devinDesktopZhLocale()?\"使用：\":",[4202,7],")"]],
+[4335,19,["(__devinDesktopZhLocale()?\"自定义代码块\":",[4335,19],")"]],
+[6331,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

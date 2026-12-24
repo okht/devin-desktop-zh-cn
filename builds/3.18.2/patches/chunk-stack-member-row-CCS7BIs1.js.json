@@ -1,0 +1,9 @@
+[
+[304,321,["(__devinDesktopZhLocale()?\"堆叠式拉取请求列表中的一行：带有准备状态的图标、数字，标题被截断为一行，显示差异计数。悬停于截断的标题上时，会显示完整的标题，标题下方有statusText。默认情况下，该行是一个填充的flex 行，其元素来自render；对于surfaces，其shell 被children 所替代，后者有自己的行标记。\":",[304,321],")"]],
+[655,15,["(__devinDesktopZhLocale()?\"默认 shell\":",[655,15],")"]],
+[1454,19,["(__devinDesktopZhLocale()?\"打开拉取请求\":",[1454,19],")"]],
+[1652,13,["(__devinDesktopZhLocale()?\"简体中文标题\":",[1652,13],")"]],
+[1718,34,["(__devinDesktopZhLocale()?\"自定义外壳和字形\":",[1718,34],")"]],
+[2316,7,["(__devinDesktopZhLocale()?\"草稿\":",[2316,7],")"]],
+[2759,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

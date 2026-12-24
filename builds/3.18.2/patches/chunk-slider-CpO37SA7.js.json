@@ -1,0 +1,10 @@
+[
+[1115,85,["(__devinDesktopZhLocale()?\"用于通过会话事件进行操作的时序编辑器，按用户消息分组。\":",[1115,85],")"]],
+[1301,7,["(__devinDesktopZhLocale()?\"基本\":",[1301,7],")"]],
+[1562,7,["(__devinDesktopZhLocale()?\"密集\":",[1562,7],")"]],
+[1736,6,["(__devinDesktopZhLocale()?\"实时\":",[1736,6],")"]],
+[1879,10,["(__devinDesktopZhLocale()?\"已禁用\":",[1879,10],")"]],
+[2030,12,["(__devinDesktopZhLocale()?\"少数事件\":",[2030,12],")"]],
+[2197,8,["(__devinDesktopZhLocale()?\"滑块\":",[2197,8],")"]],
+[3840,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

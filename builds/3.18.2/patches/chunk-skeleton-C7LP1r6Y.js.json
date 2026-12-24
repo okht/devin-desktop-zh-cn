@@ -1,0 +1,12 @@
+[
+[258,72,["(__devinDesktopZhLocale()?\"一个闪烁的占位块，用于在内容加载时替代实际内容。\":",[258,72],")"]],
+[505,7,["(__devinDesktopZhLocale()?\"基本\":",[505,7],")"]],
+[823,6,["(__devinDesktopZhLocale()?\"卡片\":",[823,6],")"]],
+[1283,6,["(__devinDesktopZhLocale()?\"列表\":",[1283,6],")"]],
+[1873,12,["(__devinDesktopZhLocale()?\"文本块\":",[1873,12],")"]],
+[2220,12,["(__devinDesktopZhLocale()?\"带标签\":",[2220,12],")"]],
+[2420,10,["(__devinDesktopZhLocale()?\"正在加载…\":",[2420,10],")"]],
+[2497,137,["(__devinDesktopZhLocale()?\"在没有标签的情况下，Skeleton 默认被设置为aria-hidden，因为它只是装饰性的。需要指定role 或aria-*属性来提供不同的语义。\":",[2497,137],")"]],
+[2664,10,["(__devinDesktopZhLocale()?\"骨架屏\":",[2664,10],")"]],
+[3279,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

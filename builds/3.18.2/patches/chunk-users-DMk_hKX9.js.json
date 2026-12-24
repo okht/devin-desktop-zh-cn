@@ -1,0 +1,20 @@
+[
+[1786,38,["(__devinDesktopZhLocale()?`搜索${Z[t].name.toLowerCase()}...`:",[1786,38],")"]],
+[1838,12,["(__devinDesktopZhLocale()?\"无匹配结果\":",[1838,12],")"]],
+[2965,6,["(__devinDesktopZhLocale()?\"复制\":",[2965,6],")"]],
+[3151,16,["(__devinDesktopZhLocale()?\"复制失败\":",[3151,16],")"]],
+[4777,6,["(__devinDesktopZhLocale()?\"用户\":",[4777,6],")"]],
+[5219,7,["(__devinDesktopZhLocale()?\"邮箱\":",[5219,7],")"]],
+[5586,9,["(__devinDesktopZhLocale()?\"用户 ID\":",[5586,9],")"]],
+[5675,18,["(__devinDesktopZhLocale()?\"冒充用户\":",[5675,18],")"]],
+[5776,18,["(__devinDesktopZhLocale()?\"冒充用户\":",[5776,18],")"]],
+[6374,21,["(__devinDesktopZhLocale()?\"错误加载用户\":",[6374,21],")"]],
+[6697,7,["(__devinDesktopZhLocale()?\"用户\":",[6697,7],")"]],
+[6759,31,["(__devinDesktopZhLocale()?\"通过电子邮件或用户 ID 搜索…\":",[6759,31],")"]],
+[6828,14,["(__devinDesktopZhLocale()?\"搜索用户\":",[6828,14],")"]],
+[7468,12,["(__devinDesktopZhLocale()?\"添加过滤器\":",[7468,12],")"]],
+[7642,15,["(__devinDesktopZhLocale()?\"清除筛选\":",[7642,15],")"]],
+[7812,38,["(__devinDesktopZhLocale()?\"没有找到符合你搜索条件的用户。\":",[7812,38],")"]],
+[7851,17,["(__devinDesktopZhLocale()?\"未找到用户。\":",[7851,17],")"]],
+[8784,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

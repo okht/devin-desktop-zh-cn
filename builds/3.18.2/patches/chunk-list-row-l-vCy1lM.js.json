@@ -1,0 +1,22 @@
+[
+[700,27,["(__devinDesktopZhLocale()?\"包含存档会话\":",[700,27],")"]],
+[792,77,["(__devinDesktopZhLocale()?\"菜单外的列表行，具有与MenuItem 相同的半径、色调和文本。\":",[792,77],")"]],
+[1153,7,["(__devinDesktopZhLocale()?\"大小\":",[1153,7],")"]],
+[1521,7,["(__devinDesktopZhLocale()?\"小\":",[1521,7],")"]],
+[1657,8,["(__devinDesktopZhLocale()?\"中等\":",[1657,8],")"]],
+[1693,41,["(__devinDesktopZhLocale()?\"标题、说明和末尾内容\":",[1693,41],")"]],
+[2303,58,["(__devinDesktopZhLocale()?\"一个名称较长的仓库，可以截断为一行显示\":",[2303,58],")"]],
+[2386,72,["(__devinDesktopZhLocale()?\"当行太窄无法容纳时，描述会截断。\":",[2386,72],")"]],
+[2508,8,["(__devinDesktopZhLocale()?\"活跃\":",[2508,8],")"]],
+[2547,8,["(__devinDesktopZhLocale()?\"状态\":",[2547,8],")"]],
+[2925,10,["(__devinDesktopZhLocale()?\"已选择\":",[2925,10],")"]],
+[3066,10,["(__devinDesktopZhLocale()?\"已禁用\":",[3066,10],")"]],
+[3159,11,["(__devinDesktopZhLocale()?\"只读\":",[3159,11],")"]],
+[3198,14,["(__devinDesktopZhLocale()?\"复选框行\":",[3198,14],")"]],
+[3482,15,["(__devinDesktopZhLocale()?\"内联操作\":",[3482,15],")"]],
+[3997,8,["(__devinDesktopZhLocale()?\"移除\":",[3997,8],")"]],
+[4061,35,["(__devinDesktopZhLocale()?\"全行链接带悬停操作\":",[4061,35],")"]],
+[4610,28,["(__devinDesktopZhLocale()?\"悬停以显示操作\":",[4610,28],")"]],
+[4719,8,["(__devinDesktopZhLocale()?\"移除\":",[4719,8],")"]],
+[6087,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

@@ -1,0 +1,8 @@
+[
+[405,118,["(__devinDesktopZhLocale()?\"过滤行中有一个应用过滤器：图标、名称、操作符、用于打开过滤器菜单的值，以及移除按钮。\":",[405,118],")"]],
+[684,9,["(__devinDesktopZhLocale()?\"默认\":",[684,9],")"]],
+[907,16,["(__devinDesktopZhLocale()?\"活动，暂停\":",[907,16],")"]],
+[974,8,["(__devinDesktopZhLocale()?\"活跃\":",[974,8],")"]],
+[1007,8,["(__devinDesktopZhLocale()?\"已暂停\":",[1007,8],")"]],
+[1542,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

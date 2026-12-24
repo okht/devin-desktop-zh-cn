@@ -1,0 +1,15 @@
+[
+[2270,31,["(__devinDesktopZhLocale()?\"成功退还了发票\":",[2270,31],")"]],
+[2467,40,["(__devinDesktopZhLocale()?`未能退还发票：${t.message}`:",[2467,40],")"]],
+[2750,29,["(__devinDesktopZhLocale()?\"发票成功作废\":",[2750,29],")"]],
+[2943,38,["(__devinDesktopZhLocale()?`未能取消发票：${t.message}`:",[2943,38],")"]],
+[3211,36,["(__devinDesktopZhLocale()?\"订阅成功取消\":",[3211,36],")"]],
+[3418,45,["(__devinDesktopZhLocale()?`取消订阅失败：${t.message}`:",[3418,45],")"]],
+[3700,35,["(__devinDesktopZhLocale()?\"降级后的Legacy 企业套餐\":",[3700,35],")"]],
+[3817,58,["(__devinDesktopZhLocale()?`降级失败：旧版企业套餐无法降级：${e.message}`:",[3817,58],")"]],
+[4334,33,["(__devinDesktopZhLocale()?\"订阅已同步至Stripe\":",[4334,33],")"]],
+[4489,43,["(__devinDesktopZhLocale()?`同步订阅失败：${e.message}`:",[4489,43],")"]],
+[5108,28,["(__devinDesktopZhLocale()?\"成功创建Grant\":",[5108,28],")"]],
+[5212,38,["(__devinDesktopZhLocale()?`创建授权失败：${e.message}`:",[5212,38],")"]],
+[6073,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

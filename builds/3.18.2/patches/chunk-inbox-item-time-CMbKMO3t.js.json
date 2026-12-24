@@ -1,0 +1,7 @@
+[
+[331,163,["(__devinDesktopZhLocale()?\"当最后一个处理中的收件箱项目时，需要你列出的需求按时间排序。以列表形式显示在打开项目的下方，并位于其标题的悬停卡片下方。\":",[331,163],")"]],
+[595,27,["(__devinDesktopZhLocale()?\"打开项目并悬停卡片\":",[595,27],")"]],
+[727,10,["(__devinDesktopZhLocale()?\"列表行\":",[727,10],")"]],
+[864,21,["(__devinDesktopZhLocale()?\"InboxItemTime 属性\":",[864,21],")"]],
+[1479,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

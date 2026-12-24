@@ -1,0 +1,4 @@
+[
+[792,19,["(__devinDesktopZhLocale()?\"正在启动会话…\":",[792,19],")"]],
+[2810,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

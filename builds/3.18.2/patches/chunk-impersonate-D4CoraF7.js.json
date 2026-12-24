@@ -1,0 +1,6 @@
+[
+[1023,33,["(__devinDesktopZhLocale()?\"无法启动模拟： \":",[1023,33],")"]],
+[1199,48,["(__devinDesktopZhLocale()?\"无法启动角色扮演：缺少 user_id。\":",[1199,48],")"]],
+[1323,9,["(__devinDesktopZhLocale()?\"返回\":",[1323,9],")"]],
+[1567,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

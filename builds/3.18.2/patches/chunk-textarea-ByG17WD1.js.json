@@ -1,0 +1,16 @@
+[
+[258,61,["(__devinDesktopZhLocale()?\"多行文本输入，用于输入较长的自由形式文本。\":",[258,61],")"]],
+[474,7,["(__devinDesktopZhLocale()?\"基本\":",[474,7],")"]],
+[578,20,["(__devinDesktopZhLocale()?\"编写一些…\":",[578,20],")"]],
+[657,10,["(__devinDesktopZhLocale()?\"已禁用\":",[657,10],")"]],
+[763,10,["(__devinDesktopZhLocale()?\"已禁用\":",[763,10],")"]],
+[844,12,["(__devinDesktopZhLocale()?\"带值\":",[844,12],")"]],
+[1036,6,["(__devinDesktopZhLocale()?\"行\":",[1036,6],")"]],
+[1135,16,["(__devinDesktopZhLocale()?\"增加行数\":",[1135,16],")"]],
+[1210,15,["(__devinDesktopZhLocale()?\"幽灵变体\":",[1210,15],")"]],
+[1350,16,["(__devinDesktopZhLocale()?\"幽灵文本输入框\":",[1350,16],")"]],
+[1425,14,["(__devinDesktopZhLocale()?\"表单变体\":",[1425,14],")"]],
+[1587,22,["(__devinDesktopZhLocale()?\"描述前哨站\":",[1587,22],")"]],
+[1664,10,["(__devinDesktopZhLocale()?\"文本域\":",[1664,10],")"]],
+[2520,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

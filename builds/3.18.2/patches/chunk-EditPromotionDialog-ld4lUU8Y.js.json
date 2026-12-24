@@ -1,0 +1,11 @@
+[
+[844,16,["(__devinDesktopZhLocale()?\"编辑推广\":",[844,16],")"]],
+[873,67,["(__devinDesktopZhLocale()?\"将预算提高至用量以上会激活一个耗尽的促销活动。\":",[873,67],")"]],
+[1394,15,["(__devinDesktopZhLocale()?\"美元预算\":",[1394,15],")"]],
+[1410,12,["(__devinDesktopZhLocale()?\"ACU 预算\":",[1410,12],")"]],
+[1590,6,["(__devinDesktopZhLocale()?\"结束\":",[1590,6],")"]],
+[1702,19,["(__devinDesktopZhLocale()?\"需要指定结束日期。\":",[1702,19],")"]],
+[1944,8,["(__devinDesktopZhLocale()?\"取消\":",[1944,8],")"]],
+[1999,6,["(__devinDesktopZhLocale()?\"保存\":",[1999,6],")"]],
+[2134,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

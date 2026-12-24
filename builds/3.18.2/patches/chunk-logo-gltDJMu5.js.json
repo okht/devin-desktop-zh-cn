@@ -1,0 +1,11 @@
+[
+[325,71,["(__devinDesktopZhLocale()?\"单色 Devin 和Cognition 品牌标志以及 Devin 文字标识。\":",[325,71],")"]],
+[494,18,["(__devinDesktopZhLocale()?\"品牌和尺寸\":",[494,18],")"]],
+[1152,11,["(__devinDesktopZhLocale()?\"动画制作\":",[1152,11],")"]],
+[1371,11,["(__devinDesktopZhLocale()?\"单词标记\":",[1371,11],")"]],
+[1764,12,["(__devinDesktopZhLocale()?\"带标签\":",[1764,12],")"]],
+[2024,12,["(__devinDesktopZhLocale()?\"迁移\":",[2024,12],")"]],
+[2097,12,["(__devinDesktopZhLocale()?\"迁移\":",[2097,12],")"]],
+[2168,6,["(__devinDesktopZhLocale()?\"标志\":",[2168,6],")"]],
+[3828,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

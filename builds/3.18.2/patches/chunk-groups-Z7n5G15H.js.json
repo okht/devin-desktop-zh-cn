@@ -1,0 +1,20 @@
+[
+[1002,18,["(__devinDesktopZhLocale()?\"正在加载成员…\":",[1002,18],")"]],
+[1086,25,["(__devinDesktopZhLocale()?\"加载成员失败。\":",[1086,25],")"]],
+[1210,71,["(__devinDesktopZhLocale()?\"尚未同步成员——当成员登录时，该组将会填充。\":",[1210,71],")"]],
+[3743,15,["(__devinDesktopZhLocale()?\"群体行为\":",[3743,15],")"]],
+[3883,14,["(__devinDesktopZhLocale()?\"删除组\":",[3883,14],")"]],
+[4237,267,["(__devinDesktopZhLocale()?\"当员工登录时，Cognition IDP 组会与Okta 同步。角色可以独立分配：可以将任意组合的任务分配给一个组，每个成员都会继承该组权限的联合。一个用户如果同时属于多个组，那么他们将获得这些组权限的联合。\":",[4237,267],")"]],
+[4558,18,["(__devinDesktopZhLocale()?\"筛选组…\":",[4558,18],")"]],
+[4614,15,["(__devinDesktopZhLocale()?\"筛选组\":",[4614,15],")"]],
+[4795,28,["(__devinDesktopZhLocale()?\"加载IDP 组失败。\":",[4795,28],")"]],
+[4894,7,["(__devinDesktopZhLocale()?\"重试\":",[4894,7],")"]],
+[5064,30,["(__devinDesktopZhLocale()?\"没有符合你筛选条件的群组。\":",[5064,30],")"]],
+[5095,114,["(__devinDesktopZhLocale()?\"目前还没有任何IDP 群组进行同步。当Cognition 的员工通过Okta 登录时，会自动创建群组。\":",[5095,114],")"]],
+[5407,32,["(__devinDesktopZhLocale()?\"给这个组授予超级用户权限？\":",[5407,32],")"]],
+[5485,36,["(__devinDesktopZhLocale()?\"每一位现任及未来的成员\":",[5485,36],")"]],
+[5615,53,["(__devinDesktopZhLocale()?\"将继承完整的管理员权限。请谨慎使用。\":",[5615,53],")"]],
+[5877,36,["(__devinDesktopZhLocale()?`删除组${E?.group_name??``}？`:",[5877,36],")"]],
+[5926,132,["(__devinDesktopZhLocale()?\"这会清除其角色映射和成员资格记录。如果Okta 中的任何用户仍然属于该组，那么该组将在下次登录时重新出现。\":",[5926,132],")"]],
+[6425,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

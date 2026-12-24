@@ -1,0 +1,14 @@
+[
+[2010,16,["(__devinDesktopZhLocale()?\"编码与工具\":",[2010,16],")"]],
+[2066,15,["(__devinDesktopZhLocale()?\"Git 提供商\":",[2066,15],")"]],
+[2121,15,["(__devinDesktopZhLocale()?\"可观测性\":",[2121,15],")"]],
+[2176,17,["(__devinDesktopZhLocale()?\"任务管理\":",[2176,17],")"]],
+[2233,15,["(__devinDesktopZhLocale()?\"沟通\":",[2233,15],")"]],
+[2288,19,["(__devinDesktopZhLocale()?\"操作系统\":",[2288,19],")"]],
+[2347,6,["(__devinDesktopZhLocale()?\"技术\":",[2347,6],")"]],
+[2393,7,["(__devinDesktopZhLocale()?\"网站\":",[2393,7],")"]],
+[2490,98,["(__devinDesktopZhLocale()?\"第三方品牌标志，每种都有单色单图标和全色品牌图标两种形式。\":",[2490,98],")"]],
+[2688,6,["(__devinDesktopZhLocale()?\"等宽\":",[2688,6],")"]],
+[2875,9,["(__devinDesktopZhLocale()?\"彩色\":",[2875,9],")"]],
+[4960,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

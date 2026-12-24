@@ -1,0 +1,19 @@
+[
+[803,9,["(__devinDesktopZhLocale()?\"1 状态\":",[803,9],")"]],
+[813,13,["(__devinDesktopZhLocale()?`${n} 状态`:",[813,13],")"]],
+[2990,96,["(__devinDesktopZhLocale()?\" 每个标题都是一张独立的卡片；其下的标签项就是该卡片的状态。\":",[2990,96],")"]],
+[3234,25,["(__devinDesktopZhLocale()?\"搜索卡片和状态\":",[3234,25],")"]],
+[3273,25,["(__devinDesktopZhLocale()?\"搜索卡片和状态\":",[3273,25],")"]],
+[3386,7,["(__devinDesktopZhLocale()?\"分组\":",[3386,7],")"]],
+[3494,5,["(__devinDesktopZhLocale()?\"全部\":",[3494,5],")"]],
+[3603,27,["(__devinDesktopZhLocale()?\"按州数量分类的卡片\":",[3603,27],")"]],
+[3763,12,["(__devinDesktopZhLocale()?\"任何州\":",[3763,12],")"]],
+[3817,16,["(__devinDesktopZhLocale()?\"多个州\":",[3817,16],")"]],
+[3873,11,["(__devinDesktopZhLocale()?\"一个州\":",[3873,11],")"]],
+[3992,8,["(__devinDesktopZhLocale()?\"1 张卡片\":",[3992,8],")"]],
+[4001,19,["(__devinDesktopZhLocale()?`${E.length} 卡片`:",[4001,19],")"]],
+[4033,9,["(__devinDesktopZhLocale()?\"1 状态\":",[4033,9],")"]],
+[4043,13,["(__devinDesktopZhLocale()?`${D} 状态`:",[4043,13],")"]],
+[4145,17,["(__devinDesktopZhLocale()?\"没有匹配的卡片。\":",[4145,17],")"]],
+[4816,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

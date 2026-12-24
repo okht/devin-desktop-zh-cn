@@ -188,6 +188,11 @@ class Installation:
             catalog = js_json(js_json(read_json(self.resources / "locales/agent.zh-CN.json")))
         else:
             catalog = embedded_catalog(self.resources, host)
+        # In 3.18 the shared web host owns React for the sessions UI as well.
+        bindings = self.release.get("bindings")
+        react_entries = {self.release["host"], live.CHAT}
+        if bindings and "sessionsReact" in bindings:
+            react_entries.add(live.SESSIONS)
         fields = read_json(self.resources / "locales/extensions.zh-CN.json")
         builtins = {}
         for extension, data in fields.items():
@@ -214,9 +219,9 @@ class Installation:
                 edits = read_json(under(self.resources, row["patch"]))
                 result = apply_splices(sources[rel].read_bytes().decode("utf-8"), edits, catalog)
                 if rel in (live.WORKBENCH, live.SESSIONS):
-                    result = live.renderer(self.resources, rel, result, self.release.get("bindings"))
-                if rel in (self.release["host"], live.CHAT) or rel == live.SESSIONS and self.release.get("bindings"):
-                    result = live.react_renderer(ROOT, result, rel == live.CHAT, self.release.get("bindings"), rel == live.SESSIONS)
+                    result = live.renderer(self.resources, rel, result, bindings)
+                if rel in react_entries:
+                    result = live.react_renderer(ROOT, result, rel == live.CHAT, bindings, rel == live.SESSIONS)
             hashes[rel] = hashlib.sha256(result).hexdigest()
             yield row, result
         product = self.rows["product.json"]
@@ -228,8 +233,13 @@ class Installation:
         nls = self.product.get("nlsMetadataHash", "")
         if not (len(hash_id) == 32 and len(nls) == 64 and all(c in "0123456789abcdef" for c in hash_id+nls)):
             raise ValueError("无法识别当前语言缓存。")
+        files = ["extensions.builtin.zh-cn.cache"]
+        # 3.18 also retains scans under the default and English cache keys.
+        # Their results contain the display names of the bundled extensions.
+        if self.release.get("bindings", {}).get("workbench", {}).get("scanDiagnostics"):
+            files.extend(["extensions.builtin.cache", "extensions.builtin.en.cache"])
         return [under(self.data, "clp/" + hash_id + ".zh-cn/" + nls + "/nls.messages.json"),
-                under(self.data, "CachedProfilesData/__default__profile__/extensions.builtin.zh-cn.cache")]
+                *(under(self.data, "CachedProfilesData/__default__profile__/" + name) for name in files)]
 
     def change(self, action):
         # Check app files before invoking an extension install or touching the application.
@@ -292,9 +302,10 @@ class Installation:
                     merged = self.make_registration(fresh, fresh.get("zh-cn", {}))
                     if merged is not None:
                         replace(self.registry_file, merged)
-                for cache in cache_paths:
-                    if cache.is_file():
-                        replace(cache, None)
+                if ready or update_registry is not None:
+                    for cache in cache_paths:
+                        if cache.is_file():
+                            replace(cache, None)
             except BaseException:
                 for target, previous in reversed(undo):
                     atomic(target, previous)

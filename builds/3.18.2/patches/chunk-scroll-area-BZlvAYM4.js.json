@@ -1,0 +1,14 @@
+[
+[628,16,["(__devinDesktopZhLocale()?\"流行行 \":",[628,16],")"]],
+[833,11,["(__devinDesktopZhLocale()?\"流媒体\":",[833,11],")"]],
+[1190,14,["(__devinDesktopZhLocale()?\"从顶部开始\":",[1190,14],")"]],
+[1671,7,["(__devinDesktopZhLocale()?\"条目 \":",[1671,7],")"]],
+[3413,116,["(__devinDesktopZhLocale()?\"一个可滚动的容器，带有样式化的滚动条和逐渐淡出的边缘，在内容增长时可以选择固定在底部。\":",[3413,116],")"]],
+[3711,10,["(__devinDesktopZhLocale()?\"垂直\":",[3711,10],")"]],
+[4309,18,["(__devinDesktopZhLocale()?\"可滚动项 \":",[4309,18],")"]],
+[4363,12,["(__devinDesktopZhLocale()?\"水平\":",[4363,12],")"]],
+[5137,7,["(__devinDesktopZhLocale()?\"条目 \":",[5137,7],")"]],
+[5180,8,["(__devinDesktopZhLocale()?\"原生\":",[5180,8],")"]],
+[5733,18,["(__devinDesktopZhLocale()?\"可滚动项 \":",[5733,18],")"]],
+[9278,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

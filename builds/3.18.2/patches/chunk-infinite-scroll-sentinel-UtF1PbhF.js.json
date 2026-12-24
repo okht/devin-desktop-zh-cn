@@ -1,0 +1,9 @@
+[
+[466,13,["(__devinDesktopZhLocale()?\"向下滚动\":",[466,13],")"]],
+[742,13,["(__devinDesktopZhLocale()?\"错误状态\":",[742,13],")"]],
+[941,23,["(__devinDesktopZhLocale()?\"加载失败。请重试。\":",[941,23],")"]],
+[1047,89,["(__devinDesktopZhLocale()?\"在列表末尾有一个不可见的标记，滚动查看时会加载更多项目。\":",[1047,89],")"]],
+[1237,9,["(__devinDesktopZhLocale()?\"正在加载\":",[1237,9],")"]],
+[1386,16,["(__devinDesktopZhLocale()?\"错误回退\":",[1386,16],")"]],
+[2919,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

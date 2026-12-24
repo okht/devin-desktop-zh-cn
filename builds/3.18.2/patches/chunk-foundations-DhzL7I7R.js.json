@@ -1,0 +1,23 @@
+[
+[831,14,["(__devinDesktopZhLocale()?\"品牌色彩\":",[831,14],")"]],
+[919,28,["(__devinDesktopZhLocale()?\"根据角色选择类别。 \":",[919,28],")"]],
+[1079,7,["(__devinDesktopZhLocale()?\" 和\":",[1079,7],")"]],
+[1129,25,["(__devinDesktopZhLocale()?\" 全部使用纯红色。\":",[1129,25],")"]],
+[1208,32,["(__devinDesktopZhLocale()?\" 为了获得半透明的背景。\":",[1208,32],")"]],
+[1313,177,["(__devinDesktopZhLocale()?\"在徽章或药丸中，将图标类添加到SVG 中，以使其颜色不受标签的影响。复制徽章标记的示例以及与之匹配的背景和图表类。\":",[1313,177],")"]],
+[1826,19,["(__devinDesktopZhLocale()?`复制 ${t} 示例`:",[1826,19],")"]],
+[1854,19,["(__devinDesktopZhLocale()?`复制 ${t} 示例`:",[1854,19],")"]],
+[2133,78,["(__devinDesktopZhLocale()?\"对于图表，使用系列调色板或实色品牌填充和描边，例如 \":",[2133,78],")"]],
+[2252,11,["(__devinDesktopZhLocale()?\". 优先选择 \":",[2252,11],")"]],
+[2339,5,["(__devinDesktopZhLocale()?\" 或\":",[2339,5],")"]],
+[2384,136,["(__devinDesktopZhLocale()?\" 对于半透明标记，请检查实际表面的对比度：对于小文本，要求为 4.5:1；对于能够独立传达意义的图标，要求为 3:1。\":",[2384,136],")"]],
+[2584,41,["(__devinDesktopZhLocale()?\"颜色令牌会根据当前主题进行适配。\":",[2584,41],")"]],
+[2774,17,["(__devinDesktopZhLocale()?\"语义颜色\":",[2774,17],")"]],
+[2863,144,["(__devinDesktopZhLocale()?\"保留现有令牌中的中性色调以及主要、次要和禁用文本与图标。选择一种色样以复制其当前的十六进制值。\":",[2863,144],")"]],
+[3597,122,["(__devinDesktopZhLocale()?\"每个组件都必须满足所有这些要求，而不仅仅是颜色对比度。如果某个规则不满足，请在组件的文档中注明。\":",[3597,122],")"]],
+[4098,72,["(__devinDesktopZhLocale()?\"Devin 界面所构建的组件、令牌和规则。\":",[4098,72],")"]],
+[4203,257,["(__devinDesktopZhLocale()?\"该产品应感觉精确、快速且不显眼：更接近于开发工具而非消费应用。它的界面非常简洁，大多采用中性设计，使用的动作也非常少。以下的基础就是那些规则与令牌，它们确保每个界面都保持一致性。\":",[4203,257],")"]],
+[4482,13,["(__devinDesktopZhLocale()?\"基础\":",[4482,13],")"]],
+[4697,12,["(__devinDesktopZhLocale()?\"原则\":",[4697,12],")"]],
+[14851,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

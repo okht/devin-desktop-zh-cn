@@ -1,0 +1,22 @@
+[
+[633,9,["(__devinDesktopZhLocale()?\"已启用\":",[633,9],")"]],
+[685,10,["(__devinDesktopZhLocale()?\"已禁用\":",[685,10],")"]],
+[818,11,["(__devinDesktopZhLocale()?\"解码…\":",[818,11],")"]],
+[1695,16,["(__devinDesktopZhLocale()?\"复制失败\":",[1695,16],")"]],
+[1756,14,["(__devinDesktopZhLocale()?\"复制许可证\":",[1756,14],")"]],
+[2212,18,["(__devinDesktopZhLocale()?\"生成许可证\":",[2212,18],")"]],
+[2424,26,["(__devinDesktopZhLocale()?\"从现在起到期日天数\":",[2424,26],")"]],
+[2612,12,["(__devinDesktopZhLocale()?\"座位限制\":",[2612,12],")"]],
+[2809,18,["(__devinDesktopZhLocale()?\"有效期：\":",[2809,18],")"]],
+[2951,21,["(__devinDesktopZhLocale()?\"启用归属声明\":",[2951,21],")"]],
+[3015,19,["(__devinDesktopZhLocale()?\"启用审计日志\":",[3015,19],")"]],
+[3077,27,["(__devinDesktopZhLocale()?\"个人用户分析\":",[3077,27],")"]],
+[3188,18,["(__devinDesktopZhLocale()?\"生成许可证\":",[3188,18],")"]],
+[3395,9,["(__devinDesktopZhLocale()?\"许可证\":",[3395,9],")"]],
+[3545,16,["(__devinDesktopZhLocale()?\"解码配置\":",[3545,16],")"]],
+[3677,16,["(__devinDesktopZhLocale()?\"解码许可证\":",[3677,16],")"]],
+[3890,9,["(__devinDesktopZhLocale()?\"许可证\":",[3890,9],")"]],
+[4059,8,["(__devinDesktopZhLocale()?\"解码\":",[4059,8],")"]],
+[4361,18,["(__devinDesktopZhLocale()?\"生成许可证\":",[4361,18],")"]],
+[4616,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

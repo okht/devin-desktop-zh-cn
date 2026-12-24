@@ -1,0 +1,5 @@
+[
+[1346,13,["(__devinDesktopZhLocale()?\"权限\":",[1346,13],")"]],
+[2015,115,["(__devinDesktopZhLocale()?\"可用角色及其相关权限的概述。角色分配可以从「用户」标签页进行管理。\":",[2015,115],")"]],
+[5077,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

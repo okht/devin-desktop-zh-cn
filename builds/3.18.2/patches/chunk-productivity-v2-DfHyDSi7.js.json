@@ -1,0 +1,5 @@
+[
+[464,17,["(__devinDesktopZhLocale()?\"生产力v2\":",[464,17],")"]],
+[494,57,["(__devinDesktopZhLocale()?\"设置、运行并导出该企业的生产力工具\":",[494,57],")"]],
+[711,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

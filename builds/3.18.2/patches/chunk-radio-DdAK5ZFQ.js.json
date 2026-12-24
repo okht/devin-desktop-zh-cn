@@ -1,0 +1,22 @@
+[
+[454,70,["(__devinDesktopZhLocale()?\"一组可选择的按钮，每次只能选择一个。\":",[454,70],")"]],
+[715,12,["(__devinDesktopZhLocale()?\"受控\":",[715,12],")"]],
+[1063,10,["(__devinDesktopZhLocale()?\"已禁用\":",[1063,10],")"]],
+[1521,9,["(__devinDesktopZhLocale()?\"已启用\":",[1521,9],")"]],
+[1741,10,["(__devinDesktopZhLocale()?\"已禁用\":",[1741,10],")"]],
+[1781,12,["(__devinDesktopZhLocale()?\"收音卡\":",[1781,12],")"]],
+[2319,10,["(__devinDesktopZhLocale()?\"平台\":",[2319,10],")"]],
+[2661,25,["(__devinDesktopZhLocale()?\"没有图标的无线电卡\":",[2661,25],")"]],
+[3626,13,["(__devinDesktopZhLocale()?\"目标类型\":",[3626,13],")"]],
+[3847,14,["(__devinDesktopZhLocale()?\"HTTP 连接\":",[3847,14],")"]],
+[3931,30,["(__devinDesktopZhLocale()?\"通过 HTTP 代理的隧道\":",[3931,30],")"]],
+[4174,31,["(__devinDesktopZhLocale()?\"通过SOCKS5 代理的隧道\":",[4174,31],")"]],
+[4340,8,["(__devinDesktopZhLocale()?\"直接\":",[4340,8],")"]],
+[4418,25,["(__devinDesktopZhLocale()?\"无需代理即可连接\":",[4418,25],")"]],
+[4480,8,["(__devinDesktopZhLocale()?\"状态\":",[4480,8],")"]],
+[4708,16,["(__devinDesktopZhLocale()?\"启用选项\":",[4708,16],")"]],
+[5168,10,["(__devinDesktopZhLocale()?\"选项 1\":",[5168,10],")"]],
+[5361,10,["(__devinDesktopZhLocale()?\"选项 2\":",[5361,10],")"]],
+[5554,10,["(__devinDesktopZhLocale()?\"选项 3\":",[5554,10],")"]],
+[6788,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

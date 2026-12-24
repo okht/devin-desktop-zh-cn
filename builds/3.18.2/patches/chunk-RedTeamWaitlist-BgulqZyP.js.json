@@ -1,0 +1,23 @@
+[
+[4466,44,["(__devinDesktopZhLocale()?`由${u.admitted_by} 在${Z(u.admitted_at)} 发布`:",[4466,44],")"]],
+[4601,51,["(__devinDesktopZhLocale()?\"该组织的自助测试已关闭。\":",[4601,51],")"]],
+[4732,63,["(__devinDesktopZhLocale()?\"它禁用了在PRC 起源模型上运行的自服务测试。\":",[4732,63],")"]],
+[4829,6,["(__devinDesktopZhLocale()?\"这个 \":",[4829,6],")"]],
+[4888,29,["(__devinDesktopZhLocale()?\" 关闭旗帜功能\":",[4888,29],")"]],
+[4948,37,["(__devinDesktopZhLocale()?\"，并且会禁用来自PRC 的模型\":",[4948,37],")"]],
+[4986,61,["(__devinDesktopZhLocale()?\"旗帜更改需要最多两分钟才能到达此页面。\":",[4986,61],")"]],
+[5055,101,["(__devinDesktopZhLocale()?\"该页面提示需要签署红队测试协议，点击「开始测试」时仅可选择由 Cognition 执行的测试。\":",[5055,101],")"]],
+[5634,50,["(__devinDesktopZhLocale()?\"无法保存。请检查权限并重试。\":",[5634,50],")"]],
+[6395,22,["(__devinDesktopZhLocale()?\"红队等待名单\":",[6395,22],")"]],
+[6489,205,["(__devinDesktopZhLocale()?\"每个账户、企业或自助服务账户，都需要等待工作人员将其从等待名单上移除；自助服务组织也可以自动获得资格。将其从等待名单上移除并不能批准目标或签署合同。\":",[6489,205],")"]],
+[6839,37,["(__devinDesktopZhLocale()?\"无法加载等待名单状态。\":",[6839,37],")"]],
+[7558,23,["(__devinDesktopZhLocale()?\"正在加载组织\":",[7558,23],")"]],
+[7672,58,["(__devinDesktopZhLocale()?\"无法加载列表。只有促销经理可以看到它。\":",[7672,58],")"]],
+[7943,27,["(__devinDesktopZhLocale()?`${r.length} 个组织`:",[7943,27],")"]],
+[8365,17,["(__devinDesktopZhLocale()?\"下载为 CSV 文件\":",[8365,17],")"]],
+[8960,28,["(__devinDesktopZhLocale()?`创建 ${Z(e.created_at)}`:",[8960,28],")"]],
+[9166,20,["(__devinDesktopZhLocale()?\"自动接受组织\":",[9166,20],")"]],
+[9308,40,["(__devinDesktopZhLocale()?\"自动受理的自助服务组织\":",[9308,40],")"]],
+[9361,134,["(__devinDesktopZhLocale()?\"通过启动程序跳过红队等待名单的自助组织，其规则与等待名单的规则相同。\":",[9361,134],")"]],
+[10130,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

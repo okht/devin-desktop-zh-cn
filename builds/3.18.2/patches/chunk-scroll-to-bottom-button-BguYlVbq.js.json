@@ -1,0 +1,13 @@
+[
+[385,86,["(__devinDesktopZhLocale()?\"一个浮动按钮，可以滚动容器到底部，并在显示时动画化出现。\":",[385,86],")"]],
+[509,7,["(__devinDesktopZhLocale()?\"基本\":",[509,7],")"]],
+[672,8,["(__devinDesktopZhLocale()?\"强调色\":",[672,8],")"]],
+[872,16,["(__devinDesktopZhLocale()?\"自定义内容\":",[872,16],")"]],
+[1338,17,["(__devinDesktopZhLocale()?\"需要采取的行动\":",[1338,17],")"]],
+[1417,14,["(__devinDesktopZhLocale()?\"自定义标签\":",[1417,14],")"]],
+[1604,25,["(__devinDesktopZhLocale()?\"跳转到最新消息\":",[1604,25],")"]],
+[1654,19,["(__devinDesktopZhLocale()?\"切换可见性\":",[1654,19],")"]],
+[1986,6,["(__devinDesktopZhLocale()?\"隐藏\":",[1986,6],")"]],
+[1993,6,["(__devinDesktopZhLocale()?\"显示\":",[1993,6],")"]],
+[3082,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

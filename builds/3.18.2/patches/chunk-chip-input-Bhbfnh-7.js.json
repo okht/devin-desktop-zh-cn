@@ -1,0 +1,14 @@
+[
+[1042,61,["(__devinDesktopZhLocale()?\"一个表单字段，用于保存以可移除芯片形式存储的输入值。\":",[1042,61],")"]],
+[1405,18,["(__devinDesktopZhLocale()?\"空与满\":",[1405,18],")"]],
+[1526,17,["(__devinDesktopZhLocale()?\"电子邮件地址\":",[1526,17],")"]],
+[1624,17,["(__devinDesktopZhLocale()?\"电子邮件地址\":",[1624,17],")"]],
+[1742,26,["(__devinDesktopZhLocale()?\"默认 (28px, 用于行)\":",[1742,26],")"]],
+[1920,17,["(__devinDesktopZhLocale()?\"允许的域名\":",[1920,17],")"]],
+[2014,17,["(__devinDesktopZhLocale()?\"允许的域名\":",[2014,17],")"]],
+[2119,26,["(__devinDesktopZhLocale()?\"包装和长值\":",[2119,26],")"]],
+[2320,18,["(__devinDesktopZhLocale()?\"包含模式\":",[2320,18],")"]],
+[2525,9,["(__devinDesktopZhLocale()?\"无效\":",[2525,9],")"]],
+[2783,17,["(__devinDesktopZhLocale()?\"电子邮件地址\":",[2783,17],")"]],
+[4080,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

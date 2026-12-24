@@ -1,0 +1,6 @@
+[
+[788,17,["(__devinDesktopZhLocale()?\"Cog 面部动画\":",[788,17],")"]],
+[882,16,["(__devinDesktopZhLocale()?\"成功重放\":",[882,16],")"]],
+[975,18,["(__devinDesktopZhLocale()?\"Replay 需要你\":",[975,18],")"]],
+[1898,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

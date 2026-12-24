@@ -1,0 +1,16 @@
+[
+[988,23,["(__devinDesktopZhLocale()?\"直接模式已开启\":",[988,23],")"]],
+[1012,24,["(__devinDesktopZhLocale()?\"直接模式已关闭\":",[1012,24],")"]],
+[1108,44,["(__devinDesktopZhLocale()?`无法更新直接模式：${e.message}`:",[1108,44],")"]],
+[1435,25,["(__devinDesktopZhLocale()?\"治理：直接模式\":",[1435,25],")"]],
+[1554,114,["(__devinDesktopZhLocale()?\"仅限员工使用。适用于该企业中的每个组织；组织也可以自行开启该功能。\":",[1554,114],")"]],
+[1669,84,["(__devinDesktopZhLocale()?\"仅限员工使用。适用于该组织，以及其企业的设置。\":",[1669,84],")"]],
+[1854,30,["(__devinDesktopZhLocale()?\"加载直接模式失败： \":",[1854,30],")"]],
+[2169,20,["(__devinDesktopZhLocale()?\"直接访问模式\":",[2169,20],")"]],
+[2267,65,["(__devinDesktopZhLocale()?\"更改此设置需要管理员权限：account_settings.manage grant。\":",[2267,65],")"]],
+[2385,29,["(__devinDesktopZhLocale()?\"开启直接访问模式？\":",[2385,29],")"]],
+[2415,30,["(__devinDesktopZhLocale()?\"关闭直接访问模式？\":",[2415,30],")"]],
+[2460,207,["(__devinDesktopZhLocale()?`在${D} 中，仅对仓库具有组织级同步访问权限的成员将失去该仓库的访问权限。成员只有在资源位于组织的映射列表中并且他们拥有自己的访问权限时，才能使用该资源。`:",[2460,207],")"]],
+[2668,152,["(__devinDesktopZhLocale()?`在${D} 中，Git 权限再次决定了仓库的访问权限，组织范围内的访问计数再次被同步，并且映射的列表不再限制成员可以使用的功能。`:",[2668,152],")"]],
+[4343,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

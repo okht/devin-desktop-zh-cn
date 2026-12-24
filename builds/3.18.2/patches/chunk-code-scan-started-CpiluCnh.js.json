@@ -1,0 +1,11 @@
+[
+[308,155,["(__devinDesktopZhLocale()?\"网页和桌面共享的Scan 启动卡：实时状态、一个带有工具提示的 spinner，用于大致估计时间，以及一个按钮，用于访问会话的 Findings 标签页。\":",[308,155],")"]],
+[493,14,["(__devinDesktopZhLocale()?\"运行扫描\":",[493,14],")"]],
+[894,8,["(__devinDesktopZhLocale()?\"排队中\":",[894,8],")"]],
+[1127,20,["(__devinDesktopZhLocale()?\"导入结果\":",[1127,20],")"]],
+[1454,21,["(__devinDesktopZhLocale()?\"等待用户\":",[1454,21],")"]],
+[1750,11,["(__devinDesktopZhLocale()?\"已完成\":",[1750,11],")"]],
+[1990,21,["(__devinDesktopZhLocale()?\"扫描记录加载\":",[1990,21],")"]],
+[2257,49,["(__devinDesktopZhLocale()?\"无扫描记录（无扫描后端的桌面设备）\":",[2257,49],")"]],
+[2775,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

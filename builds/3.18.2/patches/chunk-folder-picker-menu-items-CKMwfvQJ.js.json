@@ -1,0 +1,9 @@
+[
+[447,27,["(__devinDesktopZhLocale()?\"移动到文件夹（当前： \":",[447,27],")"]],
+[478,6,["(__devinDesktopZhLocale()?\"无\":",[478,6],")"]],
+[691,12,["(__devinDesktopZhLocale()?\"新建文件夹\":",[691,12],")"]],
+[840,21,["(__devinDesktopZhLocale()?\"勾选指示器\":",[840,21],")"]],
+[1153,182,["(__devinDesktopZhLocale()?\"用于「移动至文件夹」菜单的展示文件夹目的地。可以在任何「菜单内容」或「子菜单」中配置；主机应用程序提供文件夹目录、标签以及选择行为。\":",[1153,182],")"]],
+[1365,21,["(__devinDesktopZhLocale()?\"移动到文件夹菜单\":",[1365,21],")"]],
+[3721,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

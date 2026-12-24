@@ -1,0 +1,13 @@
+[
+[2203,6,["(__devinDesktopZhLocale()?\"名称\":",[2203,6],")"]],
+[2546,6,["(__devinDesktopZhLocale()?\"规模\":",[2546,6],")"]],
+[3051,11,["(__devinDesktopZhLocale()?\"时间戳\":",[3051,11],")"]],
+[3427,45,["(__devinDesktopZhLocale()?\"该会话没有发现任何知识事件。\":",[3427,45],")"]],
+[3554,9,["(__devinDesktopZhLocale()?\"刷新\":",[3554,9],")"]],
+[3752,9,["(__devinDesktopZhLocale()?\"刷新\":",[3752,9],")"]],
+[4262,23,["(__devinDesktopZhLocale()?\"返回到会话管理界面\":",[4262,23],")"]],
+[4397,18,["(__devinDesktopZhLocale()?\"知识事件\":",[4397,18],")"]],
+[4732,44,["(__devinDesktopZhLocale()?\"无法加载此会话的事件。\":",[4732,44],")"]],
+[4777,19,["(__devinDesktopZhLocale()?\"加载事件…\":",[4777,19],")"]],
+[5065,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

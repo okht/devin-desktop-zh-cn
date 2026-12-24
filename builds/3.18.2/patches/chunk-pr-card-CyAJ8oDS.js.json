@@ -1,0 +1,17 @@
+[
+[733,217,["(__devinDesktopZhLocale()?\"应用程序中的统一拉取请求卡片。状态图标、标题标签和仓库编号均来自pr.pr_url——调用者只需传递pr（以及可选的应用程序特定操作）。三种布局变体覆盖当前所有界面。\":",[733,217],")"]],
+[980,16,["(__devinDesktopZhLocale()?\"统一PrCard\":",[980,16],")"]],
+[1492,71,["(__devinDesktopZhLocale()?\"variant=\\\"block\\\" — 单个圆形卡片（在线聊天默认，风帆冲浪）\":",[1492,71],")"]],
+[1777,135,["(__devinDesktopZhLocale()?\"运行 + 着色 + 身体类名 — 卡片内嵌卡片：单行标题，深色时更明亮，填充更紧凑（需要你）\":",[1777,135],")"]],
+[2191,62,["(__devinDesktopZhLocale()?\"variant=\\\"split\\\" — 标题分离 + 分隔栏（内嵌聊天紧凑版）\":",[2191,62],")"]],
+[2469,63,["(__devinDesktopZhLocale()?\"variant=\\\"bare\\\" — 仅主体部分（用于网页应用中的MenuItem 内部）\":",[2469,63],")"]],
+[2628,43,["(__devinDesktopZhLocale()?\"采用块式标题的变体\":",[2628,43],")"]],
+[2923,107,["(__devinDesktopZhLocale()?\"使用 block 组件与 actionBar 一起使用——底部操作行（传递 null 以通过 resolve 过渡功能将其折叠）\":",[2923,107],")"]],
+[3288,9,["(__devinDesktopZhLocale()?\"分析\":",[3288,9],")"]],
+[3323,43,["(__devinDesktopZhLocale()?\"variant=\\\"split\\\" — 排队中（合并队列）\":",[3323,43],")"]],
+[3582,89,["(__devinDesktopZhLocale()?\"variant=\\\"block\\\" — GitLab MR（感知提供商的「!123」前缀 + 自动「在 GitLab 中打开」链接）\":",[3582,89],")"]],
+[3890,59,["(__devinDesktopZhLocale()?\"PrCardActionsOverlay — 在你自己的链接旁边显示悬停操作\":",[3890,59],")"]],
+[4214,121,["(__devinDesktopZhLocale()?\"该行包含自己的锚点 + 悬停时显示的覆盖层（悬停该行）；主持人需要group/prcard 相关的类。\":",[4214,121],")"]],
+[5717,17,["(__devinDesktopZhLocale()?\"检出分支\":",[5717,17],")"]],
+[5791,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

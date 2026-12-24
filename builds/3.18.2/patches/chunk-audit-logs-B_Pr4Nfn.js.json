@@ -1,0 +1,16 @@
+[
+[1809,12,["(__devinDesktopZhLocale()?\"审计日志\":",[1809,12],")"]],
+[1952,29,["(__devinDesktopZhLocale()?\"审计日志导出已配置\":",[1952,29],")"]],
+[1992,23,["(__devinDesktopZhLocale()?\"流媒体传输至Firehose\":",[1992,23],")"]],
+[2120,21,["(__devinDesktopZhLocale()?\"通过交付角色\":",[2120,21],")"]],
+[2424,18,["(__devinDesktopZhLocale()?\"按操作过滤\":",[2424,18],")"]],
+[2551,19,["(__devinDesktopZhLocale()?\"搜索操作…\":",[2551,19],")"]],
+[2584,21,["(__devinDesktopZhLocale()?\"无匹配操作\":",[2584,21],")"]],
+[3201,7,["(__devinDesktopZhLocale()?\"清除\":",[3201,7],")"]],
+[3313,5,["(__devinDesktopZhLocale()?\" 的\":",[3313,5],")"]],
+[3334,7,["(__devinDesktopZhLocale()?\" 日志\":",[3334,7],")"]],
+[3399,22,["(__devinDesktopZhLocale()?\"按用户电子邮件筛选\":",[3399,22],")"]],
+[3711,27,["(__devinDesktopZhLocale()?\"无法加载审计日志\":",[3711,27],")"]],
+[3835,21,["(__devinDesktopZhLocale()?\"未找到审计日志\":",[3835,21],")"]],
+[4917,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

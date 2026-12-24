@@ -1,0 +1,7 @@
+[
+[341,17,["(__devinDesktopZhLocale()?\"工作流程阶段\":",[341,17],")"]],
+[989,50,["(__devinDesktopZhLocale()?\"通过拖拽手柄或键盘重新排列行。\":",[989,50],")"]],
+[1131,26,["(__devinDesktopZhLocale()?\"悬停或聚焦时显示\":",[1131,26],")"]],
+[1233,16,["(__devinDesktopZhLocale()?\"始终可见\":",[1233,16],")"]],
+[1478,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

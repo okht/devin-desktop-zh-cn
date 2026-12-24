@@ -1,0 +1,14 @@
+[
+[1093,43,["(__devinDesktopZhLocale()?\"CI 通过后能发布到测试版吗？\":",[1093,43],")"]],
+[1243,7,["(__devinDesktopZhLocale()?\"清除\":",[1243,7],")"]],
+[1251,15,["(__devinDesktopZhLocale()?\"后续反应\":",[1251,15],")"]],
+[2749,11,["(__devinDesktopZhLocale()?\"反应\":",[2749,11],")"]],
+[3911,25,["(__devinDesktopZhLocale()?\"每张卡片上的反应\":",[3911,25],")"]],
+[4140,5,["(__devinDesktopZhLocale()?\"机器人\":",[4140,5],")"]],
+[4146,14,["(__devinDesktopZhLocale()?\" 与...反应\":",[4146,14],")"]],
+[4190,17,["(__devinDesktopZhLocale()?\"机器人做出反应\":",[4190,17],")"]],
+[4651,145,["(__devinDesktopZhLocale()?\"在气泡的右上角显示一个表情符号反应，就像回复一样。用于会话中的用户消息以及机器人聊天中的每个气泡。\":",[4651,145],")"]],
+[4826,13,["(__devinDesktopZhLocale()?\"交互式\":",[4826,13],")"]],
+[4979,12,["(__devinDesktopZhLocale()?\"边缘情况\":",[4979,12],")"]],
+[8776,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

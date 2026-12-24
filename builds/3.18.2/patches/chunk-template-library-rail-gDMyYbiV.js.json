@@ -1,0 +1,11 @@
+[
+[4915,28,["(__devinDesktopZhLocale()?\"模板库铁路项目\":",[4915,28],")"]],
+[4989,92,["(__devinDesktopZhLocale()?\"在模板库的水平栏中，将「One bot template」作为卡片展示。完整页面如下：\":",[4989,92],")"]],
+[5171,20,["(__devinDesktopZhLocale()?\", 从 打开 \":",[5171,20],")"]],
+[5194,8,["(__devinDesktopZhLocale()?\" 铁路。\":",[5194,8],")"]],
+[5353,11,["(__devinDesktopZhLocale()?\"铁路项目\":",[5353,11],")"]],
+[5588,8,["(__devinDesktopZhLocale()?\"横幅\":",[5588,8],")"]],
+[5739,11,["(__devinDesktopZhLocale()?\"全屏\":",[5739,11],")"]],
+[5954,14,["(__devinDesktopZhLocale()?\"图书馆轨道\":",[5954,14],")"]],
+[6309,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

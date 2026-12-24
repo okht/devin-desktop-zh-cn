@@ -1,0 +1,20 @@
+[
+[517,89,["(__devinDesktopZhLocale()?\"显示当前页面在导航层次结构中的位置的链接列表。\":",[517,89],")"]],
+[778,7,["(__devinDesktopZhLocale()?\"基本\":",[778,7],")"]],
+[1351,6,["(__devinDesktopZhLocale()?\"主页\":",[1351,6],")"]],
+[1460,10,["(__devinDesktopZhLocale()?\"产品\":",[1460,10],")"]],
+[1535,14,["(__devinDesktopZhLocale()?\"当前页面\":",[1535,14],")"]],
+[1580,12,["(__devinDesktopZhLocale()?\"带图标\":",[1580,12],")"]],
+[2274,7,["(__devinDesktopZhLocale()?\" 首页\":",[2274,7],")"]],
+[2457,7,["(__devinDesktopZhLocale()?\" 文档\":",[2457,7],")"]],
+[2645,15,["(__devinDesktopZhLocale()?\"带省略号\":",[2645,15],")"]],
+[3178,6,["(__devinDesktopZhLocale()?\"主页\":",[3178,6],")"]],
+[3305,6,["(__devinDesktopZhLocale()?\"条目\":",[3305,6],")"]],
+[3342,15,["(__devinDesktopZhLocale()?\"外部链接\":",[3342,15],")"]],
+[3855,6,["(__devinDesktopZhLocale()?\"主页\":",[3855,6],")"]],
+[3964,16,["(__devinDesktopZhLocale()?\"在 GitHub 上查看\":",[3964,16],")"]],
+[4011,18,["(__devinDesktopZhLocale()?\"自定义分隔符\":",[4011,18],")"]],
+[4549,6,["(__devinDesktopZhLocale()?\"主页\":",[4549,6],")"]],
+[4673,9,["(__devinDesktopZhLocale()?\"个人资料\":",[4673,9],")"]],
+[6411,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

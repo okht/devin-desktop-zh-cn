@@ -1,0 +1,11 @@
+[
+[822,11,["(__devinDesktopZhLocale()?\"精选：\":",[822,11],")"]],
+[905,6,["(__devinDesktopZhLocale()?\"无\":",[905,6],")"]],
+[1893,90,["(__devinDesktopZhLocale()?\"一个日历，具有可编辑的起始/结束日期字段，可用于选择单个日期或日期范围。\":",[1893,90],")"]],
+[2084,7,["(__devinDesktopZhLocale()?\"基本\":",[2084,7],")"]],
+[2534,11,["(__devinDesktopZhLocale()?\"预先填写\":",[2534,11],")"]],
+[2660,11,["(__devinDesktopZhLocale()?\"随着时间的推移\":",[2660,11],")"]],
+[2958,16,["(__devinDesktopZhLocale()?\"固定时区\":",[2958,16],")"]],
+[3289,13,["(__devinDesktopZhLocale()?\"單日\":",[3289,13],")"]],
+[6151,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

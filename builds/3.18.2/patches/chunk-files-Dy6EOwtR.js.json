@@ -1,0 +1,8 @@
+[
+[48967,12,["(__devinDesktopZhLocale()?\"隐藏指南\":",[48967,12],")"]],
+[48980,11,["(__devinDesktopZhLocale()?\"查看指南\":",[48980,11],")"]],
+[49019,22,["(__devinDesktopZhLocale()?\"打开追踪指南\":",[49019,22],")"]],
+[49467,20,["(__devinDesktopZhLocale()?\"AI 生成指南\":",[49467,20],")"]],
+[53896,21,["(__devinDesktopZhLocale()?`前往地点 ${e}`:",[53896,21],")"]],
+[65594,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

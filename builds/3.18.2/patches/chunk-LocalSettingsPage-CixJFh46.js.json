@@ -1,0 +1,5 @@
+[
+[11434,57,"value:e,label:__devinDesktopZhLocale()?(i.label===`On`?\"开启\":i.label===`Off`?\"关闭\":i.label):i.label,original:i,disabled:!!i.unavailable"],
+[55066,15,["(__devinDesktopZhLocale()?\"小羊 3.3-70 布\":",[55066,15],")"]],
+[66776,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

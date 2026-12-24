@@ -1,0 +1,9 @@
+[
+[390,100,["(__devinDesktopZhLocale()?\"用于对话框表单的主要提交按钮，其工具提示显示其标签以及Cmd+Enter 快捷键。\":",[390,100],")"]],
+[698,9,["(__devinDesktopZhLocale()?\"待处理\":",[698,9],")"]],
+[1324,9,["(__devinDesktopZhLocale()?\"详情\":",[1324,9],")"]],
+[1373,28,["(__devinDesktopZhLocale()?\"输入文字，然后按Cmd+Enter\":",[1373,28],")"]],
+[1494,25,["get pendingLabel(){return (__devinDesktopZhLocale()?\"发送中…\":",[1507,12],")}"]],
+[1529,6,["(__devinDesktopZhLocale()?\"发送\":",[1529,6],")"]],
+[2478,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

@@ -1,0 +1,23 @@
+[
+[3547,47,["(__devinDesktopZhLocale()?\"用户没有清除任何已关闭的通知。\":",[3547,47],")"]],
+[3595,53,["(__devinDesktopZhLocale()?`清除 ${r} 已驳回公告${r===1?``:`s`}。`:",[3595,53],")"]],
+[3876,32,["(__devinDesktopZhLocale()?\"重置公告失败。\":",[3876,32],")"]],
+[4115,40,["(__devinDesktopZhLocale()?\"没有可撤销的活跃会话。\":",[4115,40],")"]],
+[4156,45,["(__devinDesktopZhLocale()?`撤销了${t} 个活跃会话${t===1?``:`s`}。`:",[4156,45],")"]],
+[4304,33,["(__devinDesktopZhLocale()?\"未能撤销用户会话。\":",[4304,33],")"]],
+[5230,13,["(__devinDesktopZhLocale()?\"用户被冻结了\":",[5230,13],")"]],
+[5444,24,["(__devinDesktopZhLocale()?\"未能冻结用户。\":",[5444,24],")"]],
+[5610,15,["(__devinDesktopZhLocale()?\"用户解冻\":",[5610,15],")"]],
+[5828,26,["(__devinDesktopZhLocale()?\"无法解冻用户。\":",[5828,26],")"]],
+[6484,26,["(__devinDesktopZhLocale()?\"认证提供者 ID 已清除\":",[6484,26],")"]],
+[6717,35,["(__devinDesktopZhLocale()?\"清除认证提供者 ID 失败。\":",[6717,35],")"]],
+[6903,18,["(__devinDesktopZhLocale()?\"身份已删除\":",[6903,18],")"]],
+[7065,28,["(__devinDesktopZhLocale()?\"删除身份失败。\":",[7065,28],")"]],
+[7226,19,["(__devinDesktopZhLocale()?\"用户名称已更新\":",[7226,19],")"]],
+[7446,29,["(__devinDesktopZhLocale()?\"更新用户名失败。\":",[7446,29],")"]],
+[7645,55,["(__devinDesktopZhLocale()?`更新了 ${e.updated} 用户名${e.updated===1?``:`s`}`:",[7645,55],")"]],
+[7997,35,["(__devinDesktopZhLocale()?\"批量更新用户名失败。\":",[7997,35],")"]],
+[8182,41,["(__devinDesktopZhLocale()?\"组织删除请求已提交\":",[8182,41],")"]],
+[8359,34,["(__devinDesktopZhLocale()?`无法请求删除：${e}`:",[8359,34],")"]],
+[8887,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

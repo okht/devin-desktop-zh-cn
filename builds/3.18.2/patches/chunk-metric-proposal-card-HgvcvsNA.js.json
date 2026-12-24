@@ -1,0 +1,12 @@
+[
+[656,276,["(__devinDesktopZhLocale()?\"聊天卡片中，机器人会显示一个用于跟踪一个指标的界面：标记为「分配目标」，包含该指标的名称和其基线值，以及「取消」和「分配目标」选项。虽然机器人会测量基线值，但状态显示与单行文字相同的闪烁效果，以及工作时的三个点动画。\":",[656,276],")"]],
+[1071,11,["(__devinDesktopZhLocale()?\"测量\":",[1071,11],")"]],
+[1276,26,["(__devinDesktopZhLocale()?\"测量过程中的跟踪\":",[1276,26],")"]],
+[1496,50,["(__devinDesktopZhLocale()?\"测量会话活动\":",[1496,50],")"]],
+[1886,36,["(__devinDesktopZhLocale()?\"动画对比：仅闪烁\":",[1886,36],")"]],
+[2224,33,["(__devinDesktopZhLocale()?`动画对比：${t} 点`:",[2224,33],")"]],
+[2695,16,["(__devinDesktopZhLocale()?\"基线准备就绪\":",[2695,16],")"]],
+[2886,10,["(__devinDesktopZhLocale()?\"跟踪\":",[2886,10],")"]],
+[3096,11,["(__devinDesktopZhLocale()?\"已忽略\":",[3096,11],")"]],
+[3416,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

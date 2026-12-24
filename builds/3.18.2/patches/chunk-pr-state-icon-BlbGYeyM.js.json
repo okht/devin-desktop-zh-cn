@@ -1,0 +1,10 @@
+[
+[337,198,["(__devinDesktopZhLocale()?\"图标通过形状和颜色表示拉取请求的状态，只接受已解析的显示状态。如果草稿或合并队列标记未知，图标会显示「待定」，暂不显示「已打开」。\":",[337,198],")"]],
+[636,8,["(__devinDesktopZhLocale()?\"状态\":",[636,8],")"]],
+[1131,24,["(__devinDesktopZhLocale()?\"从拉取请求商店读取\":",[1131,24],")"]],
+[1545,39,["(__devinDesktopZhLocale()?\"继承周围文本颜色\":",[1545,39],")"]],
+[1893,18,["(__devinDesktopZhLocale()?\"合并队列图标\":",[1893,18],")"]],
+[2185,14,["(__devinDesktopZhLocale()?\"状态颜色\":",[2185,14],")"]],
+[2701,14,["(__devinDesktopZhLocale()?\"PRStatus 图标\":",[2701,14],")"]],
+[3661,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

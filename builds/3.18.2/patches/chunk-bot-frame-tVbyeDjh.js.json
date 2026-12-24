@@ -1,0 +1,10 @@
+[
+[637,14,["(__devinDesktopZhLocale()?\"封装颜色\":",[637,14],")"]],
+[1767,16,["(__devinDesktopZhLocale()?\"审查预览\":",[1767,16],")"]],
+[1853,16,["(__devinDesktopZhLocale()?\"将创建「\":",[1853,16],")"]],
+[2234,11,["(__devinDesktopZhLocale()?\"机器人框架\":",[2234,11],")"]],
+[2258,183,["(__devinDesktopZhLocale()?\"图标头像有两种样式，一种是用代码绘制的，可以呈现任何颜色，既有未选择的扁平样式，也有带有阴影的样式，后者就是图标头像的真实形态。\":",[2258,183],")"]],
+[2553,15,["(__devinDesktopZhLocale()?\"创建对话框\":",[2553,15],")"]],
+[2581,51,["(__devinDesktopZhLocale()?\"选择一种动作来比较化身的变化\":",[2581,51],")"]],
+[3589,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

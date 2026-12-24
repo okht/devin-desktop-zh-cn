@@ -1,0 +1,8 @@
+[
+[323,21,["(__devinDesktopZhLocale()?\"删除组织\":",[323,21],")"]],
+[390,41,["(__devinDesktopZhLocale()?\"这将提交一个删除请求。\":",[390,41],")"]],
+[509,19,["(__devinDesktopZhLocale()?\". 该操作是 \":",[509,19],")"]],
+[558,14,["(__devinDesktopZhLocale()?\"不可逆\":",[558,14],")"]],
+[575,73,["(__devinDesktopZhLocale()?\" — 与该组织相关的所有数据将永久丢失。\":",[575,73],")"]],
+[810,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

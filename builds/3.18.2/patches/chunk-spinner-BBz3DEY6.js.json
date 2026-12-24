@@ -1,0 +1,16 @@
+[
+[257,99,["(__devinDesktopZhLocale()?\"一个表示加载状态的动画图标，附带用于辅助技术的文本说明。\":",[257,99],")"]],
+[540,10,["(__devinDesktopZhLocale()?\"变体\":",[540,10],")"]],
+[973,8,["(__devinDesktopZhLocale()?\"圆圈\":",[973,8],")"]],
+[1171,6,["(__devinDesktopZhLocale()?\"填充\":",[1171,6],")"]],
+[1369,8,["(__devinDesktopZhLocale()?\"加载器\":",[1369,8],")"]],
+[1567,6,["(__devinDesktopZhLocale()?\"点\":",[1567,6],")"]],
+[1603,15,["(__devinDesktopZhLocale()?\"辅助功能\":",[1603,15],")"]],
+[1954,16,["(__devinDesktopZhLocale()?\"保存更改\":",[1954,16],")"]],
+[2059,10,["(__devinDesktopZhLocale()?\"正在加载…\":",[2059,10],")"]],
+[2137,26,["(__devinDesktopZhLocale()?\"宣布加载状态\":",[2137,26],")"]],
+[2252,13,["(__devinDesktopZhLocale()?\"进行中\":",[2252,13],")"]],
+[2345,24,["(__devinDesktopZhLocale()?\"静态可访问名称\":",[2345,24],")"]],
+[2402,9,["(__devinDesktopZhLocale()?\"加载指示器\":",[2402,9],")"]],
+[3386,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

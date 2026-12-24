@@ -1,0 +1,15 @@
+[
+[290,52,["(__devinDesktopZhLocale()?\"键盘快捷键显示为一排按键。\":",[290,52],")"]],
+[540,7,["(__devinDesktopZhLocale()?\"基本\":",[540,7],")"]],
+[924,7,["(__devinDesktopZhLocale()?\"空间\":",[924,7],")"]],
+[960,11,["(__devinDesktopZhLocale()?\"修饰符\":",[960,11],")"]],
+[1456,14,["(__devinDesktopZhLocale()?\"组合\":",[1456,14],")"]],
+[2085,14,["(__devinDesktopZhLocale()?\"替代方案\":",[2085,14],")"]],
+[2568,12,["(__devinDesktopZhLocale()?\"箭头键\":",[2568,12],")"]],
+[3065,6,["(__devinDesktopZhLocale()?\"菜单\":",[3065,6],")"]],
+[3808,11,["(__devinDesktopZhLocale()?\"按钮\":",[3808,11],")"]],
+[4113,8,["(__devinDesktopZhLocale()?\"提交\":",[4113,8],")"]],
+[4284,6,["(__devinDesktopZhLocale()?\"保存\":",[4284,6],")"]],
+[4468,10,["(__devinDesktopZhLocale()?\"科斯博集团\":",[4468,10],")"]],
+[6030,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

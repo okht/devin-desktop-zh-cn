@@ -1,0 +1,20 @@
+[
+[1091,81,["(__devinDesktopZhLocale()?\"一种浮动卡片，当用户将鼠标悬停在触发点上时，会预览丰富的内容。\":",[1091,81],")"]],
+[1287,7,["(__devinDesktopZhLocale()?\"基本\":",[1287,7],")"]],
+[1647,19,["(__devinDesktopZhLocale()?\"悬停预览\":",[1647,19],")"]],
+[1773,14,["(__devinDesktopZhLocale()?\"预览卡\":",[1773,14],")"]],
+[1854,27,["(__devinDesktopZhLocale()?\"悬停时的内容预览。\":",[1854,27],")"]],
+[1911,11,["(__devinDesktopZhLocale()?\"位置\":",[1911,11],")"]],
+[2414,5,["(__devinDesktopZhLocale()?\"顶部\":",[2414,5],")"]],
+[2520,16,["(__devinDesktopZhLocale()?\"预览功能\":",[2520,16],")"]],
+[2612,8,["(__devinDesktopZhLocale()?\"底部\":",[2612,8],")"]],
+[2724,19,["(__devinDesktopZhLocale()?\"底部预览\":",[2724,19],")"]],
+[2775,14,["(__devinDesktopZhLocale()?\"用户资料\":",[2775,14],")"]],
+[3582,10,["(__devinDesktopZhLocale()?\"简·多伊\":",[3582,10],")"]],
+[3659,17,["(__devinDesktopZhLocale()?\"高级工程师\":",[3659,17],")"]],
+[3711,19,["(__devinDesktopZhLocale()?\"滚动页面内部\":",[3711,19],")"]],
+[4568,23,["(__devinDesktopZhLocale()?\"聚焦我，然后滚动\":",[4568,23],")"]],
+[4714,51,["(__devinDesktopZhLocale()?\"在触发器滚动到看不见时隐藏。\":",[4714,51],")"]],
+[4833,13,["(__devinDesktopZhLocale()?\"共享卡\":",[4833,13],")"]],
+[8545,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

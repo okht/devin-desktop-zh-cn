@@ -1,0 +1,14 @@
+[
+[255,27,["(__devinDesktopZhLocale()?\"单行文本字段。\":",[255,27],")"]],
+[477,7,["(__devinDesktopZhLocale()?\"基本\":",[477,7],")"]],
+[592,15,["(__devinDesktopZhLocale()?\"默认输入\":",[592,15],")"]],
+[659,10,["(__devinDesktopZhLocale()?\"已禁用\":",[659,10],")"]],
+[787,16,["(__devinDesktopZhLocale()?\"禁用输入\":",[787,16],")"]],
+[867,12,["(__devinDesktopZhLocale()?\"带值\":",[867,12],")"]],
+[1052,14,["(__devinDesktopZhLocale()?\"表单变体\":",[1052,14],")"]],
+[1204,15,["(__devinDesktopZhLocale()?\"Outpost 标题\":",[1204,15],")"]],
+[1271,15,["(__devinDesktopZhLocale()?\"幽灵变体\":",[1271,15],")"]],
+[1424,13,["(__devinDesktopZhLocale()?\"幽灵输入\":",[1424,13],")"]],
+[1492,7,["(__devinDesktopZhLocale()?\"输入\":",[1492,7],")"]],
+[2302,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

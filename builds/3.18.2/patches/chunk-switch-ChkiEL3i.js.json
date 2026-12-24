@@ -1,0 +1,18 @@
+[
+[256,61,["(__devinDesktopZhLocale()?\"一个用于在开启和关闭之间切换单一设置的控件。\":",[256,61],")"]],
+[510,7,["(__devinDesktopZhLocale()?\"基本\":",[510,7],")"]],
+[792,5,["(__devinDesktopZhLocale()?\"关闭\":",[792,5],")"]],
+[967,4,["(__devinDesktopZhLocale()?\"开启\":",[967,4],")"]],
+[1001,7,["(__devinDesktopZhLocale()?\"大小\":",[1001,7],")"]],
+[1381,8,["(__devinDesktopZhLocale()?\"中等\":",[1381,8],")"]],
+[1569,7,["(__devinDesktopZhLocale()?\"小\":",[1569,7],")"]],
+[1756,13,["(__devinDesktopZhLocale()?\"小号\":",[1756,13],")"]],
+[1799,10,["(__devinDesktopZhLocale()?\"已禁用\":",[1799,10],")"]],
+[2115,14,["(__devinDesktopZhLocale()?\"禁用 关闭\":",[2115,14],")"]],
+[2313,13,["(__devinDesktopZhLocale()?\"禁用中\":",[2313,13],")"]],
+[2356,12,["(__devinDesktopZhLocale()?\"带标签\":",[2356,12],")"]],
+[2954,22,["(__devinDesktopZhLocale()?\"启用通知\":",[2954,22],")"]],
+[3162,11,["(__devinDesktopZhLocale()?\"深色模式\":",[3162,11],")"]],
+[3419,8,["(__devinDesktopZhLocale()?\"开关\":",[3419,8],")"]],
+[4236,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

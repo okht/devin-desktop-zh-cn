@@ -1,0 +1,6 @@
+[
+[358,83,["(__devinDesktopZhLocale()?\"一组页面链接，包含上一页和下一页控制，用于导航分页内容。\":",[358,83],")"]],
+[564,7,["(__devinDesktopZhLocale()?\"基本\":",[564,7],")"]],
+[1459,15,["(__devinDesktopZhLocale()?\"带省略号\":",[1459,15],")"]],
+[4210,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

@@ -6,7 +6,16 @@ const path = require("node:path");
 const vm = require("node:vm");
 const { pathToFileURL } = require("node:url");
 const app = path.resolve(process.argv[2]);
-const current = JSON.parse(fs.readFileSync(path.join(app, "product.json"))).windsurfVersion === "3.14.30819";
+const version = JSON.parse(fs.readFileSync(path.join(app, "product.json"))).windsurfVersion;
+const build = {
+    "3.12.17": {service: "R7t", decorator: "I", fileId: 25830, init: "wu", engine: "Cu"},
+    "3.14.30819": {service: "B7t", decorator: "I", fileId: 25834, init: "nd", engine: "td", languages: "pd"},
+    "3.18.2": {service: "zHi", decorator: "C", fileId: 33167, init: "Od", engine: "Dd", languages: "Nd"},
+}[version];
+assert(build, "No test configuration for " + version);
+const root = path.resolve(__dirname, "..");
+const resources = version === "3.12.17" ? root : path.join(root, "builds", version);
+const manifest = JSON.parse(fs.readFileSync(path.join(resources, "manifest.json")));
 const workbench = path.join(app, "out/vs/workbench");
 const target = new EventTarget();
 let phase = 0;
@@ -27,8 +36,8 @@ async function main() {
     assert.equal(messages.en.length, messages["zh-cn"].length);
     globalThis._VSCODE_NLS_MESSAGES = messages.en;
     const source = fs.readFileSync(path.join(workbench, "workbench.desktop.main.js"), "utf8");
-    const serviceName = current ? "B7t" : "R7t";
-    const before = serviceName + "=class", after = ";" + serviceName + "=I(";
+    const serviceName = build.service;
+    const before = serviceName + "=class", after = ";" + serviceName + "=" + build.decorator + "(";
     assert(source.includes(before) && source.includes(after));
     const definition = source.slice(source.indexOf(before) + serviceName.length + 1, source.indexOf(after));
     const mainCode = fs.readFileSync(path.join(app, "out/mainImpl.js"), "utf8");
@@ -38,7 +47,7 @@ async function main() {
     menu.menubar = {scheduleUpdateMenu() { menuContext.schedule++; }};
     const localeErrors = [];
     const serviceClass = vm.runInNewContext("(" + definition + ")", {
-        __devinSelectLanguage: runtime.selectLanguage, yM: JSON.parse, IM: JSON.parse
+        __devinSelectLanguage: runtime.selectLanguage, yM: JSON.parse, IM: JSON.parse, f2: JSON.parse
     });
     const editing = { async write(uri, entries) {
         assert.equal(uri, "fixture"); assert.equal(entries[0].path.join("."), "locale");
@@ -49,13 +58,14 @@ async function main() {
         {confirm() { throw Error("Unexpected restart prompt"); }},
         {restart() { throw Error("Unexpected process restart"); }}, {}, menu);
     const label = {nodeType: 1, textContent: "", childElementCount: 0};
-    runtime.bindLabel(label, "textContent", current ? 25834 : 25830);
+    runtime.bindLabel(label, "textContent", build.fileId);
     const changed = runtime.onLanguageChange(() => { phase++; });
-    const file = current ? "chunk-entry-host-editor-mode-menu-BWLlgqZu.js" : "entry-host-editor-mode-menu-By4_JXI5.js";
-    const host = await import(pathToFileURL(path.join(workbench, "devin-webapp-host/assets", file)));
-    (current ? host.nd : host.wu)();
-    const engine = (current ? host.td : host.Cu)();
-    if (current) assert.deepEqual(host.pd.map(item => item.code), ["en", "zh-CN", "ja", "pt", "es", "de"]);
+    const host = await import(pathToFileURL(path.join(app, manifest.host)));
+    host[build.init]();
+    const engine = host[build.engine]();
+    const languages = ["en", "zh-CN", "ja", "pt", "es", "de"];
+    if (version === "3.18.2") languages.push("zh-TW");
+    if (build.languages) assert.deepEqual(host[build.languages].map(item => item.code), languages);
     const englishBundle = JSON.stringify(engine.getResourceBundle("en", "translation"));
     async function check(id, caption, labelText) {
         await service.setLocale({id, label: id});
@@ -70,6 +80,12 @@ async function main() {
         assert.equal(document.documentElement.lang, id === "en" ? "en" : "zh-Hans");
     }
     await check("zh-cn", "新建会话", "文件(&&F)");
+    if (version === "3.18.2") {
+        assert.equal(engine.t("windowTabs.newTabRight"), "在右侧新建标签页");
+        assert.equal(engine.t("planFile.implementInCloud"), "在云端执行计划");
+        assert.equal(engine.t("settings.computerUse"), "电脑操作");
+        assert.equal(engine.t("checkDetails.humanReviewRecommended", {ns: "review"}), "建议人工审查");
+    }
     await check("en", "New session", "&&File");
     assert.equal(phase, 2);
     await Promise.all([service.applyDevinDisplayLanguage("zh-CN"), service.applyDevinDisplayLanguage("en")]);

@@ -1,0 +1,9 @@
+[
+[2757,22,["(__devinDesktopZhLocale()?\"30 分钟，2 小时，1 天，1 周\":",[2757,22],")"]],
+[4794,4,["(__devinDesktopZhLocale()?\"秒）\":",[4794,4],")"]],
+[4905,17,["(__devinDesktopZhLocale()?\"隐藏此事件\":",[4905,17],")"]],
+[5085,17,["(__devinDesktopZhLocale()?\"隐藏此事件\":",[5085,17],")"]],
+[6062,21,["(__devinDesktopZhLocale()?\"错误加载数据：\":",[6062,21],")"]],
+[6117,15,["(__devinDesktopZhLocale()?\"未知错误\":",[6117,15],")"]],
+[6493,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

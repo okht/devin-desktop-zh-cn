@@ -1,0 +1,15 @@
+[
+[328,80,["(__devinDesktopZhLocale()?\"一组可以通过拖动它们之间的分隔符来调整大小的面板。\":",[328,80],")"]],
+[523,16,["(__devinDesktopZhLocale()?\"左右\":",[523,16],")"]],
+[1260,6,["(__devinDesktopZhLocale()?\"左侧\":",[1260,6],")"]],
+[1433,7,["(__devinDesktopZhLocale()?\"右侧\":",[1433,7],")"]],
+[1471,16,["(__devinDesktopZhLocale()?\"上下\":",[1471,16],")"]],
+[2229,5,["(__devinDesktopZhLocale()?\"顶部\":",[2229,5],")"]],
+[2425,8,["(__devinDesktopZhLocale()?\"底部\":",[2425,8],")"]],
+[2464,14,["(__devinDesktopZhLocale()?\"三块面板\":",[2464,14],")"]],
+[3417,9,["(__devinDesktopZhLocale()?\"侧边栏\":",[3417,9],")"]],
+[3607,9,["(__devinDesktopZhLocale()?\"内容\":",[3607,9],")"]],
+[3797,9,["(__devinDesktopZhLocale()?\"详情\":",[3797,9],")"]],
+[3837,61,["(__devinDesktopZhLocale()?\"边缘在手工卷制的手柄上的突出部分（将顶部边缘悬停）\":",[3837,61],")"]],
+[6938,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

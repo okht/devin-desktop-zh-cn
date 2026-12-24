@@ -1,0 +1,23 @@
+[
+[382,56,["(__devinDesktopZhLocale()?\"一个显示状态、计数或类别的小标签。\":",[382,56],")"]],
+[606,10,["(__devinDesktopZhLocale()?\"变体\":",[606,10],")"]],
+[990,9,["(__devinDesktopZhLocale()?\"默认\":",[990,9],")"]],
+[1042,6,["(__devinDesktopZhLocale()?\"打开\":",[1042,6],")"]],
+[1090,8,["(__devinDesktopZhLocale()?\"已合并\":",[1090,8],")"]],
+[1145,8,["(__devinDesktopZhLocale()?\"已关闭\":",[1145,8],")"]],
+[1196,9,["(__devinDesktopZhLocale()?\"警告\":",[1196,9],")"]],
+[1245,6,["(__devinDesktopZhLocale()?\"蓝色\":",[1245,6],")"]],
+[1330,7,["(__devinDesktopZhLocale()?\"大小\":",[1330,7],")"]],
+[1523,7,["(__devinDesktopZhLocale()?\"小\":",[1523,7],")"]],
+[1565,8,["(__devinDesktopZhLocale()?\"中等\":",[1565,8],")"]],
+[1600,12,["(__devinDesktopZhLocale()?\"带图标\":",[1600,12],")"]],
+[1998,9,["(__devinDesktopZhLocale()?\"成功\":",[1998,9],")"]],
+[2090,6,["(__devinDesktopZhLocale()?\"打开\":",[2090,6],")"]],
+[2178,8,["(__devinDesktopZhLocale()?\"已合并\":",[2178,8],")"]],
+[2214,9,["(__devinDesktopZhLocale()?\"圆角\":",[2214,9],")"]],
+[2476,9,["(__devinDesktopZhLocale()?\"默认\":",[2476,9],")"]],
+[2539,6,["(__devinDesktopZhLocale()?\"打开\":",[2539,6],")"]],
+[2603,8,["(__devinDesktopZhLocale()?\"已关闭\":",[2603,8],")"]],
+[2641,7,["(__devinDesktopZhLocale()?\"徽标\":",[2641,7],")"]],
+[3395,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

@@ -1,0 +1,19 @@
+[
+[562,120,["(__devinDesktopZhLocale()?\"用于 Devin 角色活动的共享状态界面，闪烁文本，同步反馈，以及睡眠会话唤醒交互功能。\":",[562,120],")"]],
+[775,9,["(__devinDesktopZhLocale()?\"工作中\":",[775,9],")"]],
+[917,10,["(__devinDesktopZhLocale()?\"处理中…\":",[917,10],")"]],
+[960,23,["(__devinDesktopZhLocale()?\"睡眠与唤醒\":",[960,23],")"]],
+[1132,9,["(__devinDesktopZhLocale()?\"同步中\":",[1132,9],")"]],
+[1285,13,["(__devinDesktopZhLocale()?\"设置中…\":",[1285,13],")"]],
+[1342,18,["(__devinDesktopZhLocale()?\"图标为点状\":",[1342,18],")"]],
+[1524,29,["(__devinDesktopZhLocale()?\"需要执行的操作：选择一项任务\":",[1524,29],")"]],
+[1577,14,["(__devinDesktopZhLocale()?\"无图标\":",[1577,14],")"]],
+[1727,10,["(__devinDesktopZhLocale()?\"处理中…\":",[1727,10],")"]],
+[1773,23,["(__devinDesktopZhLocale()?\"带有尾随内容的\":",[1773,23],")"]],
+[1965,10,["(__devinDesktopZhLocale()?\"处理中…\":",[1965,10],")"]],
+[2110,13,["(__devinDesktopZhLocale()?\"~还剩 5 分钟\":",[2110,13],")"]],
+[2149,21,["(__devinDesktopZhLocale()?\"包含页脚内容的\":",[2149,21],")"]],
+[2341,32,["(__devinDesktopZhLocale()?\"Devin 正在等待指令\":",[2341,32],")"]],
+[2457,12,["(__devinDesktopZhLocale()?\"Recap 文本\":",[2457,12],")"]],
+[4160,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

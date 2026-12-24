@@ -1,0 +1,23 @@
+[
+[2210,18,["(__devinDesktopZhLocale()?\"所有观看的人\":",[2210,18],")"]],
+[2306,15,["(__devinDesktopZhLocale()?\"仅保留首字母\":",[2306,15],")"]],
+[2394,21,["(__devinDesktopZhLocale()?\"很多人（+N）\":",[2394,21],")"]],
+[2490,19,["(__devinDesktopZhLocale()?\"状态指示器\":",[2490,19],")"]],
+[2585,16,["(__devinDesktopZhLocale()?\"紧凑版 (20 像素)\":",[2585,16],")"]],
+[2682,15,["(__devinDesktopZhLocale()?\"有人加入\":",[2682,15],")"]],
+[2904,12,["(__devinDesktopZhLocale()?\"演练场\":",[2904,12],")"]],
+[3134,8,["(__devinDesktopZhLocale()?\"变暗\":",[3134,8],")"]],
+[3298,12,["(__devinDesktopZhLocale()?\"全部变暗了\":",[3298,12],")"]],
+[6020,23,["(__devinDesktopZhLocale()?\"平方（紧凑型 16 像素）\":",[6020,23],")"]],
+[6371,34,["(__devinDesktopZhLocale()?\"尺寸、图标适配与损坏的图片\":",[6371,34],")"]],
+[8598,133,["(__devinDesktopZhLocale()?\"代表一个人的图像，附带文本替代内容，可以单独显示或作为重叠堆叠显示；Devin 使用着色的头像瓦片。\":",[8598,133],")"]],
+[8991,7,["(__devinDesktopZhLocale()?\"基本\":",[8991,7],")"]],
+[9330,6,["(__devinDesktopZhLocale()?\"用户\":",[9330,6],")"]],
+[9510,6,["(__devinDesktopZhLocale()?\"用户\":",[9510,6],")"]],
+[9575,7,["(__devinDesktopZhLocale()?\"形状\":",[9575,7],")"]],
+[9768,10,["(__devinDesktopZhLocale()?\"备用方案\":",[9768,10],")"]],
+[10172,7,["(__devinDesktopZhLocale()?\"大小\":",[10172,7],")"]],
+[11004,14,["(__devinDesktopZhLocale()?\"损坏的图片\":",[11004,14],")"]],
+[11282,8,["(__devinDesktopZhLocale()?\"损坏\":",[11282,8],")"]],
+[12992,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

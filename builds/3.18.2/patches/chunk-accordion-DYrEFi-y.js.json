@@ -1,0 +1,20 @@
+[
+[412,89,["(__devinDesktopZhLocale()?\"垂直堆叠的一组交互式标题，每个标题都展示一部分内容。\":",[412,89],")"]],
+[723,7,["(__devinDesktopZhLocale()?\"基本\":",[723,7],")"]],
+[1408,18,["(__devinDesktopZhLocale()?\"什么是Base UI？\":",[1408,18],")"]],
+[1502,56,["(__devinDesktopZhLocale()?\"具有内置可访问性的无样式 React 组件。\":",[1502,56],")"]],
+[1634,17,["(__devinDesktopZhLocale()?\"如何安装？\":",[1634,17],")"]],
+[1727,32,["(__devinDesktopZhLocale()?\"运行 npm install @base-ui/react\":",[1727,32],")"]],
+[1791,10,["(__devinDesktopZhLocale()?\"多个\":",[1791,10],")"]],
+[2427,15,["(__devinDesktopZhLocale()?\"第一部分\":",[2427,15],")"]],
+[2518,26,["(__devinDesktopZhLocale()?\"可以与他人开放使用。\":",[2518,26],")"]],
+[2620,16,["(__devinDesktopZhLocale()?\"第二部分\":",[2620,16],")"]],
+[2712,26,["(__devinDesktopZhLocale()?\"同时显示多个面板。\":",[2712,26],")"]],
+[2770,16,["(__devinDesktopZhLocale()?\"标头操作\":",[2770,16],")"]],
+[3304,18,["(__devinDesktopZhLocale()?\"项目设置\":",[3304,18],")"]],
+[3465,21,["(__devinDesktopZhLocale()?\"配置设置。\":",[3465,21],")"]],
+[3517,16,["(__devinDesktopZhLocale()?\"悬停时显示光标\":",[3517,16],")"]],
+[3967,20,["(__devinDesktopZhLocale()?\"悬停以查看光标\":",[3967,20],")"]],
+[4063,30,["(__devinDesktopZhLocale()?\"折叠后的更简洁外观。\":",[4063,30],")"]],
+[5726,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

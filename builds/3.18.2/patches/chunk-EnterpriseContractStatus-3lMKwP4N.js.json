@@ -1,0 +1,20 @@
+[
+[2518,39,["(__devinDesktopZhLocale()?\"该企业的用量被禁止了。\":",[2518,39],")"]],
+[2560,31,["(__devinDesktopZhLocale()?\" 其最后的计费阶段已经结束。\":",[2560,31],")"]],
+[2594,10,["(__devinDesktopZhLocale()?` 在${i} 上`:",[2594,10],")"]],
+[2608,67,["(__devinDesktopZhLocale()?\"用户在新增计费阶段之前无法启动会话。\":",[2608,67],")"]],
+[2912,44,["(__devinDesktopZhLocale()?\"计费阶段结束 — 宽限期处于活动状态。\":",[2912,44],")"]],
+[2959,31,["(__devinDesktopZhLocale()?\" 最后计费阶段结束\":",[2959,31],")"]],
+[2993,10,["(__devinDesktopZhLocale()?` 在${i} 上`:",[2993,10],")"]],
+[3007,25,["(__devinDesktopZhLocale()?\". 用量将会被限制。\":",[3007,25],")"]],
+[3035,10,["(__devinDesktopZhLocale()?` 在${s} 上`:",[3035,10],")"]],
+[3046,29,["(__devinDesktopZhLocale()?\" 当宽限期结束时\":",[3046,29],")"]],
+[3080,38,["(__devinDesktopZhLocale()?\"除非增加新的计费阶段。\":",[3080,38],")"]],
+[3336,26,["(__devinDesktopZhLocale()?\"计费阶段即将结束。\":",[3336,26],")"]],
+[3365,30,["(__devinDesktopZhLocale()?\" 最后计费阶段结束\":",[3365,30],")"]],
+[3398,10,["(__devinDesktopZhLocale()?` 在${i} 上`:",[3398,10],")"]],
+[3412,25,["(__devinDesktopZhLocale()?\"; 用量将会被限制\":",[3412,25],")"]],
+[3440,10,["(__devinDesktopZhLocale()?` 在${s} 上`:",[3440,10],")"]],
+[3454,39,["(__devinDesktopZhLocale()?\" 除非添加新的计费阶段。\":",[3454,39],")"]],
+[3617,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

@@ -1,0 +1,10 @@
+[
+[476,8,["(__devinDesktopZhLocale()?\"预算\":",[476,8],")"]],
+[644,5,["(__devinDesktopZhLocale()?\"调暗\":",[644,5],")"]],
+[764,56,["(__devinDesktopZhLocale()?\"用于选择某个范围内的数字的单项值滑块。\":",[764,56],")"]],
+[921,12,["(__devinDesktopZhLocale()?\"受控\":",[921,12],")"]],
+[1148,18,["(__devinDesktopZhLocale()?\"带价值字段\":",[1148,18],")"]],
+[1341,10,["(__devinDesktopZhLocale()?\"已禁用\":",[1341,10],")"]],
+[1505,8,["(__devinDesktopZhLocale()?\"预算\":",[1505,8],")"]],
+[2897,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

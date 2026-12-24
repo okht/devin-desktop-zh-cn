@@ -1,0 +1,14 @@
+[
+[1188,8,["(__devinDesktopZhLocale()?\"重置 \":",[1188,8],")"]],
+[1199,13,["(__devinDesktopZhLocale()?`（发送 ${l}）`:",[1199,13],")"]],
+[1298,101,["(__devinDesktopZhLocale()?\"基于服务器请求的架构构建的 MCP 服务器表单模式提取记录卡\":",[1298,101],")"]],
+[1429,23,["(__devinDesktopZhLocale()?\"待定（交互式）\":",[1429,23],")"]],
+[1968,29,["(__devinDesktopZhLocale()?\"确认（空模式）\":",[1968,29],")"]],
+[2644,37,["(__devinDesktopZhLocale()?\"无效的服务器默认设置已被删除\":",[2644,37],")"]],
+[2944,32,["(__devinDesktopZhLocale()?\"这个问题应该什么时候解决？\":",[2944,32],")"]],
+[3002,37,["(__devinDesktopZhLocale()?\"长格式（在卡片内滚动）\":",[3002,37],")"]],
+[3362,46,["(__devinDesktopZhLocale()?\"填写账户信息以完成设置。\":",[3362,46],")"]],
+[3474,52,["(__devinDesktopZhLocale()?\"提交、解决、阻止和只读状态\":",[3474,52],")"]],
+[4334,38,["(__devinDesktopZhLocale()?\"哪支队伍应该负责处理这个新问题？\":",[4334,38],")"]],
+[6100,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

@@ -1,0 +1,17 @@
+[
+[16593,13,["(__devinDesktopZhLocale()?\"企业\":",[16593,13],")"]],
+[16943,11,["(__devinDesktopZhLocale()?`${I} 标识`:",[16943,11],")"]],
+[17431,25,["(__devinDesktopZhLocale()?`在Salesforce 中打开${I}`:",[17431,25],")"]],
+[17920,23,["(__devinDesktopZhLocale()?`在序列中打开 ${I}`:",[17920,23],")"]],
+[18122,10,["(__devinDesktopZhLocale()?\"序列\":",[18122,10],")"]],
+[18255,34,["(__devinDesktopZhLocale()?`使用 Open Metabase 分析工具进行 ${I} 分析`:",[18255,34],")"]],
+[18546,15,["(__devinDesktopZhLocale()?\"企业 ID\":",[18546,15],")"]],
+[18647,12,["(__devinDesktopZhLocale()?\"账户 ID\":",[18647,12],")"]],
+[18701,19,["(__devinDesktopZhLocale()?\"合成团队 ID\":",[18701,19],")"]],
+[18754,22,["(__devinDesktopZhLocale()?\"未找到企业版本\":",[18754,22],")"]],
+[18789,37,["(__devinDesktopZhLocale()?`没有名为「${f}」的企业。`:",[18789,37],")"]],
+[18925,21,["(__devinDesktopZhLocale()?\"回到企业\":",[18925,21],")"]],
+[19924,28,["(__devinDesktopZhLocale()?\"正在加载企业数据…\":",[19924,28],")"]],
+[20799,28,["(__devinDesktopZhLocale()?\"正在加载企业数据…\":",[20799,28],")"]],
+[21134,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

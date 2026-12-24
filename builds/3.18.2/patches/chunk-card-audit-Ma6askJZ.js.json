@@ -1,0 +1,7 @@
+[
+[881,10,["(__devinDesktopZhLocale()?\"缺失 \":",[881,10],")"]],
+[1590,17,["(__devinDesktopZhLocale()?\"会话摘要\":",[1590,17],")"]],
+[1620,31,["(__devinDesktopZhLocale()?\"修复会话记录的回归问题\":",[1620,31],")"]],
+[1739,124,["(__devinDesktopZhLocale()?\"已复现记录视图的回归问题，修复行高初始值，并创建拉取请求。接下来等待审查。\":",[1739,124],")"]],
+[3670,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

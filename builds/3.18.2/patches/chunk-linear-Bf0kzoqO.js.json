@@ -1,0 +1,5 @@
+[
+[6790,22,["(__devinDesktopZhLocale()?\"Linear 工单查看器\":",[6790,22],")"]],
+[6884,32,["(__devinDesktopZhLocale()?\"查看和管理 Linear 工单\":",[6884,32],")"]],
+[7120,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

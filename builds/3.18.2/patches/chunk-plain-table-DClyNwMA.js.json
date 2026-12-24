@@ -1,0 +1,21 @@
+[
+[344,48,["(__devinDesktopZhLocale()?\"一款无边框、紧凑的桌子，具有圆润的线条。\":",[344,48],")"]],
+[605,7,["(__devinDesktopZhLocale()?\"基本\":",[605,7],")"]],
+[1145,6,["(__devinDesktopZhLocale()?\"名称\":",[1145,6],")"]],
+[1176,6,["(__devinDesktopZhLocale()?\"角色\":",[1176,6],")"]],
+[1207,8,["(__devinDesktopZhLocale()?\"状态\":",[1207,8],")"]],
+[1306,7,["(__devinDesktopZhLocale()?\"爱丽丝\":",[1306,7],")"]],
+[1338,7,["(__devinDesktopZhLocale()?\"管理员\":",[1338,7],")"]],
+[1370,8,["(__devinDesktopZhLocale()?\"活跃\":",[1370,8],")"]],
+[1443,5,["(__devinDesktopZhLocale()?\"鲍勃\":",[1443,5],")"]],
+[1473,6,["(__devinDesktopZhLocale()?\"用户\":",[1473,6],")"]],
+[1504,10,["(__devinDesktopZhLocale()?\"未启用\":",[1504,10],")"]],
+[1579,7,["(__devinDesktopZhLocale()?\"卡罗尔\":",[1579,7],")"]],
+[1611,8,["(__devinDesktopZhLocale()?\"编辑器\":",[1611,8],")"]],
+[1644,8,["(__devinDesktopZhLocale()?\"活跃\":",[1644,8],")"]],
+[1687,9,["(__devinDesktopZhLocale()?\"紧凑\":",[1687,9],")"]],
+[2292,5,["(__devinDesktopZhLocale()?\"键\":",[2292,5],")"]],
+[2333,7,["(__devinDesktopZhLocale()?\"值\":",[2333,7],")"]],
+[2634,12,["(__devinDesktopZhLocale()?\"生产\":",[2634,12],")"]],
+[3991,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

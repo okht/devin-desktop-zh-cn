@@ -1,0 +1,9 @@
+[
+[309,86,["(__devinDesktopZhLocale()?\"通过网络和桌面共享的扫描结果收据，打开会话的「发现」标签页。\":",[309,86],")"]],
+[425,16,["(__devinDesktopZhLocale()?\"完成扫描\":",[425,16],")"]],
+[909,22,["(__devinDesktopZhLocale()?\"多个仓库\":",[909,22],")"]],
+[1300,21,["(__devinDesktopZhLocale()?\"扫描记录加载\":",[1300,21],")"]],
+[1639,13,["(__devinDesktopZhLocale()?\"无发现\":",[1639,13],")"]],
+[2022,13,["(__devinDesktopZhLocale()?\"扫描失败\":",[2022,13],")"]],
+[2704,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

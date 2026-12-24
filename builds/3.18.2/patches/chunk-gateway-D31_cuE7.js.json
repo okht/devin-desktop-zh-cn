@@ -1,0 +1,4 @@
+[
+[81174,6,["(__devinDesktopZhLocale()?\"艾克美\":",[81174,6],")"]],
+[89882,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

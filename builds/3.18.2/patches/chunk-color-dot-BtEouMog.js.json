@@ -1,0 +1,13 @@
+[
+[325,49,["(__devinDesktopZhLocale()?\"一个 9 像素的彩色点，带有紧凑的 6 像素状态大小。\":",[325,49],")"]],
+[653,7,["(__devinDesktopZhLocale()?\"颜色\":",[653,7],")"]],
+[939,11,["(__devinDesktopZhLocale()?\"CSS 颜色\":",[939,11],")"]],
+[1056,13,["(__devinDesktopZhLocale()?\"类颜色\":",[1056,13],")"]],
+[1163,10,["(__devinDesktopZhLocale()?\"无颜色\":",[1163,10],")"]],
+[1201,8,["(__devinDesktopZhLocale()?\"状态\":",[1201,8],")"]],
+[1383,11,["(__devinDesktopZhLocale()?\"已连接\":",[1383,11],")"]],
+[1419,11,["(__devinDesktopZhLocale()?\"在芯片中\":",[1419,11],")"]],
+[1698,13,["(__devinDesktopZhLocale()?\"增强\":",[1698,13],")"]],
+[1816,12,["(__devinDesktopZhLocale()?\"团队：基础设施\":",[1816,12],")"]],
+[2543,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

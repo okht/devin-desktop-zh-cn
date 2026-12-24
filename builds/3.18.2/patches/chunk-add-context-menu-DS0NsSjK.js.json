@@ -1,0 +1,9 @@
+[
+[904,13,["(__devinDesktopZhLocale()?\"添加上下文\":",[904,13],")"]],
+[1406,295,["(__devinDesktopZhLocale()?\"作曲者菜单的内容——上传行、提及类别、可选的斜杠命令行，以及动作子菜单——由网页应用 composer 和 Devin 桌面版共享。每一行都是数据驱动的，调用者需要提供自己的菜单/菜单内容包装器，以及标签、图标和遥测数据。\":",[1406,295],")"]],
+[1731,11,["(__devinDesktopZhLocale()?\"完整菜单\":",[1731,11],")"]],
+[2446,21,["(__devinDesktopZhLocale()?\"使用斜杠命令\":",[2446,21],")"]],
+[2756,28,["(__devinDesktopZhLocale()?\"禁用行及其原因\":",[2756,28],")"]],
+[3130,27,["(__devinDesktopZhLocale()?\"添加上下文菜单项 props\":",[3130,27],")"]],
+[4866,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

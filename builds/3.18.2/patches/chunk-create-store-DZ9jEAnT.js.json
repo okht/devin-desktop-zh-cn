@@ -1,0 +1,17 @@
+[
+[851,7,["(__devinDesktopZhLocale()?\"重置\":",[851,7],")"]],
+[1086,7,["(__devinDesktopZhLocale()?\" 完成\":",[1086,7],")"]],
+[1695,8,["(__devinDesktopZhLocale()?\"移除\":",[1695,8],")"]],
+[1998,11,["(__devinDesktopZhLocale()?\"添加待办事项…\":",[1998,11],")"]],
+[2106,5,["(__devinDesktopZhLocale()?\"添加\":",[2106,5],")"]],
+[2374,7,["(__devinDesktopZhLocale()?\"待办事项\":",[2374,7],")"]],
+[2696,12,["(__devinDesktopZhLocale()?\"实例A\":",[2696,12],")"]],
+[2940,12,["(__devinDesktopZhLocale()?\"实例B\":",[2940,12],")"]],
+[3064,124,["(__devinDesktopZhLocale()?\"使用 React 上下文创建具有范围功能的 Zustand 存储的工厂。每个 Provider 都会创建一个带有类型化状态的隔离实例。\":",[3064,124],")"]],
+[3278,16,["(__devinDesktopZhLocale()?\"简单计数器\":",[3278,16],")"]],
+[3348,11,["(__devinDesktopZhLocale()?\"待办清单\":",[3348,11],")"]],
+[3437,41,["(__devinDesktopZhLocale()?\"多个提供程序（孤立实例）\":",[3437,41],")"]],
+[3535,17,["(__devinDesktopZhLocale()?\"创建存储函数\":",[3535,17],")"]],
+[3582,16,["(__devinDesktopZhLocale()?\"返回钩子\":",[3582,16],")"]],
+[6467,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

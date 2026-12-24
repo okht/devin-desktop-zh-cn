@@ -1,0 +1,22 @@
+[
+[2826,10,["(__devinDesktopZhLocale()?\"章节\":",[2826,10],")"]],
+[4703,10,["(__devinDesktopZhLocale()?\"导航\":",[4703,10],")"]],
+[4833,7,["(__devinDesktopZhLocale()?\"关闭\":",[4833,7],")"]],
+[4961,8,["(__devinDesktopZhLocale()?\"选择\":",[4961,8],")"]],
+[6495,22,["(__devinDesktopZhLocale()?\"搜索设计系统\":",[6495,22],")"]],
+[6981,25,["(__devinDesktopZhLocale()?\"搜索设计系统…\":",[6981,25],")"]],
+[7374,19,["(__devinDesktopZhLocale()?\"未找到结果。\":",[7374,19],")"]],
+[7743,17,["(__devinDesktopZhLocale()?\"开放导航\":",[7743,17],")"]],
+[8435,15,["(__devinDesktopZhLocale()?\"设计系统\":",[8435,15],")"]],
+[8905,25,["(__devinDesktopZhLocale()?\"搜索设计系统…\":",[8905,25],")"]],
+[9272,22,["(__devinDesktopZhLocale()?\"搜索设计系统\":",[9272,22],")"]],
+[9345,22,["(__devinDesktopZhLocale()?\"切换到灯光模式\":",[9345,22],")"]],
+[9368,21,["(__devinDesktopZhLocale()?\"切换到暗模式\":",[9368,21],")"]],
+[9479,22,["(__devinDesktopZhLocale()?\"切换到灯光模式\":",[9479,22],")"]],
+[9502,21,["(__devinDesktopZhLocale()?\"切换到暗模式\":",[9502,21],")"]],
+[9632,23,["(__devinDesktopZhLocale()?\"禁用高对比度\":",[9632,23],")"]],
+[9656,22,["(__devinDesktopZhLocale()?\"启用高对比度\":",[9656,22],")"]],
+[9768,23,["(__devinDesktopZhLocale()?\"禁用高对比度\":",[9768,23],")"]],
+[9792,22,["(__devinDesktopZhLocale()?\"启用高对比度\":",[9792,22],")"]],
+[11709,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

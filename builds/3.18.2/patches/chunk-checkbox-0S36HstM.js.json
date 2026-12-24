@@ -1,0 +1,22 @@
+[
+[266,78,["(__devinDesktopZhLocale()?\"一个允许用户将选项从选中状态切换到未选中状态的控件。\":",[266,78],")"]],
+[531,8,["(__devinDesktopZhLocale()?\"状态\":",[531,8],")"]],
+[845,11,["(__devinDesktopZhLocale()?\"未选中\":",[845,11],")"]],
+[1026,9,["(__devinDesktopZhLocale()?\"已检查\":",[1026,9],")"]],
+[1204,15,["(__devinDesktopZhLocale()?\"不确定\":",[1204,15],")"]],
+[1249,7,["(__devinDesktopZhLocale()?\"大小\":",[1249,7],")"]],
+[1635,8,["(__devinDesktopZhLocale()?\"中等\":",[1635,8],")"]],
+[1823,7,["(__devinDesktopZhLocale()?\"小\":",[1823,7],")"]],
+[2010,8,["(__devinDesktopZhLocale()?\"小号\":",[2010,8],")"]],
+[2048,8,["(__devinDesktopZhLocale()?\"状态\":",[2048,8],")"]],
+[2281,16,["(__devinDesktopZhLocale()?\"已完成任务\":",[2281,16],")"]],
+[2365,16,["(__devinDesktopZhLocale()?\"已完成任务\":",[2365,16],")"]],
+[2408,10,["(__devinDesktopZhLocale()?\"已禁用\":",[2408,10],")"]],
+[2728,10,["(__devinDesktopZhLocale()?\"已禁用\":",[2728,10],")"]],
+[2922,18,["(__devinDesktopZhLocale()?\"禁用选中\":",[2922,18],")"]],
+[2970,12,["(__devinDesktopZhLocale()?\"带标签\":",[2970,12],")"]],
+[3467,14,["(__devinDesktopZhLocale()?\"接受条款\":",[3467,14],")"]],
+[3669,25,["(__devinDesktopZhLocale()?\"订阅通讯\":",[3669,25],")"]],
+[3727,10,["(__devinDesktopZhLocale()?\"复选框\":",[3727,10],")"]],
+[5074,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

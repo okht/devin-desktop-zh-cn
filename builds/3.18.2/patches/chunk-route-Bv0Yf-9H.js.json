@@ -1,0 +1,7 @@
+[
+[876,23,["(__devinDesktopZhLocale()?\"Devin 启动指标\":",[876,23],")"]],
+[971,55,["(__devinDesktopZhLocale()?\"在 Devin 会话中可视化启动事件的时间\":",[971,55],")"]],
+[1270,11,["(__devinDesktopZhLocale()?\"瀑布\":",[1270,11],")"]],
+[1399,13,["(__devinDesktopZhLocale()?\"时间序列\":",[1399,13],")"]],
+[1787,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

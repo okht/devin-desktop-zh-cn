@@ -1,0 +1,23 @@
+[
+[194737,19,["(__devinDesktopZhLocale()?\"提交请求\":",[194737,19],")"]],
+[194804,40,["(__devinDesktopZhLocale()?\"你的模拟访问请求 \":",[194804,40],")"]],
+[194847,74,["(__devinDesktopZhLocale()?\" 已提交审批。一旦通过审批，即可进行模拟操作。\":",[194847,74],")"]],
+[195012,7,["(__devinDesktopZhLocale()?\"关闭\":",[195012,7],")"]],
+[195083,30,["(__devinDesktopZhLocale()?\"请求模拟访问\":",[195083,30],")"]],
+[195126,48,["(__devinDesktopZhLocale()?`你需要审批才能模拟${r} 中的用户身份。`:",[195126,48],")"]],
+[195432,10,["(__devinDesktopZhLocale()?\"时长\":",[195432,10],")"]],
+[195532,17,["(__devinDesktopZhLocale()?\"选择时长\":",[195532,17],")"]],
+[195617,8,["(__devinDesktopZhLocale()?\"原因\":",[195617,8],")"]],
+[195703,39,["(__devinDesktopZhLocale()?\"为什么你需要冒充访问权限？\":",[195703,39],")"]],
+[195917,8,["(__devinDesktopZhLocale()?\"取消\":",[195917,8],")"]],
+[196016,15,["(__devinDesktopZhLocale()?\"正在提交…\":",[196016,15],")"]],
+[196032,16,["(__devinDesktopZhLocale()?\"请求访问权限\":",[196032,16],")"]],
+[197922,26,["(__devinDesktopZhLocale()?\"再次登录以继续\":",[197922,26],")"]],
+[198055,40,["(__devinDesktopZhLocale()?\"此操作需要最近的Okta 登录。\":",[198055,40],")"]],
+[198100,58,["(__devinDesktopZhLocale()?\"Okta 在新窗口中打开，此页面保持不变。\":",[198100,58],")"]],
+[198243,78,["(__devinDesktopZhLocale()?\"正在等待Okta 登录。一旦你登录成功，这个过程就会自动继续。\":",[198243,78],")"]],
+[198422,8,["(__devinDesktopZhLocale()?\"取消\":",[198422,8],")"]],
+[198710,23,["(__devinDesktopZhLocale()?\"再次打开窗户\":",[198710,23],")"]],
+[198734,18,["(__devinDesktopZhLocale()?\"使用 Okta 登录\":",[198734,18],")"]],
+[199686,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

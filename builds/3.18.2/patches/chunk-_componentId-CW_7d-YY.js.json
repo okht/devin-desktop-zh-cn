@@ -1,0 +1,6 @@
+[
+[1029,22,["(__devinDesktopZhLocale()?`上一页：${e.label}`:",[1029,22],")"]],
+[1052,18,["(__devinDesktopZhLocale()?`下一个：${e.label}`:",[1052,18],")"]],
+[1940,25,["(__devinDesktopZhLocale()?\"上一页和下一页\":",[1940,25],")"]],
+[2417,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

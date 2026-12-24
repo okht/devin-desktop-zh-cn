@@ -1,0 +1,8 @@
+[
+[312,59,["(__devinDesktopZhLocale()?\"一个环，用来显示任务完成了多少。\":",[312,59],")"]],
+[587,8,["(__devinDesktopZhLocale()?\"价值观\":",[587,8],")"]],
+[895,11,["(__devinDesktopZhLocale()?\"正在上传\":",[895,11],")"]],
+[944,11,["(__devinDesktopZhLocale()?\"正在上传\":",[944,11],")"]],
+[994,11,["(__devinDesktopZhLocale()?\"正在上传\":",[994,11],")"]],
+[1770,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

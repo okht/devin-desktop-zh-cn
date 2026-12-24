@@ -1,0 +1,19 @@
+[
+[724,15,["(__devinDesktopZhLocale()?\"会话标题\":",[724,15],")"]],
+[1156,11,["(__devinDesktopZhLocale()?\"ACU 用量\":",[1156,11],")"]],
+[1210,15,["(__devinDesktopZhLocale()?\"用户消息\":",[1210,15],")"]],
+[1705,11,["(__devinDesktopZhLocale()?\"ACU 用量\":",[1705,11],")"]],
+[1786,22,["(__devinDesktopZhLocale()?\"后代 ACU 用量\":",[1786,22],")"]],
+[1852,15,["(__devinDesktopZhLocale()?\"用户消息\":",[1852,15],")"]],
+[1908,14,["(__devinDesktopZhLocale()?\"会话大小\":",[1908,14],")"]],
+[1962,10,["(__devinDesktopZhLocale()?\"类别\":",[1962,10],")"]],
+[1982,8,["(__devinDesktopZhLocale()?\"编码中\":",[1982,8],")"]],
+[3045,22,["(__devinDesktopZhLocale()?\"开放会话操作\":",[3045,22],")"]],
+[3138,17,["(__devinDesktopZhLocale()?\"归档会话\":",[3138,17],")"]],
+[3934,22,["(__devinDesktopZhLocale()?\"开放会话操作\":",[3934,22],")"]],
+[4028,173,["(__devinDesktopZhLocale()?\"用于会话芯片、票证徽章、PIN 操作以及溢出菜单的头部组件。纯UI 设计——网页应用通过属性和复合子元素来提供数据、回调以及图标。\":",[4028,173],")"]],
+[4293,85,["(__devinDesktopZhLocale()?\"带有芯片、徽章和溢出菜单的空间标题（点击触发洞察弹出窗口）\":",[4293,85],")"]],
+[6090,177,["(__devinDesktopZhLocale()?\"最小化变体，无间隙（悬停触发弹出窗口，标题旁边内嵌，使用ReactNode 后缀；当所有子元素都可被聚焦时，viewportTabIndex=-1 会取消滚动条的 Tab 键操作）\":",[6090,177],")"]],
+[6935,86,["(__devinDesktopZhLocale()?\"溢出条带（将切下的芯片拖到界面上，条带会滚动显示出来）\":",[6935,86],")"]],
+[7663,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

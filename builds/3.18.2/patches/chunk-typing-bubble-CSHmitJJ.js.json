@@ -1,0 +1,17 @@
+[
+[3021,19,["(__devinDesktopZhLocale()?\"工作指标\":",[3021,19],")"]],
+[3169,15,["(__devinDesktopZhLocale()?\"输入气泡\":",[3169,15],")"]],
+[3224,23,["(__devinDesktopZhLocale()?\"状态页脚（今日）\":",[3224,23],")"]],
+[3272,43,["(__devinDesktopZhLocale()?\"大型流式回复，运行仍正常\":",[3272,43],")"]],
+[3370,25,["(__devinDesktopZhLocale()?\"回复之前不提供名称\":",[3370,25],")"]],
+[3493,8,["(__devinDesktopZhLocale()?\"回放\":",[3493,8],")"]],
+[3757,10,["(__devinDesktopZhLocale()?\"处理中…\":",[3757,10],")"]],
+[4311,8,["(__devinDesktopZhLocale()?\"输入\":",[4311,8],")"]],
+[4643,11,["(__devinDesktopZhLocale()?\"点状态\":",[4643,11],")"]],
+[5223,123,["(__devinDesktopZhLocale()?\"机器人的工作指示器，表现为对话末尾的一个打字气泡。这些点会随着回复内容的增加而逐渐扩大。\":",[5223,123],")"]],
+[5376,6,["(__devinDesktopZhLocale()?\"实时\":",[5376,6],")"]],
+[5608,12,["(__devinDesktopZhLocale()?\"点状态\":",[5608,12],")"]],
+[5776,8,["(__devinDesktopZhLocale()?\"状态\":",[5776,8],")"]],
+[5932,25,["(__devinDesktopZhLocale()?\"回复之前不提供名称\":",[5932,25],")"]],
+[9237,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

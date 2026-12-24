@@ -1,0 +1,14 @@
+[
+[776,14,["(__devinDesktopZhLocale()?\"最后一次点击： \":",[776,14],")"]],
+[871,230,["(__devinDesktopZhLocale()?\"带有可选加入选项的紧凑型报价附件，提供分阶段浏览器预览功能，以及HTML 附件报价功能。已发送的报价具有结构化的设计编辑功能，会以预览卡的形式显示，并可以查看其前后值的变化。\":",[871,230],")"]],
+[1194,41,["(__devinDesktopZhLocale()?\"查看带有详细信息悬停卡的浏览器预览\":",[1194,41],")"]],
+[1386,18,["(__devinDesktopZhLocale()?\"发送设计编辑\":",[1386,18],")"]],
+[1513,41,["(__devinDesktopZhLocale()?\"带有详细信息悬浮卡的HTML 附件\":",[1513,41],")"]],
+[1708,51,["(__devinDesktopZhLocale()?\"分阶段引用：缩略图放大，芯片编辑中\":",[1708,51],")"]],
+[2103,15,["(__devinDesktopZhLocale()?\"紧凑引用\":",[2103,15],")"]],
+[2224,40,["(__devinDesktopZhLocale()?\"普通报价（无需悬浮卡片）\":",[2224,40],")"]],
+[2368,45,["(__devinDesktopZhLocale()?\"普通报价与裁剪文本（悬停卡片）\":",[2368,45],")"]],
+[2516,50,["(__devinDesktopZhLocale()?\"普通报价带固定标题（悬停卡片）\":",[2516,50],")"]],
+[2721,27,["(__devinDesktopZhLocale()?\"药丸道具\":",[2721,27],")"]],
+[5808,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

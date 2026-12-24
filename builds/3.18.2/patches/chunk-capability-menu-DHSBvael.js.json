@@ -1,0 +1,12 @@
+[
+[1056,12,["(__devinDesktopZhLocale()?\"能力\":",[1056,12],")"]],
+[1441,39,["(__devinDesktopZhLocale()?\"由你的 ChatGPT 订阅服务提供支持。\":",[1441,39],")"]],
+[1590,8,["(__devinDesktopZhLocale()?\"管理\":",[1590,8],")"]],
+[1935,223,["(__devinDesktopZhLocale()?\"融合切换功能，包含可选的嵌套速度控制选项的能力列表，以及由网页应用智能体选择器和聊天客户端功能选择器共享的可选模式子菜单。调用者需自行提供其自己的菜单/菜单内容包装器。\":",[1935,223],")"]],
+[2188,11,["(__devinDesktopZhLocale()?\"完整菜单\":",[2188,11],")"]],
+[3139,23,["(__devinDesktopZhLocale()?\"禁用模式子菜单\":",[3139,23],")"]],
+[3437,25,["(__devinDesktopZhLocale()?\"禁用功能行\":",[3437,25],")"]],
+[3814,27,["(__devinDesktopZhLocale()?\"功能菜单项 props\":",[3814,27],")"]],
+[3871,19,["(__devinDesktopZhLocale()?\"模式子菜单道具\":",[3871,19],")"]],
+[9560,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

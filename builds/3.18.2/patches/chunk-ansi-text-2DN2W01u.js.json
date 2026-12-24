@@ -1,0 +1,6 @@
+[
+[302,61,["(__devinDesktopZhLocale()?\"终端输出，采用ANSI 颜色方案和文本样式绘制。\":",[302,61],")"]],
+[461,16,["(__devinDesktopZhLocale()?\"彩色输出\":",[461,16],")"]],
+[722,23,["(__devinDesktopZhLocale()?\"冒号分隔的代码\":",[722,23],")"]],
+[1782,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

@@ -1,0 +1,22 @@
+[
+[1443,9,["(__devinDesktopZhLocale()?\"复制 ID\":",[1443,9],")"]],
+[1678,16,["(__devinDesktopZhLocale()?\"复制失败\":",[1678,16],")"]],
+[2509,11,["(__devinDesktopZhLocale()?`${n} 标识`:",[2509,11],")"]],
+[3386,11,["(__devinDesktopZhLocale()?`${t} 标识`:",[3386,11],")"]],
+[4166,14,["(__devinDesktopZhLocale()?\"组织\":",[4166,14],")"]],
+[4448,12,["(__devinDesktopZhLocale()?\"企业\":",[4448,12],")"]],
+[4646,17,["(__devinDesktopZhLocale()?\"组织 ID\":",[4646,17],")"]],
+[4887,9,["(__devinDesktopZhLocale()?\"成员\":",[4887,9],")"]],
+[5314,9,["(__devinDesktopZhLocale()?\"已删除\":",[5314,9],")"]],
+[5387,8,["(__devinDesktopZhLocale()?\"活跃\":",[5387,8],")"]],
+[5546,12,["(__devinDesktopZhLocale()?\"账户 ID\":",[5546,12],")"]],
+[6739,29,["(__devinDesktopZhLocale()?\"加载组织出错\":",[6739,29],")"]],
+[7070,15,["(__devinDesktopZhLocale()?\"组织\":",[7070,15],")"]],
+[7204,25,["(__devinDesktopZhLocale()?\"搜索组织…\":",[7204,25],")"]],
+[7267,22,["(__devinDesktopZhLocale()?\"搜索组织\":",[7267,22],")"]],
+[7435,8,["(__devinDesktopZhLocale()?\"创建\":",[7435,8],")"]],
+[8034,15,["(__devinDesktopZhLocale()?\"清除筛选\":",[8034,15],")"]],
+[8632,46,["(__devinDesktopZhLocale()?\"未找到与你的搜索相匹配的组织。\":",[8632,46],")"]],
+[8679,25,["(__devinDesktopZhLocale()?\"未找到组织。\":",[8679,25],")"]],
+[10209,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

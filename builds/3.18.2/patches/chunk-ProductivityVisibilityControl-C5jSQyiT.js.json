@@ -1,0 +1,9 @@
+[
+[1937,43,["(__devinDesktopZhLocale()?\"生产力仪表板可见性已更新\":",[1937,43],")"]],
+[2064,52,["(__devinDesktopZhLocale()?\"更新生产力仪表板可见性失败\":",[2064,52],")"]],
+[2199,19,["(__devinDesktopZhLocale()?\"选择可见性\":",[2199,19],")"]],
+[2458,35,["(__devinDesktopZhLocale()?\"生产力仪表板可见性\":",[2458,35],")"]],
+[2565,112,["(__devinDesktopZhLocale()?\"控制谁可以查看该企业的生产力（相当于生产性工程小时）仪表板。\":",[2565,112],")"]],
+[2972,12,["(__devinDesktopZhLocale()?\"可见性\":",[2972,12],")"]],
+[3240,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]

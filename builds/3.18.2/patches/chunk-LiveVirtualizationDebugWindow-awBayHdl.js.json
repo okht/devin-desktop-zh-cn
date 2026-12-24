@@ -1,0 +1,7 @@
+[
+[2391,22,["(__devinDesktopZhLocale()?\"虚拟化调试\":",[2391,22],")"]],
+[2946,22,["(__devinDesktopZhLocale()?\"虚拟化调试\":",[2946,22],")"]],
+[2992,7,["(__devinDesktopZhLocale()?\"关闭\":",[2992,7],")"]],
+[3067,28,["(__devinDesktopZhLocale()?\"关闭虚拟化调试\":",[3067,28],")"]],
+[3402,0,"\nfunction __devinDesktopZhLocale(){return /^(?:zh|zh-cn|zh-sg|zh-hans(?:-[a-z]+)?)$/i.test(globalThis.__devinDesktopActiveLanguage||globalThis._VSCODE_NLS_LANGUAGE||globalThis.document?.documentElement?.lang||\"\")}\n"]
+]
